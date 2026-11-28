@@ -93,13 +93,13 @@ def poster(sp, P):
     specs = sp["specs"]
     tick = (html.escape(sp.get("ticker", "")) + " ✦ ") * 6
     stick = ""
-    pos = [(60, 1440, -6, "#fff", "var(--ink)"), (750, 1430, 5, "var(--ink)", "#fff"),
-           (300, 1500, 3, "#FFE45C", "var(--ink)"), (540, 1570, -4, "#fff", "var(--ink)")]
+    pos = [(60, 1440, -2, "#fff", "var(--ink)"), (650, 1430, 2, "var(--ink)", "#fff"),
+           (120, 1570, 2, "#FFE45C", "var(--ink)"), (620, 1580, -2, "#fff", "var(--ink)")]
     for s, (x, y, r, bg, fg) in zip(specs, pos):
         stick += (f'<div class="abs" style="left:{x}px;top:{y}px;transform:rotate({r}deg);background:{bg};color:{fg};'
-                  f'border-radius:26px;padding:18px 30px;box-shadow:0 16px 30px rgba(20,18,43,.28);text-align:center;min-width:260px">'
-                  f'<div style="font-family:M;font-size:52px;line-height:1.1">{html.escape(s["v"])}</div>'
-                  f'<div style="font-weight:700;font-size:28px;opacity:.8">{t(s["k"])}</div></div>')
+                  f'border-radius:26px;padding:14px 30px;box-shadow:0 16px 30px rgba(20,18,43,.28);text-align:center;min-width:260px">'
+                  f'<div style="font-family:M;font-size:44px;line-height:1.1">{html.escape(s["v"])}</div>'
+                  f'<div style="font-weight:700;font-size:24px;opacity:.8">{t(s["k"])}</div></div>')
     p = P[0]
     return f"""
 <div class="abs" style="inset:0;background:linear-gradient(160deg,#EC5581 0%,#B062C9 45%,#3E95F7 100%)"></div>
@@ -113,7 +113,7 @@ def poster(sp, P):
   <div style="font-weight:900;font-size:46px;margin-top:4px">{t(p_brand(sp))}</div>
   <div style="font-weight:700;font-size:32px;opacity:.9;margin-top:2px">{t(sp["sub"])}</div>
 </div>
-<div class="abs" style="top:640px;left:0;right:0;text-align:center;font-family:M;font-size:250px;line-height:1;
+<div class="abs" style="top:640px;left:0;right:0;text-align:center;font-family:M;font-size:{180 if len(str(big["v"])) >= 4 else 250}px;line-height:1;
   color:transparent;-webkit-text-stroke:5px rgba(255,255,255,.75);letter-spacing:-6px;direction:ltr">{html.escape(big["v"])}</div>
 <div class="abs" style="top:615px;left:0;right:0;text-align:center"><span style="background:var(--ink);color:#fff;font-weight:900;font-size:32px;padding:6px 26px;border-radius:14px">{t(big["k"])}</span></div>
 <img src="{p}" class="abs" style="left:250px;top:760px;width:580px;transform:rotate(-8deg);filter:drop-shadow(0 50px 50px rgba(20,18,43,.45))">

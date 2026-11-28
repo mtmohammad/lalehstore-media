@@ -666,6 +666,18 @@
           "shares": 1.0,
           "avg_watch_time": 4.923,
           "view_rate": 53.4
+        },
+        {
+          "observed_at": "2026-11-28T16:20:06.812607+03:30",
+          "post_age_hours": 163.84,
+          "reach": 1485.0,
+          "views": 1550.0,
+          "likes": 12.0,
+          "comments": 0.0,
+          "saved": 1.0,
+          "shares": 1.0,
+          "avg_watch_time": 4.927,
+          "view_rate": 53.4
         }
       ]
     },
@@ -707,6 +719,18 @@
           "shares": 1.0,
           "avg_watch_time": 6.568,
           "view_rate": 55.2
+        },
+        {
+          "observed_at": "2026-11-28T16:20:06.812607+03:30",
+          "post_age_hours": 138.84,
+          "reach": 395.0,
+          "views": 455.0,
+          "likes": 6.0,
+          "comments": 0.0,
+          "saved": 2.0,
+          "shares": 1.0,
+          "avg_watch_time": 6.482,
+          "view_rate": 54.8
         }
       ]
     },
@@ -749,6 +773,19 @@
           "shares": 0.0,
           "avg_watch_time": 3.713,
           "view_rate": 36.1
+        },
+        {
+          "observed_at": "2026-11-28T16:20:06.812607+03:30",
+          "post_age_hours": 115.84,
+          "reach": 172.0,
+          "views": 188.0,
+          "likes": 3.0,
+          "comments": 0.0,
+          "saved": 0.0,
+          "shares": 0.0,
+          "avg_watch_time": 3.648,
+          "view_rate": 35.4,
+          "checkpoint": "first_observed_after_72h"
         }
       ]
     },
@@ -791,6 +828,19 @@
           "shares": 0.0,
           "avg_watch_time": 4.915,
           "view_rate": 41.5
+        },
+        {
+          "observed_at": "2026-11-28T16:20:06.812607+03:30",
+          "post_age_hours": 91.84,
+          "reach": 273.0,
+          "views": 309.0,
+          "likes": 5.0,
+          "comments": 0.0,
+          "saved": 3.0,
+          "shares": 0.0,
+          "avg_watch_time": 5.044,
+          "view_rate": 41.5,
+          "checkpoint": "first_observed_after_72h"
         }
       ]
     },
@@ -835,6 +885,19 @@
           "shares": 0.0,
           "avg_watch_time": 4.774,
           "view_rate": 40.3
+        },
+        {
+          "observed_at": "2026-11-28T16:20:06.812607+03:30",
+          "post_age_hours": 67.12,
+          "reach": 349.0,
+          "views": 377.0,
+          "likes": 8.0,
+          "comments": 0.0,
+          "saved": 1.0,
+          "shares": 0.0,
+          "avg_watch_time": 4.047,
+          "view_rate": 34.1,
+          "checkpoint": "first_observed_after_24h"
         }
       ]
     },
@@ -867,6 +930,36 @@
       "cover": "cover-clean.jpg",
       "image_cleanup": "white floor/shadow removed from speakers and box; all outputs re-rendered",
       "correction_date": "2026-11-26T21:43:37.258315+03:30"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "evening",
+      "type": "reel",
+      "category": "car audio",
+      "topic": "ساب با آمپ داخلی یا جدا؛ جی‌بی‌ال BassPro Nano و FUSE",
+      "hook": "ساب با آمپ داخلی یا آمپ جدا؟",
+      "hook_type": "spec showdown (split-screen)",
+      "products": [
+        "JBL BassPro Nano",
+        "JBL FUSE"
+      ],
+      "sources": [
+        "https://lalehstore.com/jbl-basspro-nano/",
+        "https://lalehstore.com/jbl-fuse-passive-dual-8-subwoofer/"
+      ],
+      "style": "studio",
+      "music": "suggested: Carry On Instrumental Giulio Cercato",
+      "folder": "posts/2026-11-28-jbl-active-passive",
+      "video": "final.mp4",
+      "manual": true,
+      "time": "20:30",
+      "status": "manual-ready",
+      "stock_checked": "2026-11-28T16:28:41.035990+03:30",
+      "stock_evidence": "both main product pages in-stock and add-to-cart enabled",
+      "goal": "sales",
+      "cta": "مدل پخشت رو دایرکت کن",
+      "experiment": "post-campaign-use-case-comparison",
+      "high_quality_local": "reel-hq.mp4"
     }
   ],
   "stories": [
@@ -1044,6 +1137,14 @@
       "style": "night",
       "file": "story-clean.jpg",
       "image_cleanup": "white floor removed"
+    },
+    {
+      "date": "2026-11-28",
+      "product": "JBL BassPro Nano",
+      "url": "https://lalehstore.com/jbl-basspro-nano/",
+      "tracked_url": "https://lalehstore.com/jbl-basspro-nano/?utm_source=instagram&utm_medium=organic_social&utm_campaign=laleh_reels&utm_content=20261128_basspro_nano",
+      "folder": "stories/2026-11-28",
+      "style": "poster"
     }
   ],
   "articles_used": [
@@ -1177,10 +1278,13 @@
       "idea": "آمپ چهار کانال برای باند جلو و عقب با مدل‌های موجود و زاویه جدید"
     },
     {
-      "idea": "بلک‌فرایدی باند جی‌بی‌ال Stage1 621F با تأیید موجودی و تخفیف روز"
+      "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
     },
     {
-      "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
+      "idea": "جی‌بی‌ال Stage3 607CF یا Club 64SQ برای ارتقای صدای جلو، فقط پس از تأیید مشخصات و موجودی"
+    },
+    {
+      "idea": "بلندگوی ۴ اینچ جی‌بی‌ال Stage3 427F یا اینفینیتی 4032CFX، انتخاب بر اساس ابعاد نصب تأییدشده"
     }
   ],
   "schedule_rule": "Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1313,6 +1417,17 @@
       "date": "2026-11-26",
       "finding": "ریچ25نوامبر224 در برابر میانگین هفت روز قبل716.4 حدود68.7درصد کمتر؛ بازدید326 تکراری و دنبال‌کنندگان مفقود، احتمال ناقص. آخرین روز کامل24نوامبر ریچ250، +2/-1 دنبال‌کننده. افت بیش از50درصد ریچ روز23 و24 نسبت به میانگین هفت روز پیش هر روز ادامه دارد. بهترین ریل هفته آمپ پایونیر19نوامبر2731views/45save/9share؛ ضعیف‌ترین در snapshot اینفینیتی25نوامبر152views، اما کمتر از24ساعت گذشته و قضاوت نهایی معتبر نیست. استوری داده کم و پراکنده؛ مقایسه معتبر سبک‌ها ممکن نیست.",
       "apply": "آزمایش دوم شروع سریع با باند JBL Stage2 634 موجود و تخفیف‌دار؛ محصول، مدل و پیام تخفیف از فریم صفر، تغییر نما حدود2.2ثانیه، CTA پایانی3ثانیه. انتشار دستی پنجشنبه20:30؛ پیشنهاد بازنشر به استوری و پاسخ فوری به دایرکت خرید."
+    },
+    {
+      "date": "2026-11-28",
+      "finding": "آمار27نوامبر ریچ35/بازدید53 عین26نوامبر و دنبال‌کنندگان مفقود، احتمال ناقص. آخرین روز کامل26نوامبر ریچ35، ورود0/خروج2. میانگین ریچ20تا26نوامبر520 است. در ریل‌های هفته64CSQ دستی/هوک نتیجه‌اول1550view و53.4درصد view-rate؛ کمترین A9 خودکار188view/35.4درصد است. سن متفاوت پست‌ها علت قطعی را ثابت نمی‌کند. برنده نگهداشت کنوود5200 با6.482ثانیه/54.8درصد است. ریل اینفینیتی25نوامبر377view/4.047ثانیه/34.1درصد، بهبود روشن نسبت به A9 ثابت نشد. داده انتشار ریل‌های26و27نوامبر نیامد و آزمایش سه ریل قابل جمع‌بندی نیست. داده استوری برای مقایسه سبک‌ها کافی نیست.",
+      "apply": "بازگشت به مقایسه کاربردی دو مدل موجود: Nano آمپ داخلی و FUSE نیازمند آمپ جدا. هوک مقایسه‌ای متفاوت، هر دو محصول و نام مدل از فریم صفر، قاعده انتخاب در پایان و یک CTA دایرکت مدل پخش. پس از20:30 بازنشر ریل در استوری و پاسخ به پیام خرید در ساعت اول."
+    },
+    {
+      "date": "2026-11-28",
+      "type": "weekly",
+      "finding": "بیشترین ویو هفته64CSQ1550؛ کمترین A9188؛ نرختماشای کنوود54.8درصد از فروش مستقیم اینفینیتی34.1درصد بیشتر است، با سن نابرابر. میانگین ریچ20تا26نوامبر520 در برابر13تا19نوامبر1212.6، حدود57.1درصد افت. دنبال‌کنندگان ثبت‌شده20نوامبر11391 به26نوامبر11388 رسید؛ جمع ورود18/خروج14 با این روند سازگار نیست، داده نیازمند بازنگری است. سفارش/فروش منتسب، دایرکت خرید و کلیک لینک داده نیامد.",
+      "apply": "هفته بعد مقایسه نیازمحور و قاعده انتخاب روشن آزمایش شود؛ پس از سه ریل با داده هم‌سن تصمیم گرفته شود و نتیجه فروش تنها با سند انتساب گزارش شود."
     }
   ],
   "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -1554,8 +1669,8 @@
       "followers_gained": 2.0,
       "followers_lost": 3.0,
       "followers": 11388.0,
-      "likely_incomplete": true,
-      "note": "views repeated at 300; followers metrics missing"
+      "previous_incomplete_note": "views repeated at 300; followers metrics missing",
+      "revision_note": "Follower metrics now returned in revised account snapshot."
     },
     {
       "date": "2026-11-20",
@@ -1605,24 +1720,44 @@
     {
       "date": "2026-11-24",
       "account_reach": 250.0,
-      "views": 326.0,
+      "views": 313.0,
       "accounts_engaged": 6.0,
       "followers_gained": 2.0,
       "followers_lost": 1.0,
       "followers": 11392.0,
-      "likely_incomplete": true,
-      "note": "reach repeats 171; follower metrics missing"
+      "previous_incomplete_note": "reach repeats 171; follower metrics missing",
+      "revision_note": "Follower metrics now returned in revised account snapshot."
     },
     {
       "date": "2026-11-25",
-      "account_reach": 224.0,
-      "views": 326.0,
-      "accounts_engaged": 7.0,
+      "account_reach": 433.0,
+      "views": 571.0,
+      "accounts_engaged": 12.0,
+      "followers_gained": 1.0,
+      "followers_lost": 2.0,
+      "followers": 11390.0,
+      "previous_incomplete_note": "views326 repeat previous day; follower metrics missing",
+      "revision_note": "Follower metrics now returned in revised account snapshot."
+    },
+    {
+      "date": "2026-11-26",
+      "account_reach": 35.0,
+      "views": 53.0,
+      "accounts_engaged": 0.0,
+      "followers_gained": 0.0,
+      "followers_lost": 2.0,
+      "followers": 11388.0
+    },
+    {
+      "date": "2026-11-27",
+      "account_reach": 35.0,
+      "views": 53.0,
+      "accounts_engaged": 0.0,
       "followers_gained": null,
       "followers_lost": null,
       "followers": null,
       "likely_incomplete": true,
-      "note": "views326 repeat previous day; follower metrics missing"
+      "note": "reach/views/engagement identical to previous day; followers missing"
     }
   ],
   "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -1819,7 +1954,8 @@
     "https://www.creator.kitchen/blog/how-to-write-a-reel-hook",
     "https://xertzproduction.com/blog/instagram-reels-hooks-for-brands.html",
     "https://www.sendible.com/insights/black-friday-social-media-post-ideas",
-    "https://later.com/blog/black-friday-social-media-posts/"
+    "https://later.com/blog/black-friday-social-media-posts/",
+    "https://getviralsnap.com/resources/instagram-reel-hook-taxonomy"
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline."

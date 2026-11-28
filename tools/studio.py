@@ -447,7 +447,7 @@ def build(spec, base: Path):
     els.append(El(lambda lt, k=l1: k.full, W / 2, y + l1.h / 2, 0, enter="none", depth=0.8))
     y += l1.h + 28
     l2 = KText(hk["l2"], 92 if reel else 76, "grad", max_w=W - 90, lines=1)
-    els.append(El(l2.frame, W / 2, y + (l2.h + 60) / 2, 0.15, enter="none", depth=0.8))
+    els.append(El((lambda lt, k=l2: k.full) if hk.get("instant_images") else l2.frame, W / 2, y + (l2.h + 60) / 2, 0 if hk.get("instant_images") else 0.15, enter="none", depth=0.8))
     y += l2.h + 40
     ims = hk.get("images", [])[:3]
     n = len(ims)
@@ -463,7 +463,7 @@ def build(spec, base: Path):
             spots = ([(W / 2, cyp - 330, 640, 330), (W * 0.29, cyp + 230, 440, 330), (W * 0.71, cyp + 230, 440, 330)]
                      if reel else [(W * 0.78, cyp, 320, 330), (W * 0.5, cyp, 320, 330), (W * 0.22, cyp, 320, 330)])
         for i, (p, (sx, sy, bw, bh)) in enumerate(zip(ims, spots)):
-            els.append(product_el(base / p, sx, sy, bw, bh, 0.25 + i * 0.22, rs(), side=1 if i % 2 == 0 else -1))
+            els.append(product_el(base / p, sx, sy, bw, bh, -1.0 if hk.get("instant_images") else 0.25 + i * 0.22, rs(), side=1 if i % 2 == 0 else -1))
     elif hk.get("big"):
         area_top, area_bot = y + 60, H - (300 if reel else 90)
         els.append(big_el(hk["big"], hk.get("big_sub"), W / 2, (area_top + area_bot) / 2, 0.3))

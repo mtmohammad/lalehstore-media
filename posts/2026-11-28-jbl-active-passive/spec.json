@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "seed": 2811,
+  "music": {
+    "mood": "house"
+  },
+  "hook": {
+    "l1": "ساب با آمپ داخلی",
+    "l2": "یا آمپ جدا؟",
+    "sub": "جی‌بی‌ال BassPro Nano / FUSE",
+    "images": [
+      "nano.webp",
+      "fuse.webp"
+    ],
+    "instant_images": true
+  },
+  "steps": [
+    {
+      "title": "آمپ جدا نمی‌خوای؟",
+      "products": [
+        {
+          "img": "nano.webp",
+          "caption": "جی‌بی‌ال BassPro Nano"
+        }
+      ],
+      "notes": [
+        "آمپ داخل باکس قرار دارد",
+        "توان اسمی ۱۰۰ وات"
+      ]
+    },
+    {
+      "title": "آمپ ساب جدا داری؟",
+      "products": [
+        {
+          "img": "fuse.webp",
+          "caption": "جی‌بی‌ال FUSE"
+        }
+      ],
+      "notes": [
+        "آمپلی فایر خارجی لازم دارد",
+        "دو ساب ووفر ۸ اینچ"
+      ]
+    },
+    {
+      "title": "اول تکلیف آمپ رو روشن کن",
+      "big": "آمپ داخلی یا جدا",
+      "big_sub": "انتخابت رو با آمپ هماهنگ کن",
+      "notes": [
+        "نانو آمپ داخلی دارد",
+        "فیوز آمپ خارجی می‌خواهد"
+      ]
+    }
+  ],
+  "outro": {
+    "l1": "مدل پخشت رو دایرکت کن",
+    "l2": "برای انتخاب ساب راهنماییت کنیم",
+    "warranty": "صوت ایران"
+  },
+  "export": {
+    "duration": 18,
+    "body_duration": 15,
+    "outro_duration": 3
+  }
+}
