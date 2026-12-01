@@ -223,10 +223,10 @@ def night(sp, P):
   <div style="font-weight:900;font-size:50px">{t(p_brand(sp))}</div>
   <div style="font-weight:500;font-size:30px;color:#c9d3ff">{t(sp["sub"])}</div></div>
 <div class="abs" style="left:240px;top:1470px;width:600px;height:60px;border-radius:50%;background:radial-gradient(ellipse,rgba(155,111,224,.7),transparent 70%)"></div>
-<img src="{p}" class="abs" style="left:330px;top:1105px;width:420px;filter:drop-shadow(0 0 40px rgba(155,111,224,.7))">
+<img src="{p}" class="abs" style="left:330px;top:1120px;width:420px;height:410px;object-fit:contain;filter:drop-shadow(0 0 40px rgba(155,111,224,.7))">
 <div class="abs" style="top:1560px;left:50px;right:50px;display:flex;gap:16px;direction:rtl">{cards}</div>
 <div class="abs" style="top:1705px;left:0;right:0;text-align:center;color:#c9d3ff;font-weight:700;font-size:28px">✅ {t(sp["warranty"])}</div>
-<div class="abs" style="top:1760px;left:0;right:0;display:flex;justify-content:center"><span class="cta" style="padding:12px 34px"><b>{t(sp.get("cta", "استعلام قیمت در دایرکت"))}</b></span></div>
+<div class="abs" style="top:1740px;left:0;right:0;display:flex;justify-content:center"><span class="cta" style="padding:8px 34px"><b>{t(sp.get("cta", "استعلام قیمت در دایرکت"))}</b></span></div>
 """
 
 
@@ -252,16 +252,26 @@ def render(spec_path, out_path):
         names.append(f"p{i}.png")
     mp.brand_lockup(120).save(tmp / "logo.png")
     body = {"poster": poster, "versus": versus, "night": night}[sp["style"]](sp, names)
-    (tmp / "s.html").write_text(f'<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+    (tmp / "fonts").symlink_to(HERE / "fonts", target_is_directory=True)
+    local_css = CSS.replace(F, "/fonts")
+    (tmp / "s.html").write_text(f'<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>{local_css}</style></head>'
                                 f'<body><div id="c">{body}</div></body></html>')
     from playwright.sync_api import sync_playwright
+    from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+    from functools import partial
+    from threading import Thread
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(tmp)))
+    Thread(target=server.serve_forever, daemon=True).start()
     with sync_playwright() as pw:
-        b = pw.chromium.launch()
+        import shutil
+        b = pw.chromium.launch(executable_path=shutil.which("chromium") or None)
         pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=2)
-        pg.goto((tmp / "s.html").as_uri())
+        pg.goto(f"http://127.0.0.1:{server.server_port}/s.html")
         pg.wait_for_timeout(800)
         pg.screenshot(path=str(tmp / "big.png"))
         b.close()
+    server.shutdown()
+    server.server_close()
     Image.open(tmp / "big.png").convert("RGB").resize((1080, 1920), Image.LANCZOS).save(out_path, quality=93)
     print("creative ok", out_path)
 

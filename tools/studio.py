@@ -548,6 +548,14 @@ def build(spec, base: Path):
         els.append(El(w_pill(oc["warranty"], 38), W / 2, yy, 1.15, enter="rise"))
     scenes.append(Scene(t0, 3.8, els, pans[(nsteps + 1) % 4], lead=0.3))
     t0 += 3.8
+    durations = spec.get("export", {}).get("scene_durations")
+    if durations is not None:
+        if len(durations) != len(scenes) or any(float(d) < 2 for d in durations):
+            raise ValueError("scene_durations must give at least 2 seconds per scene")
+        t0 = 0.0
+        for scene, duration in zip(scenes, durations):
+            scene.start, scene.dur = t0, float(duration)
+            t0 += scene.dur
     return scenes, t0
 
 

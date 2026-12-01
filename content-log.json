@@ -960,6 +960,33 @@
       "cta": "مدل پخشت رو دایرکت کن",
       "experiment": "post-campaign-use-case-comparison",
       "high_quality_local": "reel-hq.mp4"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "evening",
+      "type": "reel",
+      "category": "car audio",
+      "topic": "ساب جمع‌وجور برای صندوق کوچک",
+      "hook": "صندوقت کوچیکه؟ ساب رو جمع‌وجور بگیر",
+      "hook_type": "buyer-constraint",
+      "products": [
+        "JBL Stage 102"
+      ],
+      "sources": [
+        "https://lalehstore.com/jbl-stage-102/"
+      ],
+      "style": "studio",
+      "music": "internal: house C 118bpm seed1201",
+      "music_note": "Instagram audio search tool unavailable; internal music bed used",
+      "folder": "posts/2026-12-01-jbl-stage102",
+      "video": "reel.mp4",
+      "goal": "sales",
+      "cta": "مدل آمپت رو دایرکت کن",
+      "time": "20:30",
+      "status": "rendered; scheduling pending",
+      "stock_checked": "2026-12-01T14:56:57.944670+03:30",
+      "stock_evidence": "main product summary in-stock موجود; enabled add-to-cart",
+      "warranty": "12 ماه ضمانت صوت ایران کیش"
     }
   ],
   "stories": [
@@ -1145,6 +1172,16 @@
       "tracked_url": "https://lalehstore.com/jbl-basspro-nano/?utm_source=instagram&utm_medium=organic_social&utm_campaign=laleh_reels&utm_content=20261128_basspro_nano",
       "folder": "stories/2026-11-28",
       "style": "poster"
+    },
+    {
+      "date": "2026-12-01",
+      "product": "JBL Stage 102",
+      "url": "https://lalehstore.com/jbl-stage-102/",
+      "tracked_url": "https://lalehstore.com/jbl-stage-102/?utm_source=instagram&utm_medium=organic_social&utm_campaign=laleh_reels&utm_content=20261201_stage102",
+      "folder": "stories/2026-12-01",
+      "style": "night",
+      "goal": "sales",
+      "cta": "استعلام قیمت در دایرکت"
     }
   ],
   "articles_used": [
@@ -1263,9 +1300,6 @@
       ]
     },
     {
-      "idea": "ساب 10 اینچ برای صندوق کوچیک: جی بی ال Stage 102 یا یک ساب 10 اینچ موجود دیگه (فقط از صفحه محصول؛ زاویه: فضای صندوق و آمپ)"
-    },
-    {
       "idea": "باکس بسته یا دریچه دار؟ ساب 12 اینچ توی کدوم باکس (از متن صفحات GX1200 و Primus 1270؛ هوک obscured/label reveal)"
     },
     {
@@ -1285,6 +1319,12 @@
     },
     {
       "idea": "بلندگوی ۴ اینچ جی‌بی‌ال Stage3 427F یا اینفینیتی 4032CFX، انتخاب بر اساس ابعاد نصب تأییدشده"
+    },
+    {
+      "idea": "برای ساب Stage 102، انتخاب آمپ بر پایه225وات در4اهم؛ پس از30روز"
+    },
+    {
+      "idea": "آمپ دو کانال برای باند عقب، فقط مدل موجود و تکرارنشده"
     }
   ],
   "schedule_rule": "Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1428,6 +1468,11 @@
       "type": "weekly",
       "finding": "بیشترین ویو هفته64CSQ1550؛ کمترین A9188؛ نرختماشای کنوود54.8درصد از فروش مستقیم اینفینیتی34.1درصد بیشتر است، با سن نابرابر. میانگین ریچ20تا26نوامبر520 در برابر13تا19نوامبر1212.6، حدود57.1درصد افت. دنبال‌کنندگان ثبت‌شده20نوامبر11391 به26نوامبر11388 رسید؛ جمع ورود18/خروج14 با این روند سازگار نیست، داده نیازمند بازنگری است. سفارش/فروش منتسب، دایرکت خرید و کلیک لینک داده نیامد.",
       "apply": "هفته بعد مقایسه نیازمحور و قاعده انتخاب روشن آزمایش شود؛ پس از سه ریل با داده هم‌سن تصمیم گرفته شود و نتیجه فروش تنها با سند انتساب گزارش شود."
+    },
+    {
+      "date": "2026-12-01",
+      "finding": "دیروز reach21/views25 تکراری و followers ناقص؛ میانگین هفت روز کامل 158.1. بهترین ریل بازه 24-30 نوامبر اینفینیتی6530CX با382بازدید؛ پست و استوری داده نیامد. علت افت معلوم نیست.",
+      "apply": "هوک موقعیت خرید با محصول از فریم صفر؛ ساب 10 اینچ برای صندوق کوچک و CTA دایرکت مدل آمپ."
     }
   ],
   "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -1718,15 +1763,31 @@
       "followers": 11390.0
     },
     {
+      "date": "2026-11-26",
+      "account_reach": 77.0,
+      "views": 144.0,
+      "accounts_engaged": 2.0,
+      "followers_gained": 0.0,
+      "followers_lost": 2.0,
+      "followers": 11388.0
+    },
+    {
+      "date": "2026-11-27",
+      "account_reach": 51.0,
+      "views": 72.0,
+      "accounts_engaged": 0.0,
+      "followers_gained": 1.0,
+      "followers_lost": 0.0,
+      "followers": 11389.0
+    },
+    {
       "date": "2026-11-24",
       "account_reach": 250.0,
       "views": 313.0,
       "accounts_engaged": 6.0,
       "followers_gained": 2.0,
       "followers_lost": 1.0,
-      "followers": 11392.0,
-      "previous_incomplete_note": "reach repeats 171; follower metrics missing",
-      "revision_note": "Follower metrics now returned in revised account snapshot."
+      "followers": 11392.0
     },
     {
       "date": "2026-11-25",
@@ -1735,29 +1796,36 @@
       "accounts_engaged": 12.0,
       "followers_gained": 1.0,
       "followers_lost": 2.0,
-      "followers": 11390.0,
-      "previous_incomplete_note": "views326 repeat previous day; follower metrics missing",
-      "revision_note": "Follower metrics now returned in revised account snapshot."
+      "followers": 11390.0
     },
     {
-      "date": "2026-11-26",
-      "account_reach": 35.0,
-      "views": 53.0,
-      "accounts_engaged": 0.0,
-      "followers_gained": 0.0,
-      "followers_lost": 2.0,
-      "followers": 11388.0
-    },
-    {
-      "date": "2026-11-27",
-      "account_reach": 35.0,
-      "views": 53.0,
+      "date": "2026-11-30",
+      "account_reach": 21.0,
+      "views": 25.0,
       "accounts_engaged": 0.0,
       "followers_gained": null,
       "followers_lost": null,
       "followers": null,
       "likely_incomplete": true,
-      "note": "reach/views/engagement identical to previous day; followers missing"
+      "note": "reach/views repeat previous day; followers missing"
+    },
+    {
+      "date": "2026-11-28",
+      "account_reach": 50.0,
+      "views": 62.0,
+      "accounts_engaged": 1.0,
+      "followers_gained": 0.0,
+      "followers_lost": 1.0,
+      "followers": 11388.0
+    },
+    {
+      "date": "2026-11-29",
+      "account_reach": 21.0,
+      "views": 25.0,
+      "accounts_engaged": 1.0,
+      "followers_gained": 0.0,
+      "followers_lost": 0.0,
+      "followers": 11388.0
     }
   ],
   "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -1936,6 +2004,11 @@
       "type": "direct-offer",
       "template": "[دسته + برند + مدل] تخفیف خورد!",
       "example": "باند جی‌بی‌ال Stage2 634 تخفیف خورد!"
+    },
+    {
+      "type": "buyer-constraint",
+      "template": "[محدودیت خریدار]؟ [انتخاب متناسب]",
+      "example": "صندوقت کوچیکه؟ ساب رو جمع‌وجور بگیر"
     }
   ],
   "hook_bank_sources": [
@@ -1955,7 +2028,8 @@
     "https://xertzproduction.com/blog/instagram-reels-hooks-for-brands.html",
     "https://www.sendible.com/insights/black-friday-social-media-post-ideas",
     "https://later.com/blog/black-friday-social-media-posts/",
-    "https://getviralsnap.com/resources/instagram-reel-hook-taxonomy"
+    "https://getviralsnap.com/resources/instagram-reel-hook-taxonomy",
+    "https://studio.viton13.com/guides/instagram-reels-that-sell (read 2026-12-01; buyer situation and one CTA)"
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline."
