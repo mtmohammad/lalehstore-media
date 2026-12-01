@@ -983,10 +983,13 @@
       "goal": "sales",
       "cta": "مدل آمپت رو دایرکت کن",
       "time": "20:30",
-      "status": "rendered; scheduling pending",
-      "stock_checked": "2026-12-01T14:56:57.944670+03:30",
+      "status": "scheduled",
+      "stock_checked": "2026-12-01T15:07:40.368051+03:30",
       "stock_evidence": "main product summary in-stock موجود; enabled add-to-cart",
-      "warranty": "12 ماه ضمانت صوت ایران کیش"
+      "warranty": "12 ماه ضمانت صوت ایران کیش",
+      "metricool_id": 449253956,
+      "metricool_uuid": "-1795134732876755396",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-1795134732876755396"
     }
   ],
   "stories": [
