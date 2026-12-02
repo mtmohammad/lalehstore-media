@@ -990,6 +990,32 @@
       "metricool_id": 449253956,
       "metricool_uuid": "-1795134732876755396",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-1795134732876755396"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "evening",
+      "type": "reel",
+      "category": "car audio",
+      "topic": "آمپ چهار کانال برای باند جلو و عقب",
+      "hook": "باند جلو و عقب؛ با یک آمپ چهار کانال",
+      "hook_type": "clear premise",
+      "products": [
+        "Infinity Alpha 2804A"
+      ],
+      "sources": [
+        "https://lalehstore.com/infinity-alpha-2804a/"
+      ],
+      "style": "studio",
+      "music": "internal: pop seed1202",
+      "folder": "posts/2026-12-02-infinity-2804a",
+      "video": "reel.mp4",
+      "goal": "sales",
+      "cta": "مدل باندت رو دایرکت کن",
+      "time": "20:30",
+      "status": "rendered; scheduling pending",
+      "stock_checked": "2026-12-02T16:44:24.717303+03:30",
+      "stock_evidence": "main model page says موجود; enabled add-to-cart",
+      "warranty": "12 ماه ضمانت صوت ایران کیش"
     }
   ],
   "stories": [
@@ -1185,6 +1211,16 @@
       "style": "night",
       "goal": "sales",
       "cta": "استعلام قیمت در دایرکت"
+    },
+    {
+      "date": "2026-12-02",
+      "product": "Infinity Alpha 2804A",
+      "url": "https://lalehstore.com/infinity-alpha-2804a/",
+      "tracked_url": "https://lalehstore.com/infinity-alpha-2804a/?utm_source=instagram&utm_medium=organic_social&utm_campaign=laleh_reels&utm_content=20261202_alpha2804a",
+      "folder": "stories/2026-12-02",
+      "style": "poster",
+      "goal": "sales",
+      "cta": "استعلام قیمت در دایرکت"
     }
   ],
   "articles_used": [
@@ -1312,9 +1348,6 @@
       "idea": "پاوربانک برای سفر طولانی، با بررسی ظرفیت و درگاه مدل‌های موجود"
     },
     {
-      "idea": "آمپ چهار کانال برای باند جلو و عقب با مدل‌های موجود و زاویه جدید"
-    },
-    {
       "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
     },
     {
@@ -1328,6 +1361,9 @@
     },
     {
       "idea": "آمپ دو کانال برای باند عقب، فقط مدل موجود و تکرارنشده"
+    },
+    {
+      "idea": "برای باند روی پخش ساده، مدل موجود با توان و حساسیت مستند؛ تکرارنشده در30روز"
     }
   ],
   "schedule_rule": "Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2032,7 +2068,8 @@
     "https://www.sendible.com/insights/black-friday-social-media-post-ideas",
     "https://later.com/blog/black-friday-social-media-posts/",
     "https://getviralsnap.com/resources/instagram-reel-hook-taxonomy",
-    "https://studio.viton13.com/guides/instagram-reels-that-sell (read 2026-12-01; buyer situation and one CTA)"
+    "https://studio.viton13.com/guides/instagram-reels-that-sell (read 2026-12-01; buyer situation and one CTA)",
+    "https://www.bereel.pro/blog/turn-product-photos-into-on-brand-instagram-reels (read 2026-12-02; buyer question maps to product photo)"
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline."

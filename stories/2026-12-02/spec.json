@@ -1,0 +1,38 @@
+{
+  "style": "poster",
+  "tag": "",
+  "headline": "یک آمپ چهار کانال",
+  "sub": "آمپلی فایر خودرو",
+  "products": [
+    {
+      "img": "product.webp",
+      "brand": "اینفینیتی",
+      "model": "Alpha 2804A"
+    }
+  ],
+  "big": {
+    "v": "70W",
+    "k": "هر کانال در ۴ اهم"
+  },
+  "specs": [
+    {
+      "k": "کانال",
+      "v": "4 CH"
+    },
+    {
+      "k": "کلاس",
+      "v": "AB"
+    },
+    {
+      "k": "توان RMS",
+      "v": "4 × 70W"
+    },
+    {
+      "k": "امپدانس",
+      "v": "4 ohm"
+    }
+  ],
+  "ticker": "INFINITY • ALPHA 2804A • FOUR CHANNEL • CLASS AB",
+  "warranty": "12 ماه ضمانت صوت ایران کیش",
+  "cta": "استعلام قیمت در دایرکت"
+}
