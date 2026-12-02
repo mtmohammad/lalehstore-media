@@ -1012,10 +1012,13 @@
       "goal": "sales",
       "cta": "مدل باندت رو دایرکت کن",
       "time": "20:30",
-      "status": "rendered; scheduling pending",
-      "stock_checked": "2026-12-02T16:44:24.717303+03:30",
+      "status": "scheduled",
+      "stock_checked": "2026-12-02T16:46:22.427040+03:30",
       "stock_evidence": "main model page says موجود; enabled add-to-cart",
-      "warranty": "12 ماه ضمانت صوت ایران کیش"
+      "warranty": "12 ماه ضمانت صوت ایران کیش",
+      "metricool_id": 450971463,
+      "metricool_uuid": "9200225694698261113",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=9200225694698261113"
     }
   ],
   "stories": [
