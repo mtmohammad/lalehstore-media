@@ -200,3 +200,25 @@ assert len(category["title"]) <= 60 and len(category["description"]) <= 160, (le
 os.makedirs("seo/blocks", exist_ok=True)
 json.dump({"category": category, "products": products, "oos": oos}, open("seo/blocks/2026-12-03.json", "w"), ensure_ascii=False, indent=1)
 print("ok", len(oos), sum(1 for o in oos if o["block"]))
+
+# ---------------- fix: category 3086 block (2026-11-16 table was flattened by the REST term save) ----------------
+car_rows = [
+    [model("باند گرد کاروزریا", "CRX-505", S + "/carozeria-crx-505/"), "5 اینچ", "-", "4", "91"],
+    [model("باند گرد کاروزریا", "CRX-616", S + "/carozeria-crx-616/"), "6.5 اینچ", "70", "4", "89"],
+    [model("باند بیضی کاروزریا", "CRX-6986", S + "/carozeria-crx-6986/"), "9×6", "110", "4", "90"],
+    [model("باند بیضی کاروزریا", "CRX-6960", S + "/carozeria-crx-6960/"), "9×6", "100", "4", "90"],
+    [model("باند بیضی کاروزریا", "CRX-6946", S + "/carozeria-crx-6946/"), "9×6", "100", "4", "90"],
+    [model("باند بیضی کاروزریا", "CRX-6926", S + "/carozeria-crx-6926/"), "9×6", "-", "4", "90"],
+    [model("باند بیضی کاروزریا", "CRX-6970", S + "/باند-کاروزریا-6970/"), "9×6", "120", "4", "90"],
+]
+fix3086 = block("\n".join([
+    "<h2>مدل‌های موجود باند کاروزریا</h2>",
+    P + "جدول زیر باندهای کاروزریای موجود در انبار لاله استور را با مشخصات صفحه هر محصول نشان می‌دهد. لاله استور نمایندگی کاروزریا است و همه این مدل‌ها «12 ماه گارانتی» دارند؛ قیمت روز را در صفحه هر مدل ببینید.</p>",
+    table(["مدل", "سایز", "توان RMS (وات)", "مقاومت (اهم)", "حساسیت (dB)"], car_rows),
+    P + "اگر باند جی بی ال یا کنوود را هم مقایسه می‌کنید، دسته‌های " + a(S + "/car-speaker/jbl-car-speaker/", "باند جی بی ال") + " و "
+    + a(S + "/car-speaker/kenwood-car-speaker/", "باند کنوود") + " را ببینید.</p>",
+]))
+d = json.load(open("seo/blocks/2026-12-03.json"))
+d["fix_3086"] = {"id": 3086, "block": fix3086}
+json.dump(d, open("seo/blocks/2026-12-03.json", "w"), ensure_ascii=False, indent=1)
+print("fix_3086 ok")
