@@ -25,6 +25,10 @@ Rank Math title/description/robots). The repo is public: never commit nonces, co
 4. Search Console MCP (`Google_Search_Console`, property `https://lalehstore.com/`) for the queries of each page
    you touch (last 90 days, `get_search_by_page_query`). Unavailable → continue without, say so in the log.
 
+## Priority items (read first)
+`queue.priority`: items whose `date` is today (or earlier and not done) are done FIRST and count toward the quota below.
+Mark each `status: done <date>` (or why it was skipped) and mention it in the log and the report.
+
 ## Daily quota (in this order; stop early rather than rush)
 A. **1 category** from `queue.categories` (status todo).
 B. **4 in-stock brand products** from `queue.products`.

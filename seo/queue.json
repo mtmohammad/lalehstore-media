@@ -18,6 +18,14 @@
    "status": "done 2026-12-03"
   },
   {
+   "id": 3087,
+   "url": "https://lalehstore.com/car-speaker/kenwood-car-speaker/",
+   "name": "بلندگو کنوود (Kenwood)",
+   "brand": "kenwood",
+   "type": "speaker",
+   "status": "todo"
+  },
+  {
    "id": 3082,
    "url": "https://lalehstore.com/car-speaker/jbl-car-speaker/",
    "name": "بلندگو جی بی ال",
@@ -54,14 +62,6 @@
    "url": "https://lalehstore.com/car-speaker/infinity-car-speakers/",
    "name": "بلندگو خودرو اینفینیتی (Infinity)",
    "brand": "infinity",
-   "type": "speaker",
-   "status": "todo"
-  },
-  {
-   "id": 3087,
-   "url": "https://lalehstore.com/car-speaker/kenwood-car-speaker/",
-   "name": "بلندگو کنوود (Kenwood)",
-   "brand": "kenwood",
    "type": "speaker",
    "status": "todo"
   },
@@ -1031,6 +1031,214 @@
    "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
+   "id": 43150,
+   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-جی-بی-ال-مدل-partybox-ultimate/",
+   "name": "اسپیکر بلوتوثی جی بی ال مدل PartyBox Ultimate",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 4,
+   "clk60": 1,
+   "bucket": "review",
+   "status": "todo"
+  },
+  {
+   "id": 36106,
+   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-قابل-حمل-جی-بی-ال-مدل-flip-6/",
+   "name": "اسپیکر بلوتوثی قابل حمل جی بی ال مدل Flip 6 ا JBL Flip 6 Portable Bluetooth Speaker",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 27526,
+   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-جی-بی-ال-مدل-charge-5/",
+   "name": "اسپیکر بلوتوثی جی بی ال مدل Charge 5 (اصل) ا JBL Charge 5",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 27573,
+   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-pulse-4/",
+   "name": "اسپیکر جی بی ال pulse 4",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 26607,
+   "url": "https://lalehstore.com/جی-بی-ال-پارتی-باکس-710/",
+   "name": "جی بی ال پارتی باکس 710 | jbl party box 710",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 23879,
+   "url": "https://lalehstore.com/پارتی-باکس-110/",
+   "name": "اسپیکر جی بی ال پارتی باکس ۱۱۰",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 24059,
+   "url": "https://lalehstore.com/اسپیکر-jbl-clip-4/",
+   "name": "اسپیکر jbl clip 4",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 22290,
+   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-قابل-حمل-جی-بی-ال-مدل-boombox-2/",
+   "name": "اسپیکر جی بی ال مدل Boombox 2",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 22041,
+   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-charge-4/",
+   "name": "اسپیکر جی بی ال مدل charge 4",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 21751,
+   "url": "https://lalehstore.com/اسپیکر-jbl-go-3/",
+   "name": "اسپیکر jbl go 3 ا jbl go3",
+   "cats": [
+    "اسپیکر بلوتوثی",
+    "اسپیکر جی بی ال (jbl)"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 21219,
+   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-on-the-go/",
+   "name": "اسپیکر جی بی ال مدل پارتی باکس ON THE GO",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 20881,
+   "url": "https://lalehstore.com/جی-بی-ال-پارتی-باکس-1000/",
+   "name": "اسپیکر جی بی ال مدل پارتی باکس 1000",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 20662,
+   "url": "https://lalehstore.com/جی-بی-ال-اکستریم-3/",
+   "name": "اسپیکر جی بی ال مدل اکستریم 3",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 20574,
+   "url": "https://lalehstore.com/پارتی-باکس-100/",
+   "name": "اسپیکر جی بی ال مدل پارتی باکس 100",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 20409,
+   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-300/",
+   "name": "اسپیکر جی بی ال مدل پارتی باکس 300",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
+   "id": 20371,
+   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-310/",
+   "name": "اسپیکر جی بی ال مدل پارتی باکس 310",
+   "cats": [
+    "اسپیکر جی بی ال (jbl)",
+    "اسپیکر بلوتوثی"
+   ],
+   "imp60": 0,
+   "clk60": 0,
+   "bucket": "noindex-candidate",
+   "status": "todo"
+  },
+  {
    "id": 20212,
    "url": "https://lalehstore.com/آنتن-جی-بی-مدل-کلاسیک/",
    "name": "آنتن جی بی مدل کلاسیک",
@@ -1430,19 +1638,6 @@
    ],
    "imp60": 4,
    "clk60": 0,
-   "bucket": "review",
-   "status": "todo"
-  },
-  {
-   "id": 43150,
-   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-جی-بی-ال-مدل-partybox-ultimate/",
-   "name": "اسپیکر بلوتوثی جی بی ال مدل PartyBox Ultimate",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 4,
-   "clk60": 1,
    "bucket": "review",
    "status": "todo"
   },
@@ -2430,19 +2625,6 @@
    "status": "todo"
   },
   {
-   "id": 36106,
-   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-قابل-حمل-جی-بی-ال-مدل-flip-6/",
-   "name": "اسپیکر بلوتوثی قابل حمل جی بی ال مدل Flip 6 ا JBL Flip 6 Portable Bluetooth Speaker",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 35732,
    "url": "https://lalehstore.com/ساندبار-جی-بی-ال-مدل-bar-21-deep-bass-mk2/",
    "name": "ساندبار جی بی ال مدل Bar 2.1 Deep Bass MK2 ا JBL 2.1 Deep Bass MK2",
@@ -2843,19 +3025,6 @@
    "status": "todo"
   },
   {
-   "id": 27526,
-   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-جی-بی-ال-مدل-charge-5/",
-   "name": "اسپیکر بلوتوثی جی بی ال مدل Charge 5 (اصل) ا JBL Charge 5",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 26818,
    "url": "https://lalehstore.com/هدست-steelseries-arctis-3/",
    "name": "هدست Steelseries Arctis 3",
@@ -2966,19 +3135,6 @@
    "cats": [
     "اسپیکر بلوتوثی",
     "اسپیکر انکر"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 27573,
-   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-pulse-4/",
-   "name": "اسپیکر جی بی ال pulse 4",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -3190,19 +3346,6 @@
    "cats": [
     "هدست و هدفون گیمینگ",
     "هدست استیل سریز"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 26607,
-   "url": "https://lalehstore.com/جی-بی-ال-پارتی-باکس-710/",
-   "name": "جی بی ال پارتی باکس 710 | jbl party box 710",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -3617,38 +3760,12 @@
    "status": "todo"
   },
   {
-   "id": 23879,
-   "url": "https://lalehstore.com/پارتی-باکس-110/",
-   "name": "اسپیکر جی بی ال پارتی باکس ۱۱۰",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 24030,
    "url": "https://lalehstore.com/اسپیکر-تسکو-2385/",
    "name": "اسپیکر بلوتوثی پرتابل تسکو مدل TS 2385",
    "cats": [
     "اسپیکر بلوتوثی",
     "اسپیکر تسکو"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 24059,
-   "url": "https://lalehstore.com/اسپیکر-jbl-clip-4/",
-   "name": "اسپیکر jbl clip 4",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -3713,19 +3830,6 @@
    "status": "todo"
   },
   {
-   "id": 22290,
-   "url": "https://lalehstore.com/اسپیکر-بلوتوثی-قابل-حمل-جی-بی-ال-مدل-boombox-2/",
-   "name": "اسپیکر جی بی ال مدل Boombox 2",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 22275,
    "url": "https://lalehstore.com/اسپیکر-سونی-v83d/",
    "name": "اسپیکر سونی مدل V83D",
@@ -3765,19 +3869,6 @@
    "status": "todo"
   },
   {
-   "id": 22041,
-   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-charge-4/",
-   "name": "اسپیکر جی بی ال مدل charge 4",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 21960,
    "url": "https://lalehstore.com/اسپیکر-سونی-v43/",
    "name": "اسپیکر سونی مدل MHC-V43D",
@@ -3810,19 +3901,6 @@
    "cats": [
     "هدفون بلوتوث دار",
     "هدفون جی بی ال"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 21751,
-   "url": "https://lalehstore.com/اسپیکر-jbl-go-3/",
-   "name": "اسپیکر jbl go 3 ا jbl go3",
-   "cats": [
-    "اسپیکر بلوتوثی",
-    "اسپیکر جی بی ال (jbl)"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -4061,19 +4139,6 @@
    "status": "todo"
   },
   {
-   "id": 21219,
-   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-on-the-go/",
-   "name": "اسپیکر جی بی ال مدل پارتی باکس ON THE GO",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 21178,
    "url": "https://lalehstore.com/پخش-سناتور-9000/",
    "name": "رادیو پخش سناتور مدل 9000",
@@ -4178,19 +4243,6 @@
    "status": "todo"
   },
   {
-   "id": 20881,
-   "url": "https://lalehstore.com/جی-بی-ال-پارتی-باکس-1000/",
-   "name": "اسپیکر جی بی ال مدل پارتی باکس 1000",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 20859,
    "url": "https://lalehstore.com/اسپیکر-سونی-v21/",
    "name": "اسپیکر سونی مدل MHC-V21D",
@@ -4223,19 +4275,6 @@
    "cats": [
     "هدفون جی بی ال",
     "هدفون بلوتوث دار"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 20662,
-   "url": "https://lalehstore.com/جی-بی-ال-اکستریم-3/",
-   "name": "اسپیکر جی بی ال مدل اکستریم 3",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -4282,19 +4321,6 @@
    "status": "todo"
   },
   {
-   "id": 20574,
-   "url": "https://lalehstore.com/پارتی-باکس-100/",
-   "name": "اسپیکر جی بی ال مدل پارتی باکس 100",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
    "id": 20443,
    "url": "https://lalehstore.com/باند-گرد-پایونیر-1687/",
    "name": "باند گرد پایونیر 1687",
@@ -4327,32 +4353,6 @@
    "cats": [
     "آمپلی فایر پایونیر (Pioneer)",
     "آمپلی فایر"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 20409,
-   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-300/",
-   "name": "اسپیکر جی بی ال مدل پارتی باکس 300",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
-   ],
-   "imp60": 0,
-   "clk60": 0,
-   "bucket": "noindex-candidate",
-   "status": "todo"
-  },
-  {
-   "id": 20371,
-   "url": "https://lalehstore.com/اسپیکر-جی-بی-ال-مدل-پارتی-باکس-310/",
-   "name": "اسپیکر جی بی ال مدل پارتی باکس 310",
-   "cats": [
-    "اسپیکر جی بی ال (jbl)",
-    "اسپیکر بلوتوثی"
    ],
    "imp60": 0,
    "clk60": 0,
@@ -7816,5 +7816,65 @@
    "status": "done 2026-12-03 (keep + specs title + replacement block)"
   }
  ],
- "drafts_note": "2026-11-16: 31 old out-of-stock drafts already 301-redirect (one 410) to successors -> left as drafts on purpose. 5 new in-stock drafts (57403-57412, created 15-16 Nov) left for Mohammad's review; 57411 has no image."
+ "drafts_note": "2026-11-16: 31 old out-of-stock drafts already 301-redirect (one 410) to successors -> left as drafts on purpose. 5 new in-stock drafts (57403-57412, created 15-16 Nov) left for Mohammad's review; 57411 has no image.",
+ "priority": [
+  {
+   "date": "2026-12-04",
+   "task": "category",
+   "id": 3087,
+   "note": "Kenwood speaker category first (GSC 3 months: 240 impressions, position 13.7, 1 click; query «باند کنوود» position 18)."
+  },
+  {
+   "date": "2026-12-04",
+   "task": "product",
+   "id": 56418,
+   "note": "GX1200: in-stock template. Old URL /ساب-جی-بی-ال-1000/ (draft 12776, JBL CS1214) already 301s here (1,543 impressions/3 months). Add one sentence in the block: «ساب جی بی ال 1000 قدیمی (CS1214) دیگر تولید نمی‌شود؛ GX1200 جایگزین آن است» with a link to post 57204 /jbl-1000-subwoofer-rms/ (anchor «ساب جی بی ال 1000 چند وات RMS است»). Focus keyword may include «ساب جی بی ال 1000» only if that query appears for this page in GSC."
+  },
+  {
+   "date": "2026-12-04",
+   "task": "product",
+   "id": 56421,
+   "note": "Club WS1200: in-stock template; title starts «ساب کم عمق جی بی ال Club WS1200» (113 impressions, position 7, 1 click)."
+  },
+  {
+   "date": "2026-12-04",
+   "task": "product-ctr",
+   "id": 56422,
+   "note": "A1500HI CTR fix (233 impressions, position 7.45, 1 click; query «قیمت ساب جی بی ال 1500» 42 impressions 0 clicks). Rank Math title/description only (block exists from 2026-11-16): title «ساب جی بی ال 1500 (A1500HI) 12 اینچ | مشخصات و قیمت روز», description with 325 وات RMS, 4 اهم, گارانتی. Counts as one of the 4 products."
+  },
+  {
+   "date": "2026-12-04",
+   "task": "out_of_stock",
+   "ids": [
+    43150,
+    36106,
+    27526,
+    27573,
+    26607,
+    23879,
+    24059,
+    22290,
+    22041,
+    21751,
+    21219,
+    20881,
+    20662,
+    20574,
+    20409,
+    20371
+   ],
+   "note": "All 19 JBL Bluetooth speakers (category 4734) are out of stock (3 done 2026-11-16). Do these 16 first (normal policy); the other 9 from the queue. Do NOT optimise category 4734 for «خرید/قیمت اسپیکر جی بی ال» while nothing is in stock; ask Mohammad in the report whether they will be restocked."
+  },
+  {
+   "date": "2026-12-05",
+   "task": "category",
+   "id": 3082,
+   "note": "Next category from queue (JBL speaker)."
+  },
+  {
+   "date": "2026-12-05",
+   "task": "review",
+   "note": "Saturday: 7 vs previous 7 days for all pages touched on 2026-11-16 and 2026-12-03/04 (GSC page filter). Category 3086: query «باند کاروزریا» CTR 1.9% at position 6.8 (3 months) — if CTR since 2026-11-17 is still < 3%, rewrite its Rank Math title/description (keep «باند کاروزریا» at the start, keep the «ساخت کجاست» answer in the text). Note in log which of the 12 titles of seo/2026-11-16 improved (full 28-day review on 2026-12-14)."
+  }
+ ]
 }
