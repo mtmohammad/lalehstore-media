@@ -24,13 +24,14 @@ Every `<table>` must be wrapped so it never overflows the phone screen, and its 
 - max 6 columns; before publishing, screenshot the live post at 390 px width (Playwright, is_mobile) and check
   the page has no horizontal overflow (`document.documentElement.scrollWidth == innerWidth`) and rows are aligned.
 
-## Stock check + «موجود نیست» (Mohammad, 1405-09-12) — required every run
+## Stock check before writing (Mohammad, 1405-09-12) — required every run
 - Before writing ANY sentence about availability (in the new article, and before touching any existing post),
   re-check stock the same day: `GET /wp-json/wc/v3/products/<id>?_fields=stock_status` (logged-in tab) or Store API
   `is_in_stock`. Never copy availability from the plan doc, blog-log, an older article or a product description.
-- Out-of-stock / old products: write only «موجود نیست» (e.g. «کامپوننت جی بی ال <bdi dir="ltr">Stage3 607C</bdi>: موجود نیست.»,
-  table cell `<small>موجود نیست</small>`). No «در حال حاضر … در انبار لاله استور»، no «موجودی را دنبال کنید»، no alternatives list.
-- If a product an earlier post calls «موجود نیست» is back in stock, fix that line in the same run (and link it).
+- Out-of-stock product published in the last 6 months (product `date`): don't mention it as unavailable at all;
+  suggest its in-stock successor instead (e.g. Stage3 607C → Stage3 607CF).
+- Older out-of-stock products: name them as before (e.g. «این مدل در حال حاضر در لاله استور موجود نیست») and point to in-stock alternatives.
+- If a product an earlier post calls unavailable is back in stock, fix that line in the same run (and link it).
 
 ## Search Console drives the angle (Mohammad, 1405-08-25)
 Before writing, pull the row's keyword family from Search Console (MCP `Google_Search_Console`, property

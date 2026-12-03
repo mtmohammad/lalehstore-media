@@ -152,8 +152,12 @@ R = {
 
 
 def oos_block(reps):
-    # Mohammad 1405-09-12: old / out-of-stock products get only «موجود نیست» (no replacement list)
-    return block('<p style="font-weight:700">موجود نیست</p>')
+    lis = "".join(f'<li><a href="{S}{R[r][0]}">{R[r][1]}</a></li>' for r in reps)
+    return block('<div style="border:1px solid #e3e3e3;border-radius:10px;padding:12px 16px;margin:0 0 1.5em;background:#fafafa">'
+                 '<p style="margin:0 0 6px;font-weight:700">این مدل در حال حاضر موجود نیست.</p>'
+                 '<p style="margin:0 0 6px">مدل‌های موجود هم‌رده:</p>'
+                 f'<ul style="margin:0">{lis}</ul></div>')
+# Mohammad 1405-09-12: no block for out-of-stock products published in the last 6 months; re-check stock first.
 
 
 T = " (مدل قدیمی) | لاله استور"

@@ -21,3 +21,13 @@ Rule: re-check stock before writing; old / out-of-stock products show only «م�
 - 57368 pillar کامپوننت: «مدل‌هایی که فعلاً موجود نیستند» → «Stage3 607C: موجود نیست.» + Club 64C/64CSQ now in stock (linked, + link to post 58202).
 - 57303: Premier PRG-11000 (13365, outofstock) → «موجود نیست.» / table `<small>موجود نیست</small>`.
 - 57254: mono amp (none in stock) → «آمپ مونو؛ موجود نیست.» and «آمپ مونو: موجود نیست.»
+
+## Revision (same day, Mohammad's follow-up)
+- Rule now: out-of-stock products published in the last 6 months → no block at all; older out-of-stock products →
+  the original block («این مدل در حال حاضر موجود نیست.» + «مدل‌های موجود هم‌رده» linked list). Stock re-checked first.
+- 56349 Stage3 607C (published 2026-10-17, outofstock) → ls-seo block removed entirely.
+- 56487 Club 64C (instock) → no block (unchanged from the first pass).
+- 35 older outofstock products → original block restored byte-for-byte; all 32 replacement products re-checked: published + instock.
+- Pillar 57368: the 607C line removed; section now «کامپوننت‌های Club و Stage3 جی بی ال» with Club 64C/64CSQ and
+  Stage3 607CF (instock, 50 W RMS, 3 Ω, 92 dB, depth 48.5 mm from its product page) linked.
+- 57303 (Premier) and 57254 (mono amp) wording restored to the original text.

@@ -65,13 +65,14 @@ D. Pending one-off items in `seo/2026-11-16/` (12 titles) on the first run that 
 - Every image `alt` = product name (POST `/wp-json/wp/v2/media/<id>` `{alt_text}`), only if empty.
 
 ### C. Out-of-stock policy
-Always re-check `stock_status` right before writing. A product back in stock: remove its «موجود نیست» block.
+Always re-check `stock_status` right before writing (the product and every replacement). A product back in stock: remove its block.
+**Products published in the last 6 months (product `date`) that are out of stock get NO block at all** (Mohammad 1405-09-12).
  (decided 1405-08-25: most will not return)
 For each item first get its Search Console impressions for the last **12 months** (page filter equals URL):
 1. **≥ 30 impressions in 12 months → keep indexed.** Title `مشخصات {نام} {کد} (مدل قدیمی) | لاله استور`, no
-   «خرید/قیمت» in the title; add an ls-seo block at the top with ONLY `<p style="font-weight:700">موجود نیست</p>` (Mohammad 1405-09-12:
-   no replacement list for old products). Keep the spec content.
-2. **1–29 impressions → keep indexed**, add only the «موجود نیست» block (no title change).
+   «خرید/قیمت» in the title; add an ls-seo block at the top: «این مدل در حال حاضر موجود نیست.» + 1–3 in-stock
+   replacements of the same type (brand first, then similar size/RMS) as linked cards (each re-checked in stock). Keep the spec content.
+2. **1–29 impressions → keep indexed**, add only the replacement block (no title change).
 3. **0 impressions in 12 months → noindex, follow** via Rank Math (`rank_math_robots: ["noindex","follow"]`).
    Page stays live (no delete, no redirect, no draft), drops out of the sitemap automatically. Reversible.
 Never delete or redirect a product. Never change stock status, price or the product name.
