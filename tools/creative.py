@@ -230,6 +230,74 @@ def night(sp, P):
 """
 
 
+# ---------------------------------------------------------------- cover (reel cover, 2026-12-03)
+def cover(sp, P):
+    """Reel cover 1080x1920: thumbnail look. Everything important sits inside the centre
+    1080x1350 (y 285..1635) so the 4:5 profile-grid crop keeps it."""
+    hl = sp["headline"]                       # max ~3 words, huge
+    hl2 = sp.get("headline2", "")             # optional second line, yellow highlight box
+    p = P[0]
+    badge = sp.get("badge", "")
+    big = sp.get("big")
+    big_html = ""
+    if big:
+        big_html = (f'<div class="abs" style="left:56px;top:1170px;transform:rotate(-6deg);background:#fff;border-radius:36px;'
+                    f'padding:18px 34px;box-shadow:0 24px 50px rgba(20,18,43,.35);text-align:center">'
+                    f'<div style="font-family:M;font-size:92px;line-height:1;direction:ltr" class="gt">{html.escape(big["v"])}</div>'
+                    f'<div style="font-weight:900;font-size:30px;margin-top:6px">{t(big["k"])}</div></div>')
+    return f"""
+<div class="abs" style="inset:0;background:linear-gradient(150deg,#EC5581 0%,#B062C9 50%,#3E95F7 100%)"></div>
+<div class="abs" style="inset:0;background:repeating-conic-gradient(from 0deg at 50% 62%,rgba(255,255,255,.10) 0 6deg,transparent 6deg 18deg)"></div>
+<div class="abs" style="width:1100px;height:1100px;left:-10px;top:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.85) 0%,rgba(255,255,255,.35) 35%,transparent 68%)"></div>
+<div class="grain"></div>
+{logo_bar(300)}
+<div class="abs" style="top:400px;left:30px;right:30px;text-align:center">
+  <div style="font-family:L;font-size:{sp.get('hl_px', 150)}px;line-height:1.05;color:#fff;
+       -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:0 12px 0 var(--ink),0 18px 40px rgba(20,18,43,.45)">{t(hl)}</div>
+  {('<div style="display:inline-block;margin-top:18px;background:#FFE45C;color:var(--ink);font-family:L;font-size:84px;line-height:1.15;padding:4px 34px 10px;border-radius:22px;transform:rotate(-2deg);box-shadow:0 14px 0 var(--ink)">' + t(hl2) + '</div>') if hl2 else ''}
+</div>
+<img src="{p}" class="abs" style="left:{sp.get('img_left', 250)}px;top:{sp.get('img_top', 820)}px;width:{sp.get('img_w', 620)}px;height:{sp.get('img_h', 760)}px;object-fit:contain;transform:rotate({sp.get('img_rot', 6)}deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">
+{big_html}
+{('<div class="abs" style="right:40px;top:1420px;transform:rotate(7deg);background:var(--ink);color:#fff;font-weight:900;font-size:40px;border-radius:50px;padding:16px 34px;box-shadow:0 16px 30px rgba(20,18,43,.35)">' + t(badge) + '</div>') if badge else ''}
+<div class="abs" style="top:1560px;left:0;right:0;text-align:center">
+  <span style="background:#fff;border-radius:60px;padding:14px 40px;font-weight:900;font-size:38px;box-shadow:0 14px 30px rgba(20,18,43,.3)"><b class="gt">{t(sp.get("brandline", p_brand(sp)))}</b></span></div>
+"""
+
+
+# ---------------------------------------------------------------- spot (story, 2026-12-03)
+def spot(sp, P):
+    """Sales story: big product on a bright stage (top), ink panel (bottom) with Lalezar headline,
+    3 spec chips, an EMPTY slot for Instagram's question/poll sticker, and the DM-keyword CTA."""
+    p = P[0]
+    big = sp["big"]
+    chips = "".join(
+        f'<div style="flex:1;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);border-radius:26px;padding:16px 8px;text-align:center">'
+        f'<div style="font-family:M;font-size:40px;color:#fff;line-height:1.15;direction:ltr">{html.escape(s["v"])}</div>'
+        f'<div style="font-weight:700;font-size:24px;color:#b9bfe0">{t(s["k"])}</div></div>' for s in sp["specs"][:3])
+    return f"""
+<div class="abs" style="inset:0;background:#FFF4F7"></div>
+<div class="abs" style="left:0;right:0;top:0;height:1060px;background:linear-gradient(160deg,#FFD6E4 0%,#E9DCFF 55%,#D3E7FF 100%)"></div>
+<div class="abs" style="width:900px;height:900px;left:90px;top:170px;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.6) 40%,transparent 70%)"></div>
+<div class="abs" style="left:60px;top:330px;font-family:M;font-size:300px;line-height:1;color:rgba(155,111,224,.12);direction:ltr;letter-spacing:-10px">{html.escape(big["v"])}</div>
+{logo_bar(120)}
+<img src="{p}" class="abs" style="left:190px;top:270px;width:700px;height:700px;object-fit:contain;filter:drop-shadow(0 40px 40px rgba(20,18,43,.35))">
+<div class="abs" style="right:50px;top:300px;transform:rotate(8deg);background:var(--grad);border-radius:50%;width:250px;height:250px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 20px 40px rgba(155,111,224,.5);border:6px solid #fff">
+  <div style="font-family:M;font-size:{58 if len(big["v"]) > 4 else 72}px;line-height:1;direction:ltr">{html.escape(big["v"])}</div>
+  <div style="font-weight:900;font-size:26px;margin-top:8px">{t(big["k"])}</div></div>
+<div class="abs" style="left:0;right:0;top:980px;bottom:0;background:var(--navy);border-radius:70px 70px 0 0;box-shadow:0 -20px 50px rgba(20,18,43,.25)"></div>
+<div class="abs" style="top:1020px;left:50px;right:50px;text-align:center;color:#fff">
+  <div style="font-weight:700;font-size:30px;color:#ff8fb0">{t(p_brand(sp))}</div>
+  <div style="font-family:L;font-size:104px;line-height:1.1">{t(sp["headline"])}</div>
+  <div style="font-weight:500;font-size:32px;color:#b9bfe0;margin-top:2px">{t(sp["sub"])}</div></div>
+<div class="abs" style="top:1330px;left:50px;right:50px;display:flex;gap:16px;direction:rtl">{chips}</div>
+<div class="abs" style="top:1490px;left:120px;right:120px;height:170px;border:3px dashed rgba(255,255,255,.35);border-radius:34px;
+  display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.55);font-weight:700;font-size:28px">{t(sp.get("slot", "جای استیکر سؤال"))}</div>
+<div class="abs" style="top:1700px;left:0;right:0;display:flex;justify-content:center"><span class="cta" style="font-size:34px;padding:18px 44px"><b>{t(sp["cta"])}</b></span></div>
+<div class="abs" style="top:1790px;left:0;right:0;text-align:center;color:#b9bfe0;font-weight:700;font-size:26px">✅ {t(sp["warranty"])}</div>
+"""
+
+
 def p_brand(sp):
     p = sp["products"][0]
     return f'{p["brand"]} {p["model"]}'
@@ -251,7 +319,7 @@ def render(spec_path, out_path):
         im.save(tmp / f"p{i}.png")
         names.append(f"p{i}.png")
     mp.brand_lockup(120).save(tmp / "logo.png")
-    body = {"poster": poster, "versus": versus, "night": night}[sp["style"]](sp, names)
+    body = {"poster": poster, "versus": versus, "night": night, "cover": cover, "spot": spot}[sp["style"]](sp, names)
     (tmp / "fonts").symlink_to(HERE / "fonts", target_is_directory=True)
     local_css = CSS.replace(F, "/fonts")
     (tmp / "s.html").write_text(f'<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>{local_css}</style></head>'
