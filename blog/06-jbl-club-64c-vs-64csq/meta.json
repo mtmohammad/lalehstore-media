@@ -1,0 +1,33 @@
+{
+ "number": 6,
+ "status": "ready",
+ "type": "cluster",
+ "pillar": "کامپوننت",
+ "pillar_post_id": 57368,
+ "title": "تفاوت Club 64C و 64CSQ جی بی ال؛ کدام کامپوننت به کار شما می‌آید؟",
+ "slug": "jbl-club-64c-vs-64csq",
+ "focus_keyword": "تفاوت club 64c و 64csq",
+ "rank_math_title": "تفاوت Club 64C و 64CSQ؛ مقایسه کامپوننت جی بی ال",
+ "rank_math_description": "تفاوت club 64c و 64csq در توان RMS، ووفر فیبر کربن، تیوتر ابریشمی و Fs ووفر؛ جدول مشخصات رسمی JBL و انتخاب برای پخش بدون آمپ یا با آمپ.",
+ "excerpt": "مقایسه کامپوننت جی بی ال Club 64C و Club 64CSQ با مشخصات رسمی JBL: توان RMS، جنس ووفر و تیوتر، Fs ووفر، کراس اوور و انتخاب برای پخش یا آمپ ۴ کانال.",
+ "categories": [1543],
+ "featured": "jbl-club-64c-vs-64csq-cover.webp",
+ "images": {
+  "jbl-club-64c-vs-64csq-cover": "تفاوت کامپوننت جی بی ال Club 64C و Club 64CSQ",
+  "club-64c-vs-64csq-specs": "جدول مقایسه مشخصات رسمی کامپوننت جی بی ال Club 64C و Club 64CSQ؛ توان RMS، حساسیت، پاسخ فرکانسی و کراس اوور",
+  "club-64c-vs-64csq-woofer-fs": "پارامترهای ووفر Club 64C و Club 64CSQ از دفترچه جی بی ال؛ Fs، Qts و Vas",
+  "club-64csq-a704-system": "چیدمان کامپوننت جی بی ال Club 64CSQ با آمپلی فایر ۴ کانال جی بی ال Concert A704 در خودرو"
+ },
+ "content_placeholders": "{{IMG:<name>}} in article.html -> uploaded media figure",
+ "products_linked": [56487, 56488, 57452, 56617, 57031],
+ "pillar_related_li": "<li style=\"text-align:justify;text-justify:inter-word\"><a href=\"https://lalehstore.com/jbl-club-64c-vs-64csq/\">تفاوت Club 64C و 64CSQ جی بی ال؛ کدام کامپوننت به کار شما می‌آید؟</a></li>",
+ "sources": [
+  "https://global.jbl.com/car-component-speakers/CLUB64C.html",
+  "https://global.jbl.com/car-component-speakers/CLUB64CSQ.html",
+  "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1aa0ae15/pdfs/JBL Club Speakers Gen 3_Specsheet_EN.pdf",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa8e23422/pdfs/JBL Club Speakers Gen 3_(SQ Models)_Specsheet_EN.pdf",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd2b98fcd/pdfs/CA_JBL Club Speakers GEN 3 ... _Global_OM_SOP_online_V1_EN.pdf",
+  "Store API products 56487, 56488, 57452, 56617, 57031"
+ ],
+ "image_note": "Club 64C/64CSQ site photos are 535px transparent WebP; used as cutouts at or below native size (no upscaling)."
+}
