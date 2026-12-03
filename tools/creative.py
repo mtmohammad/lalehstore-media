@@ -12,7 +12,10 @@ each tied to the day's reel:
 
 Spec JSON:
 {
- "style": "poster" | "versus" | "night",
+ "style": "poster" | "versus" | "night" | "cover" | "spot",
+ # cover (APPROVED 2026-12-03 «پکیج امنه»): reel cover; headline, headline2 (yellow box), badge, big {v,k},
+ #        brandline; 1 product, or 2 products for a comparison (VS badge, big hidden)
+ # spot  (APPROVED 2026-12-03): story; headline, sub, big {v,k}, 3 specs, slot (question-sticker hint), cta, warranty
  "tag": "",               # optional small pill; leave empty (Mohammad 2026-11-15: no «از ریل امشب»)
  "headline": "بلندتر با وات کمتر",          # short, Persian, max ~4 words
  "sub": "باند بیضی 6 در 9 سه راهه",
@@ -238,7 +241,15 @@ def cover(sp, P):
     hl2 = sp.get("headline2", "")             # optional second line, yellow highlight box
     p = P[0]
     badge = sp.get("badge", "")
-    big = sp.get("big")
+    if len(P) >= 2:                           # comparison: two products + VS badge
+        imgs = (f'<img src="{P[0]}" class="abs" style="left:560px;top:860px;width:470px;height:600px;object-fit:contain;transform:rotate(7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
+                f'<img src="{P[1]}" class="abs" style="left:50px;top:860px;width:470px;height:600px;object-fit:contain;transform:rotate(-7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
+                '<div class="abs" style="left:440px;top:1050px;width:200px;height:200px;border-radius:50%;background:#FFE45C;border:8px solid var(--ink);'
+                'display:flex;align-items:center;justify-content:center;font-family:M;font-size:72px;color:var(--ink);transform:rotate(-8deg);box-shadow:0 14px 0 var(--ink)">VS</div>')
+    else:
+        imgs = (f'<img src="{p}" class="abs" style="left:{sp.get("img_left", 250)}px;top:{sp.get("img_top", 820)}px;width:{sp.get("img_w", 620)}px;'
+                f'height:{sp.get("img_h", 760)}px;object-fit:contain;transform:rotate({sp.get("img_rot", 6)}deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">')
+    big = sp.get("big") if len(P) < 2 else None
     big_html = ""
     if big:
         big_html = (f'<div class="abs" style="left:56px;top:1170px;transform:rotate(-6deg);background:#fff;border-radius:36px;'
@@ -256,7 +267,7 @@ def cover(sp, P):
        -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:0 12px 0 var(--ink),0 18px 40px rgba(20,18,43,.45)">{t(hl)}</div>
   {('<div style="display:inline-block;margin-top:18px;background:#FFE45C;color:var(--ink);font-family:L;font-size:84px;line-height:1.15;padding:4px 34px 10px;border-radius:22px;transform:rotate(-2deg);box-shadow:0 14px 0 var(--ink)">' + t(hl2) + '</div>') if hl2 else ''}
 </div>
-<img src="{p}" class="abs" style="left:{sp.get('img_left', 250)}px;top:{sp.get('img_top', 820)}px;width:{sp.get('img_w', 620)}px;height:{sp.get('img_h', 760)}px;object-fit:contain;transform:rotate({sp.get('img_rot', 6)}deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">
+{imgs}
 {big_html}
 {('<div class="abs" style="right:40px;top:1420px;transform:rotate(7deg);background:var(--ink);color:#fff;font-weight:900;font-size:40px;border-radius:50px;padding:16px 34px;box-shadow:0 16px 30px rgba(20,18,43,.35)">' + t(badge) + '</div>') if badge else ''}
 <div class="abs" style="top:1560px;left:0;right:0;text-align:center">
