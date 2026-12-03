@@ -1043,7 +1043,8 @@
    "video": "reel.mp4",
    "manual": true,
    "time": "20:30",
-   "status": "manual-ready"
+   "status": "cancelled",
+   "note": "Mohammad 2026-12-03: «این ریل رو موافق نیستم» — not posted; car audio only"
   }
  ],
  "stories": [
@@ -1256,7 +1257,8 @@
    "url": "https://lalehstore.com/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d9%be%da%a9%db%8c%d8%ac-10-%d8%a2%d9%85%d9%be%d8%b1-%d9%be%d8%a7%d8%b1%d8%aa-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%db%8c%da%a9/",
    "folder": "stories/2026-12-03",
    "style": "spot",
-   "note": "night version rejected by Mohammad («استوری هم بده»), replaced by new spot style"
+   "note": "night version rejected by Mohammad («استوری هم بده»), replaced by new spot style",
+   "status": "cancelled"
   }
  ],
  "articles_used": [
@@ -1357,7 +1359,7 @@
    "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
   }
  ],
- "schedule_rule": "Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
+ "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
  "insights": [
   {
    "date": "2026-10-31",
