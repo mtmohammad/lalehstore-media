@@ -153,6 +153,33 @@
    },
    "related_list": "«مقالات مرتبط» H2 + ul in post; append cluster <li> there",
    "note": "scheduled run found WordPress logged out; published same day after Mohammad logged in. Images/content fetched in-page from the public repo commit ec3ea9b. Club 64C/64CSQ/607C out of stock -> named, not linked."
+  },
+  {
+   "number": 6,
+   "title": "تفاوت Club 64C و 64CSQ جی بی ال؛ کدام کامپوننت به کار شما می‌آید؟",
+   "type": "cluster",
+   "pillar": "کامپوننت",
+   "pillar_post_id": 57368,
+   "post_id": 58202,
+   "url": "https://lalehstore.com/jbl-club-64c-vs-64csq/",
+   "date": "2026-12-03",
+   "jalali": "1405-09-12",
+   "focus_keyword": "تفاوت club 64c و 64csq",
+   "words": 1681,
+   "products_linked": [
+    56487,
+    56488,
+    57452,
+    56617,
+    57031
+   ],
+   "images": {
+    "jbl-club-64c-vs-64csq-cover": 58198,
+    "club-64c-vs-64csq-specs": 58199,
+    "club-64c-vs-64csq-woofer-fs": 58200,
+    "club-64csq-a704-system": 58201
+   },
+   "note": "calendar date 1405-08-26; earlier runs missed. WordPress was logged out at start, Mohammad logged in during the run. Link added to pillar «مقالات مرتبط». Pillar 57368 still says Club 64C/64CSQ are out of stock (now in stock) - not edited (only one link line allowed)."
   }
  ]
 }

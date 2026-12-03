@@ -47,4 +47,5 @@ Images: Club 64C/64CSQ product photos on the site are 535 px (no larger original
 | **Total** | **90** | **100** | |
 
 P0 issues: none
-DECISION: PUBLISH
+Live checks: 390px no page overflow (375<=390), table scrolls inside wrapper ✓ · images 200 ✓ · Rank Math title/desc live ✓ · schema: Article (+WebPage, BreadcrumbList, Person, Organization) ✓ · robots index,follow ✓ · duplicate cover in body removed after publish
+DECISION: PUBLISHED post 58202
