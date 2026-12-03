@@ -70,6 +70,15 @@ For each item first get its Search Console impressions for the last **12 months*
    Page stays live (no delete, no redirect, no draft), drops out of the sitemap automatically. Reversible.
 Never delete or redirect a product. Never change stock status, price or the product name.
 
+## Write paths (learned 2026-12-03 — binding)
+- Product description: POST `/wp-json/wp/v2/product/<id>` `{content}` (keeps HTML byte-exact). Do NOT use PUT
+  `/wc/v3/products/<id>` for descriptions: it runs kses and strips <script>/iframe embeds (e.g. Aparat videos).
+- Category description: the wp-admin term form (GET `term.php?taxonomy=product_cat&tag_ID=<id>`, take `#edittag` FormData,
+  replace `description`, delete `rank_math_term_metabox_nonce`, POST to `edit-tags.php`). The REST term save strips
+  table/h2/p. Rank Math term meta: `rankmath/v1/updateMeta` with `objectType: "term"`.
+- Table wrapper: `overflow:auto` (kses removes `overflow-x`); the theme clips the page, so without it wide tables are cut.
+- Long browser loops: run them in the background and store results on `window`, then poll (tool timeout 45 s).
+
 ## After the quota
 - Check every touched URL live: 200, new `<title>`, no `noindex` unless intended, table renders at 390 px.
 - Update `queue.json` statuses, write `seo/log/<date>.md` (what changed, old → new title, ids), commit + push.

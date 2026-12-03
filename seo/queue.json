@@ -15,7 +15,7 @@
    "name": "ساب ووفر جی بی ال (JBL)",
    "brand": "jbl",
    "type": "sub",
-   "status": "todo"
+   "status": "done 2026-12-03"
   },
   {
    "id": 3082,
@@ -124,35 +124,35 @@
    "url": "https://lalehstore.com/kenwood-kfc-ps1797/",
    "name": "باند کنوود 1797 | Kenwood KFC-PS1797 سایز 17 سانت",
    "imp60": 75,
-   "status": "todo"
+   "status": "done 2026-12-03"
   },
   {
    "id": 15038,
    "url": "https://lalehstore.com/ضبط-کنوود-5200/",
    "name": "پخش کنوود 5200 | Kenwood KDC-X5200BT بلوتوث دار",
    "imp60": 68,
-   "status": "todo"
+   "status": "skipped 2026-12-03: out of stock (handled as out-of-stock item)"
   },
   {
    "id": 56610,
    "url": "https://lalehstore.com/infinity-primus-1270/",
    "name": "ساب اینفینیتی Primus 1270 سایز 12 اینچ",
    "imp60": 63,
-   "status": "todo"
+   "status": "done 2026-12-03"
   },
   {
    "id": 56419,
    "url": "https://lalehstore.com/jbl-stage-102/",
    "name": "ساب جی بی ال Stage 102 سایز 10 اینچ",
    "imp60": 63,
-   "status": "todo"
+   "status": "done 2026-12-03"
   },
   {
    "id": 56741,
    "url": "https://lalehstore.com/carozeria-crx-505/",
    "name": "باند گرد کاروزریا CRX-505 سایز 13 سانت 3Way",
    "imp60": 52,
-   "status": "todo"
+   "status": "done 2026-12-03"
   },
   {
    "id": 56418,
@@ -706,7 +706,7 @@
    "imp60": 79,
    "clk60": 4,
    "bucket": "keep",
-   "status": "todo"
+   "status": "skipped 2026-12-03: back in stock"
   },
   {
    "id": 18156,
@@ -719,7 +719,7 @@
    "imp60": 73,
    "clk60": 5,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 52058,
@@ -731,7 +731,7 @@
    "imp60": 70,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 48050,
@@ -743,7 +743,7 @@
    "imp60": 69,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 46282,
@@ -758,7 +758,7 @@
    "imp60": 66,
    "clk60": 0,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 21862,
@@ -771,7 +771,7 @@
    "imp60": 59,
    "clk60": 0,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 19511,
@@ -784,7 +784,7 @@
    "imp60": 56,
    "clk60": 2,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 11930,
@@ -796,7 +796,7 @@
    "imp60": 55,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 50936,
@@ -809,7 +809,7 @@
    "imp60": 54,
    "clk60": 11,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 46500,
@@ -824,7 +824,7 @@
    "imp60": 53,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 47519,
@@ -836,7 +836,7 @@
    "imp60": 52,
    "clk60": 0,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 16915,
@@ -849,7 +849,7 @@
    "imp60": 51,
    "clk60": 3,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 56343,
@@ -862,7 +862,7 @@
    "imp60": 49,
    "clk60": 4,
    "bucket": "keep",
-   "status": "todo"
+   "status": "skipped 2026-12-03: back in stock"
   },
   {
    "id": 29629,
@@ -875,7 +875,7 @@
    "imp60": 47,
    "clk60": 6,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 47558,
@@ -887,7 +887,7 @@
    "imp60": 45,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 43064,
@@ -900,7 +900,7 @@
    "imp60": 45,
    "clk60": 3,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 56349,
@@ -913,7 +913,7 @@
    "imp60": 44,
    "clk60": 4,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 50737,
@@ -926,7 +926,7 @@
    "imp60": 40,
    "clk60": 0,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 49239,
@@ -939,7 +939,7 @@
    "imp60": 36,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 47478,
@@ -951,7 +951,7 @@
    "imp60": 36,
    "clk60": 4,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 14119,
@@ -964,7 +964,7 @@
    "imp60": 36,
    "clk60": 0,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 53436,
@@ -977,7 +977,7 @@
    "imp60": 35,
    "clk60": 3,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 48410,
@@ -990,7 +990,7 @@
    "imp60": 33,
    "clk60": 1,
    "bucket": "keep",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 52590,
@@ -1002,7 +1002,7 @@
    "imp60": 29,
    "clk60": 5,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 52380,
@@ -1015,7 +1015,7 @@
    "imp60": 28,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 41930,
@@ -1028,7 +1028,7 @@
    "imp60": 26,
    "clk60": 3,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   },
   {
    "id": 20212,
@@ -7802,6 +7802,18 @@
    "clk60": 0,
    "bucket": "noindex-candidate",
    "status": "todo"
+  },
+  {
+   "id": 15038,
+   "url": "https://lalehstore.com/ضبط-کنوود-5200/",
+   "name": "پخش کنوود 5200 | Kenwood KDC-X5200BT بلوتوث دار",
+   "cats": [
+    "رادیو پخش",
+    "رادیو پخش کنوود (Kenwood)"
+   ],
+   "imp12": 323,
+   "bucket": "keep",
+   "status": "done 2026-12-03 (keep + specs title + replacement block)"
   }
  ],
  "drafts_note": "2026-11-16: 31 old out-of-stock drafts already 301-redirect (one 410) to successors -> left as drafts on purpose. 5 new in-stock drafts (57403-57412, created 15-16 Nov) left for Mohammad's review; 57411 has no image."
