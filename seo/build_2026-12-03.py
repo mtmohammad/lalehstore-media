@@ -7,7 +7,7 @@ S = "https://lalehstore.com"
 TH = "padding:8px 10px;text-align:center;vertical-align:middle;white-space:nowrap;border-bottom:1px solid #e3e3e3;background:#f4f4f4;font-weight:700"
 TD = "padding:8px 10px;text-align:center;vertical-align:middle;white-space:nowrap;border-bottom:1px solid #e3e3e3"
 FIRST = ";text-align:right;white-space:normal;min-width:120px;max-width:170px"
-WRAP = '<div class="ls-table-scroll" style="overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:0 0 1.5em">'
+WRAP = '<div class="ls-table-scroll" style="overflow:auto;max-width:100%;margin:0 0 1.5em">'
 TABLE = '<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.7;margin:0">'
 P = '<p style="text-align:justify">'
 
@@ -50,7 +50,7 @@ cat_inner = "\n".join([
     "برای کار به آمپلی فایر و باکس نیاز دارند، اما BassPro Nano ساب اکتیو زیر صندلی با آمپ داخلی است و برای خودرویی که جای صندوق ندارد "
     "مناسب است. در لاله استور، " + a(JBLHUB, "نمایندگی جی بی ال") + "، ساب 8، 10 و 12 اینچ و ساب باکس آماده GT-X1500THI موجود است و "
     "ساب‌های 10 و 12 اینچ با «12 ماه ضمانت صوت ایران کیش» عرضه می‌شوند. قیمت روز هر مدل در صفحه همان محصول آمده است.</p>",
-    table(["مدل", "سایز", "توان RMS (وات)", "مقاومت (اهم)", "حساسیت (dB)"], cat_rows),
+    table(["مدل", "سایز", "RMS (وات)", "اهم", "حساسیت (dB)"], cat_rows),
     "<h3>راهنمای انتخاب</h3>",
     "<ul>"
     f"<li>{a(S + '/best-car-subwoofer/', 'بهترین ساب ووفر ماشین')}: انتخاب سایز، توان RMS و آمپ مناسب</li>"
@@ -214,7 +214,7 @@ car_rows = [
 fix3086 = block("\n".join([
     "<h2>مدل‌های موجود باند کاروزریا</h2>",
     P + "جدول زیر باندهای کاروزریای موجود در انبار لاله استور را با مشخصات صفحه هر محصول نشان می‌دهد. لاله استور نمایندگی کاروزریا است و همه این مدل‌ها «12 ماه گارانتی» دارند؛ قیمت روز را در صفحه هر مدل ببینید.</p>",
-    table(["مدل", "سایز", "توان RMS (وات)", "مقاومت (اهم)", "حساسیت (dB)"], car_rows),
+    table(["مدل", "سایز", "RMS (وات)", "اهم", "حساسیت (dB)"], car_rows),
     P + "اگر باند جی بی ال یا کنوود را هم مقایسه می‌کنید، دسته‌های " + a(S + "/car-speaker/jbl-car-speaker/", "باند جی بی ال") + " و "
     + a(S + "/car-speaker/kenwood-car-speaker/", "باند کنوود") + " را ببینید.</p>",
 ]))
