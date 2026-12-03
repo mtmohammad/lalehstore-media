@@ -14,6 +14,15 @@ Text-only content (tech news / education, no product photo): leave out hook "ima
 "products" and give "big" (+ optional "big_sub") instead — a huge gradient key word/number on a
 white card, e.g. {"title": "...", "big": "Wi-Fi 7", "big_sub": "...", "notes": [...]}.
 
+MODERN look (Mohammad 2026-12-03, goals: views / comments / saves / sales) — add "look": "modern":
+  progress bar on top, zoom-punch on every cut, and these optional spec keys:
+  hook.badge  "۱۵ ثانیه"                         tilted dark sticker on the hook
+  step.stat   {"v": "93dB", "k": "حساسیت"}       huge count-up number card (then only 1 note shows)
+  rule        {"title": "قانون انتخاب", "lines": [["بدون آمپ", "حساسیت بالاتر"], ["با آمپ", "RMS بالاتر"]],
+               "save": "ذخیره کن تا موقع خرید یادت بمونه"}   save-trigger frame before the outro
+  outro.comment "کامنت کن: ۱ یا ۲؟"              pulsing comment-prompt pill
+  Never use arrow glyphs (← →): the font has none. Sample: posts/sample-modern/spec.json
+
 Usage:
   python3 -I studio.py spec.json out.mp4 [--preview DIR]
   python3 -I studio.py spec.json x.mp4 --slides DIR     # carousel stills (slide_01.jpg ...), use "format": "post"
@@ -265,6 +274,95 @@ def big_el(text, sub, x, y, t_in, w_max=900):
     return El(src, x, y, t_in, enter="pop", dur=0.6, depth=1.15)
 
 
+NUM_RE = __import__("re").compile(r"^(\D*?)(\d+(?:\.\d+)?)(.*)$")
+
+
+def stat_card(v, k, w_max):
+    """MODERN: huge gradient key number + muted label on a white card (no shadow pad returned)."""
+    t = mp.gradient_text(v, "Black", 150, rtl=False)
+    px = 150
+    while t.width > w_max - 140 and px > 60:
+        px = int(px * 0.9)
+        t = mp.gradient_text(v, "Black", px, rtl=False)
+    st = mp.text_img(k, "Bold", 42, MUTED, rtl=is_fa(k))
+    w = max(t.width, st.width) + 140
+    h = t.height + st.height + 26 + 70
+    c = mp.rounded(w, h, 44, WHITE + (255,))
+    c.alpha_composite(t, ((w - t.width) // 2, 34))
+    c.alpha_composite(st, ((w - st.width) // 2, 34 + t.height + 26))
+    return c
+
+
+def stat_el(v, k, x, y, t_in, w_max):
+    """Count-up number (e.g. 0 -> 93dB in 0.8 s), then a gentle pulse."""
+    m = NUM_RE.match(v)
+    final = stat_card(v, k, w_max)
+    fw, fh = final.size
+    cache = {}
+
+    def src(lt):
+        q = out_expo(pr(lt, 0, 0.9))
+        if m and q < 0.999:
+            num = float(m.group(2)) * q
+            dec = len(m.group(2).split(".")[1]) if "." in m.group(2) else 0
+            txt = f"{m.group(1)}{num:.{dec}f}{m.group(3)}"
+            im = cache.get(txt)
+            if im is None:
+                im = stat_card(txt, k, w_max)
+                cache[txt] = im
+            box = Image.new("RGBA", (max(fw, im.width), fh), (0, 0, 0, 0))
+            box.alpha_composite(im, ((box.width - im.width) // 2, 0))
+            return soft_shadow(box, 20, 38, (0, 12))
+        f = 1 + 0.02 * math.sin(max(0, lt - 0.9) * 4)
+        im = soft_shadow(final, 20, 38, (0, 12))
+        return im if abs(f - 1) < 0.003 else im.resize((int(im.width * f), int(im.height * f)), Image.BICUBIC)
+    return El(src, x, y, t_in, enter="pop", dur=0.5, depth=1.1), fh
+
+
+def rule_card(line, w_max):
+    """Rule line: ["بدون آمپ", "حساسیت بالاتر"] -> dark condition pill (right) + big gradient result
+    (left) on one white card; a plain string -> big gradient text. Never use arrow glyphs."""
+    if isinstance(line, str):
+        t = mp.gradient_text(line, "Black", 76, rtl=is_fa(line))
+        if t.width > w_max - 100:
+            t = mp.fit(t, w_max - 100, t.height)
+        w, h = t.width + 100, t.height + 80
+        c = mp.rounded(w, h, 40, WHITE + (255,))
+        c.alpha_composite(t, ((w - t.width) // 2, 40))
+        return soft_shadow(c, 20, 36, (0, 10))
+    a, b = line[0], line[1]
+    ta = mp.text_img(a, "Black", 46, WHITE, rtl=is_fa(a))
+    pa = mp.rounded(ta.width + 70, ta.height + 40, (ta.height + 40) // 2, INK + (255,))
+    pa.alpha_composite(ta, (35, 20))
+    tb = mp.gradient_text(b, "Black", 74, rtl=is_fa(b))
+    gap = 36
+    if pa.width + gap + tb.width > w_max - 90:
+        tb = mp.fit(tb, w_max - 90 - pa.width - gap, tb.height)
+    w = pa.width + gap + tb.width + 90
+    h = max(pa.height, tb.height) + 80
+    c = mp.rounded(w, h, 40, WHITE + (255,))
+    c.alpha_composite(pa, (w - 45 - pa.width, (h - pa.height) // 2))
+    c.alpha_composite(tb, (45, (h - tb.height) // 2))
+    return soft_shadow(c, 20, 36, (0, 10))
+
+
+def pulse_pill(img, t_start=1.0, amp=0.05, speed=6):
+    def src(lt):
+        if lt < t_start:
+            return img
+        f = 1 + amp * max(0, math.sin((lt - t_start) * speed))
+        return img.resize((int(img.width * f), int(img.height * f)), Image.BICUBIC)
+    return src
+
+
+def dark_pill(text, px=40, padx=40, pady=18):
+    t = mp.text_img(text, "Black", px, WHITE, rtl=is_fa(text))
+    w, h = t.width + 2 * padx, t.height + 2 * pady
+    p = mp.rounded(w, h, h // 2, INK + (255,))
+    p.alpha_composite(t, (padx, pady))
+    return soft_shadow(p, 14, 45, (0, 8))
+
+
 def spotlight(w, h):
     s = Image.new("RGBA", (w + 300, h + 300), (0, 0, 0, 0))
     ImageDraw.Draw(s).ellipse((150, 150, w + 150, h + 150), fill=(255, 255, 255, 235))
@@ -375,12 +473,16 @@ class El:
 
 
 class Scene:
-    def __init__(self, start, dur, els, pan=(1, 1), lead=0.0):
+    def __init__(self, start, dur, els, pan=(1, 1), lead=0.0, punch=False):
         self.start, self.dur, self.els, self.pan, self.lead = start, dur, els, pan, lead
+        self.punch = punch
 
     def cam(self, lt):
         q = in_out_cubic(pr(lt, 0, self.dur + WIPE))
-        return 1 + 0.04 * q, self.pan[0] * 18 * q, self.pan[1] * -12 * q
+        z = 1 + 0.04 * q
+        if self.punch:                      # MODERN: quick zoom-punch on every cut
+            z += 0.07 * (1 - out_expo(pr(lt - self.lead, 0, 0.55)))
+        return z, self.pan[0] * 18 * q, self.pan[1] * -12 * q
 
     def draw(self, c, t):
         lt = t - self.start + self.lead
@@ -425,6 +527,8 @@ def build(spec, base: Path):
     W, H = (1080, 1920) if spec.get("format", "reel") == "reel" else (1080, 1350)
     cl.W, cl.H = W, H
     reel = H == 1920
+    modern = spec.get("look") == "modern"
+    STATE["modern"] = modern
     sd = random.Random(spec.get("seed", 7))
     rs = lambda: sd.randint(1, 10_000)  # noqa: E731
     top = 150 if reel else 70
@@ -440,6 +544,9 @@ def build(spec, base: Path):
     y = top + (150 if reel else 110)
     if hk.get("sub"):
         els.append(El(g_pill(hk["sub"], 34 if reel else 30), W / 2, y, 0, enter="none", depth=0.7))
+        if modern and hk.get("badge"):     # MODERN: tilted sticker on the hook (e.g. «۱۵ ثانیه»)
+            bd = dark_pill(hk["badge"], 34).rotate(-7, expand=True, resample=Image.BICUBIC)
+            els.append(El(pulse_pill(bd, 0.6, 0.04, 5), W - 70 - bd.width / 2, y - 95, 0, enter="none", depth=1.2))
         y += 115 if reel else 95
     else:
         y += 20
@@ -467,7 +574,7 @@ def build(spec, base: Path):
     elif hk.get("big"):
         area_top, area_bot = y + 60, H - (300 if reel else 90)
         els.append(big_el(hk["big"], hk.get("big_sub"), W / 2, (area_top + area_bot) / 2, 0.3))
-    scenes.append(Scene(t0, 3.4, els, pans[0]))
+    scenes.append(Scene(t0, 3.4, els, pans[0], punch=False))
     t0 += 3.4
 
     # ---- steps
@@ -480,9 +587,14 @@ def build(spec, base: Path):
         tt = KText(st["title"], 76 if reel else 62, INK, max_w=W - 140)
         els.append(El(tt.frame, W / 2, y + (tt.h + 60) / 2, 0.15, enter="none", depth=0.8))
         y += tt.h + 20
-        notes = st.get("notes", [])[:3]
+        stat = st.get("stat") if modern else None
+        notes = st.get("notes", [])[:(1 if stat else 3)]
         cards = [note_card(nt, W - 120) for nt in notes]
         notes_h = sum(c.height - 108 for c in cards) + (len(cards) - 1) * 20
+        stat_h = 0
+        if stat:
+            stat_h = stat_card(stat["v"], stat["k"], W - 160).height
+            notes_h += stat_h + 30
         bottom_safe = H - (330 if reel else 70)
         area_top, area_bot = y + 20, bottom_safe - notes_h - 20
         prods = st.get("products", [])[:2]
@@ -517,13 +629,35 @@ def build(spec, base: Path):
                           0.9, enter="pop", dur=0.45, depth=1.25))
         t_note = 1.0
         yy = bottom_safe - notes_h
+        if stat:
+            el, _ = stat_el(stat["v"], stat["k"], W / 2, yy + stat_h / 2, 0.8, W - 160)
+            els.append(el)
+            yy += stat_h + 30
+            t_note = 1.6
         for i, cimg in enumerate(cards):
             els.append(El(cimg, W - 6, yy + (cimg.height - 108) / 2, t_note + i * 0.42, enter="slide_r",
                           dur=0.55, depth=1.05, anchor="r"))
             yy += cimg.height - 108 + 20
         dur = max(3.4, t_note + 0.42 * len(notes) + 1.7)
-        scenes.append(Scene(t0, dur, els, pans[(k + 1) % 4], lead=0.3))
+        scenes.append(Scene(t0, dur, els, pans[(k + 1) % 4], lead=0.3, punch=modern))
         t0 += dur
+
+    # ---- MODERN: save-trigger rule frame («قانون انتخاب» + «ذخیره کن»)
+    rule = spec.get("rule") if modern else None
+    if rule:
+        els = [logo_el()]
+        y = top + 150
+        els.append(El(dark_pill(rule.get("title", "قانون انتخاب"), 40), W / 2, y, 0.05, enter="pop", dur=0.45, depth=0.7))
+        y += 230
+        for i, ln in enumerate(rule["lines"][:3]):
+            card = rule_card(ln, W - 110)
+            els.append(El(card, W / 2, y + card.height / 2, 0.35 + i * 0.45, enter="slide_r", dur=0.5, depth=1.05))
+            y += card.height + 10
+        sv = g_pill(rule.get("save", "ذخیره کن تا موقع خرید یادت بمونه"), 44, padx=50, pady=24)
+        els.append(El(pulse_pill(sv, 1.6), W / 2, max(y + 120, H - 560), 1.3, enter="pop", dur=0.5, depth=1.1))
+        rdur = 2.2 + 0.45 * len(rule["lines"][:3])
+        scenes.append(Scene(t0, rdur, els, pans[(nsteps + 2) % 4], lead=0.3, punch=True))
+        t0 += rdur
 
     # ---- outro
     oc = spec["outro"]
@@ -546,7 +680,11 @@ def build(spec, base: Path):
     yy += 120
     if oc.get("warranty"):
         els.append(El(w_pill(oc["warranty"], 38), W / 2, yy, 1.15, enter="rise"))
-    scenes.append(Scene(t0, 3.8, els, pans[(nsteps + 1) % 4], lead=0.3))
+        yy += 120
+    if modern and oc.get("comment"):      # MODERN: comment prompt (e.g. «کامنت کن: A یا B؟»)
+        cm = dark_pill(oc["comment"], 48, padx=48, pady=22)
+        els.append(El(pulse_pill(cm, 1.9, 0.05, 6), W / 2, yy + 20, 1.4, enter="pop", dur=0.5))
+    scenes.append(Scene(t0, 3.8, els, pans[(nsteps + 1) % 4], lead=0.3, punch=modern))
     t0 += 3.8
     durations = spec.get("export", {}).get("scene_durations")
     if durations is not None:
@@ -615,6 +753,12 @@ def frame_at(T):
             cx = W / 2 + d * (1 - 2 * p) * (sh.width * 0.5 + W * 0.55)
             cy = H / 2 + (1 - 2 * p) * 120
             c.alpha_composite(sh, (int(cx - sh.width / 2), int(cy - sh.height / 2)))
+    if STATE.get("modern"):              # MODERN: thin retention progress bar at the very top
+        bw = int(W * clamp(T / max(total, 0.01)))
+        if bw > 2:
+            if "bar" not in STATE:
+                STATE["bar"] = mp.brand_gradient(W, 12)
+            c.alpha_composite(STATE["bar"].crop((0, 0, bw, 12)), (0, 0))
     arr = np.asarray(c.convert("RGB"), dtype=np.float32)
     return np.clip(arr + grains[int(T * FPS) // 2 % 4], 0, 255).astype(np.uint8)
 

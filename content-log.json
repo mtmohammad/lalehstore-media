@@ -1263,37 +1263,14 @@
  ],
  "planned_next": [
   {
-   "idea": "مقاله: بهترین میکروفون بویا برای آیفون و اندروید",
-   "article": "https://lalehstore.com/best-boya-microphones-iphone-android-2025/"
-  },
-  {
-   "idea": "مقاله: معرفی برند بویا",
-   "article": "https://lalehstore.com/boya-brand-introduction/"
-  },
-  {
-   "idea": "سوئیچ شبکه تی پی لینک LS1005G / LS1008G: کی لازمه؟",
-   "note": "2026-11-04: LS1005G and LS1008G out of stock — skip until restocked"
+   "idea": "پخشت ساده‌ست، آمپ نداری؟ باند ۱۶ سانت درب جلو: کاروزریا CRX-616 یا اینفینیتی Alpha 6530 (حساسیت و RMS از صفحه؛ قانون انتخاب بدون آمپ/با آمپ؛ استوری versus)",
+   "products": [
+    "Carozzeria CRX-616",
+    "Infinity Alpha 6530"
+   ]
   },
   {
    "idea": "ساب ووفر 10 یا 12 اینچ؟ (از زاویه جدید، نه تکرار ریل راهنما)"
-  },
-  {
-   "idea": "کاربردهای اسپیکر هارمن کاردن در خانه"
-  },
-  {
-   "idea": "اعتمادسازی: بسته بندی و ارسال سفارش (نیاز به فیلم واقعی از محمد)"
-  },
-  {
-   "idea": "تلویزیون معمولی رو هوشمند کن: اندروید باکس (دسته android-tv-box، فقط موجودها)",
-   "note": "2026-11-09: all android boxes out of stock — skip until restocked"
-  },
-  {
-   "idea": "پاوربانک چند میلی آمپر؟ کدوم ظرفیت برای گوشی، کدوم برای سفر و قطعی برق (فقط مدل های موجود)",
-   "note": "2026-11-03: all power banks on the site out of stock — skip until restocked"
-  },
-  {
-   "idea": "سوئیچ شبکه یا مودم دوم؟ کی سوئیچ تی پی لینک لازمه (ادامه پست مودم، فرمت ریل 9:16)",
-   "note": "2026-11-04: LS1005G and LS1008G out of stock — skip until restocked"
   },
   {
    "idea": "آمپ 4 کانال یا 2 کانال؟ کدوم آمپ برای کدوم سیستم (JBL Concert A704 و یک مدل 2 کانال موجود)",
@@ -1341,24 +1318,11 @@
    ]
   },
   {
-   "idea": "آنتن تلویزیون دیجیتال: شبکه ها برفکیه؟ سیماران SMA2013 رومیزی و هوایی (تقویت 32dB، DVB-T2) — دسته جدید",
-   "products": [
-    "Simaran SMA2013"
-   ]
-  },
-  {
    "idea": "گین آمپ ولوم نیست: تنظیم درست گین و فیلتر HPF/LPF (ریل آموزشی با آمپ موجود)"
   },
   {
    "idea": "آمپ مونو برای ساب چند وات بگیرم؟ (هماهنگ با RMS ساب و 2 یا 4 اهم)",
    "note": "2026-11-13: no mono amps in stock (JBL/Kenwood/Pioneer/Infinity) — skip until restocked"
-  },
-  {
-   "idea": "محافظ تابلویی 63 آمپر یا محافظ پریزی؟ کی محافظ ورودی کل خونه لازمه (JIUJI 63A در برابر محافظ کولر 16 آمپر پارت؛ فقط از صفحه محصول)",
-   "products": [
-    "JIUJI 63A",
-    "محافظ کولر گازی 16 آمپر پارت الکتریک"
-   ]
   },
   {
    "idea": "باند 16 سانت درب جلو روی پخش ساده: کاروزریا CRX-616 یا اینفینیتی Alpha 6530؟ (3Way در هر دو؛ حساسیت و RMS از صفحه)",
@@ -1369,12 +1333,6 @@
   },
   {
    "idea": "باکس بسته یا دریچه دار؟ ساب 12 اینچ توی کدوم باکس (از متن صفحات GX1200 و Primus 1270؛ هوک obscured/label reveal)"
-  },
-  {
-   "idea": "راهنمای انتخاب شارژر بر اساس پورت گوشی؛ فقط محصولات موجود و تکرارنشده"
-  },
-  {
-   "idea": "پاوربانک برای سفر طولانی، با بررسی ظرفیت و درگاه مدل‌های موجود"
   },
   {
    "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
@@ -1393,9 +1351,6 @@
   },
   {
    "idea": "برای باند روی پخش ساده، مدل موجود با توان و حساسیت مستند؛ تکرارنشده در30روز"
-  },
-  {
-   "idea": "محافظ یخچال یا محافظ کامپیوتر؟ تاخیر برق برای کدوم لازمه (فقط موجودها، تأیید از صفحه)"
   },
   {
    "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
@@ -2130,5 +2085,11 @@
   "https://www.bereel.pro/blog/turn-product-photos-into-on-brand-instagram-reels (read 2026-12-02; buyer question maps to product photo)"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
- "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline."
+ "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only).",
+ "content_focus": "2026-12-03 Mohammad: «محتوا ها رو کلا ببر به سمت ویو گرفتن، کامنت، فروش محصول و ذخیره ریل … تمرکزمون رو میخوام فقط روی فروش محصولات صوتی خودرو تا فعلا بزاریم». Only car-audio products until he says otherwise. Every reel: frame-0 buyer hook + product (views), rule frame + save pill (saves), comment question in outro/caption/first comment (comments), DM-keyword CTA (sales).",
+ "style_rule_modern": {
+  "date": "2026-12-03",
+  "rule": "studio.py spec must have \"look\": \"modern\" (progress bar, zoom-punch, per-step count-up stat, rule frame with [condition,result] pairs and save pill, outro comment pill, optional hook badge). No arrow glyphs.",
+  "sample": "posts/sample-modern/spec.json (layout test only, not real product facts)"
+ }
 }
