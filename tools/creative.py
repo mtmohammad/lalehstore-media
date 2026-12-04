@@ -294,7 +294,7 @@ def spot(sp, P):
 <img src="{p}" class="abs" style="left:190px;top:270px;width:700px;height:700px;object-fit:contain;filter:drop-shadow(0 40px 40px rgba(20,18,43,.35))">
 <div class="abs" style="right:50px;top:300px;transform:rotate(8deg);background:var(--grad);border-radius:50%;width:250px;height:250px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 20px 40px rgba(155,111,224,.5);border:6px solid #fff">
-  <div style="font-family:M;font-size:{58 if len(big["v"]) > 4 else 72}px;line-height:1;direction:ltr">{html.escape(big["v"])}</div>
+  <div style="font-family:M;font-size:{44 if len(big["v"]) > 4 else (54 if len(big["v"]) == 4 else 72)}px;line-height:1;direction:ltr">{html.escape(big["v"])}</div>
   <div style="font-weight:900;font-size:26px;margin-top:8px">{t(big["k"])}</div></div>
 <div class="abs" style="left:0;right:0;top:980px;bottom:0;background:var(--navy);border-radius:70px 70px 0 0;box-shadow:0 -20px 50px rgba(20,18,43,.25)"></div>
 <div class="abs" style="top:1020px;left:50px;right:50px;text-align:center;color:#fff">
