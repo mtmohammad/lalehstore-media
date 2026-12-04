@@ -8097,6 +8097,16 @@
    "date": "2026-12-14",
    "task": "review",
    "note": "Add to the 28-day review: (1) query «ضبط کاروزریا ساخت کجاست» (379 imp, pos 5.2, CTR 1.3%; GSC 3 months to 2026-12-02): find its landing page in GSC; if CTR still < 3%, put the question at the start of that page's Rank Math title (answer only from the existing text / official page). (2) Hubs touched on 12-05/06/10: impressions of the JBL/Infinity categories before vs after. (3) In the report, tell Mohammad two things the job may not change: filter URLs with ?filter_brand=…&filter_color=… are indexed (fix with a Rank Math / robots setting), and Kenwood digital receiver category is indexed at two paths (/car-digital-receiver/kenwood-digital-receiver/ and /محصولات/car-digital-receiver/kenwood-digital-receiver/)."
+  },
+  {
+   "date": "2026-12-07",
+   "task": "filter-urls",
+   "note": "WoodMart/Woo filter URLs are indexed, e.g. /برچسب-محصولات/نمایندگی-جی-بی-ال-تهران/?filter_brand=جی-بی-ال&stock_status=instock&filter_color=live500-black (20 imp, GSC 3 months). STEP 1: open 2–3 such URLs live and read <link rel=canonical> and meta robots. If the canonical already points to the clean URL without parameters → change nothing, only log it (Google drops them by itself). STEP 2 only if the canonical keeps the parameters or is missing: Rank Math → General Settings → Edit robots.txt: save a backup of the current text to seo/backup/<date>/robots.txt, then append exactly these lines under the existing «User-agent: *» group, keeping everything else byte-for-byte: «Disallow: /*?filter_», «Disallow: /*&filter_», «Disallow: /*?stock_status=», «Disallow: /*&stock_status=». Then open https://lalehstore.com/robots.txt and check the lines are there and that no normal product/category/tag URL (without ?) matches any rule. Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report."
+  },
+  {
+   "date": "2026-12-07",
+   "task": "duplicate-path",
+   "note": "Kenwood digital receiver category is indexed at two paths: /car-digital-receiver/kenwood-digital-receiver/ (10 imp, pos 19.7) and /محصولات/car-digital-receiver/kenwood-digital-receiver/ (7 imp, pos 9.7). STEP 1: open both live. If the /محصولات/… URL already 301s to the other, or returns 404, change nothing and log it. STEP 2 only if it returns 200: Rank Math → Redirections → add ONE 301 redirect, source /محصولات/car-digital-receiver/kenwood-digital-receiver/ (exact match) → https://lalehstore.com/car-digital-receiver/kenwood-digital-receiver/. If the /محصولات/ prefix serves OTHER category pages too (check 1–2 others), do NOT add a pattern redirect; only report it to Mohammad. Verify the redirect live (301, one hop). Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report."
   }
  ]
 }
