@@ -7875,6 +7875,49 @@
    "date": "2026-12-05",
    "task": "review",
    "note": "Saturday: 7 vs previous 7 days for all pages touched on 2026-11-16 and 2026-12-03/04 (GSC page filter). Category 3086: query «باند کاروزریا» CTR 1.9% at position 6.8 (3 months) — if CTR since 2026-11-17 is still < 3%, rewrite its Rank Math title/description (keep «باند کاروزریا» at the start, keep the «ساخت کجاست» answer in the text). Note in log which of the 12 titles of seo/2026-11-16 improved (full 28-day review on 2026-12-14)."
+  },
+  {
+   "date": "2026-12-05",
+   "task": "product-replacement",
+   "id": 12597,
+   "url": "https://lalehstore.com/باند-پایونیر-6975/",
+   "note": "Highest-impression page of the site (17,049 impressions, 550 clicks, position 7.05, CTR 3.2%; GSC 3 months to 2026-12-02 (export 2026-12-04)). Not in any queue yet. Title/description were already changed 2026-11-16 — do NOT change them again. Add the out-of-stock replacement block (normal policy) linking only to published IN-STOCK JBL/Infinity 6x9 (oval) speakers. If the page is a blog post rather than a product, add the same block as a short section «مدل‌های جایگزین موجود» at the end of the content instead. Mohammad 2026-12-04: he now mainly sells JBL and Infinity; old Pioneer pages should send traffic to them."
+  },
+  {
+   "date": "2026-12-06",
+   "task": "category",
+   "id": 3080,
+   "note": "Infinity speaker category moved up (only 72 impressions, position 7.5; GSC 3 months to 2026-12-02 (export 2026-12-04)). Mohammad's focus is JBL + Infinity."
+  },
+  {
+   "date": "2026-12-06",
+   "task": "term-ctr",
+   "slug": "d-link-modem",
+   "url": "https://lalehstore.com/modem/d-link-modem/",
+   "note": "D-Link modem category CTR fix: 3,167 impressions, position 9.3, CTR 1.1% (GSC 3 months to 2026-12-02 (export 2026-12-04)); queries «مودم دی لینک» (383 imp, pos 12.6), «قیمت مودم دی لینک» (72 imp, pos 6.5, 0 clicks). Rank Math title/description only (look up the term id by slug; objectType term). Title starts «مودم دی لینک», description with «قیمت روز» and the warranty text as on in-stock product pages. No category-description change. Does not count toward the car-audio category quota."
+  },
+  {
+   "date": "2026-12-07",
+   "task": "category",
+   "id": 3113,
+   "note": "Infinity subwoofer category moved up (126 impressions, position 8.4; GSC 3 months to 2026-12-02 (export 2026-12-04))."
+  },
+  {
+   "date": "2026-12-08",
+   "task": "category",
+   "id": 3130,
+   "note": "JBL component category moved up (32 impressions, position 8.3; GSC 3 months to 2026-12-02 (export 2026-12-04))."
+  },
+  {
+   "date": "2026-12-09",
+   "task": "category",
+   "id": 3128,
+   "note": "Infinity component category moved up (19 impressions, position 11.4; GSC 3 months to 2026-12-02 (export 2026-12-04))."
+  },
+  {
+   "date": "2026-12-14",
+   "task": "review",
+   "note": "28-day review of the 12 titles of seo/2026-11-16 (incl. 6975, Part Electric plug 47424 and AC protector 48325, Carozeria 3086). Mohammad 2026-12-04 noted Part Electric plug CTR 1.5% and AC protector 1.6% in the 3-month export (mostly before the change): rewrite again only if CTR since 2026-11-17 is still < 2.5%."
   }
  ]
 }
