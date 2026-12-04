@@ -7918,6 +7918,185 @@
    "date": "2026-12-14",
    "task": "review",
    "note": "28-day review of the 12 titles of seo/2026-11-16 (incl. 6975, Part Electric plug 47424 and AC protector 48325, Carozeria 3086). Mohammad 2026-12-04 noted Part Electric plug CTR 1.5% and AC protector 1.6% in the 3-month export (mostly before the change): rewrite again only if CTR since 2026-11-17 is still < 2.5%."
+  },
+  {
+   "date": "2026-12-05",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /kenwood-kac-ps804ex/ 189 imp, /kenwood-kac-ps802ex/ 148 imp, /jbl-concert-a704/ 135 imp, /باند-کنوود-1666/ 113 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    57031,
+    57028,
+    56617,
+    23972
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /infinity-alpha-2804a/ 110 imp, /kenwood-kfc-s1366/ 110 imp, /jbl-stage3-627/ 109 imp, /infinity-alpha-6530/ 84 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    56618,
+    57023,
+    56346,
+    56553
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /infinity-primus-693m/ 77 imp, /کامپوننت-جی-بی-ال-609/ 77 imp, /jbl-club-6520/ 73 imp, /carozeria-crx-616/ 71 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    56555,
+    13783,
+    56485,
+    56740
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /carozeria-crx-6960/ 69 imp, /infinity-alpha-603/ 68 imp, /کامپوننت-کنوود-170c/ 65 imp, /infinity-alpha-121w/ 62 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    56734,
+    56554,
+    11904,
+    56609
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /باند-کاروزریا-6970/ 62 imp, /jbl-stage1-42f/ 61 imp, /infinity-reference-6530cx/ 60 imp, /carozeria-crx-6986/ 56 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    21346,
+    56557,
+    56739
+   ],
+   "urls": [
+    "https://lalehstore.com/jbl-stage1-42f/"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /آمپلی-فایر-کنوود-8400/ 50 imp, /jbl-stage3-9637/ 49 imp, /jbl-stage3-427f/ 49 imp, /jbl-stage2-634/ 47 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    11859,
+    56347,
+    56345
+   ],
+   "urls": [
+    "https://lalehstore.com/jbl-stage3-427f/"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /jbl-stage1-52f/ 46 imp, /carozeria-crx-6946/ 44 imp, /jbl-stage1-621f/ 43 imp, /jbl-stage1-62cf/ 43 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    56733,
+    56344,
+    56348
+   ],
+   "urls": [
+    "https://lalehstore.com/jbl-stage1-52f/"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /carozeria-crx-6926/ 42 imp, /jbl-stage3-607cf/ 35 imp, /jbl-origin-a9/ 28 imp, /jbl-fuse-passive-dual-8-subwoofer/ 20 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "ids": [
+    56732
+   ],
+   "urls": [
+    "https://lalehstore.com/jbl-stage3-607cf/",
+    "https://lalehstore.com/jbl-origin-a9/",
+    "https://lalehstore.com/jbl-fuse-passive-dual-8-subwoofer/"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "task": "products",
+   "note": "Products ordered by GSC impressions (GSC 3 months to 2026-12-02): /jbl-basspro-nano/ 18 imp, /jbl-club-64sq/ 16 imp, /infinity-reference-4032cfx/ 6 imp. Normal templates; check stock live (out of stock → out-of-stock policy). URLs without id are NOT in queue.products yet: look the id up by slug, add them to queue.products, then apply. These 4 are this day's product quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "urls": [
+    "https://lalehstore.com/jbl-basspro-nano/",
+    "https://lalehstore.com/jbl-club-64sq/",
+    "https://lalehstore.com/infinity-reference-4032cfx/"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "task": "hub",
+   "url": "https://lalehstore.com/برچسب-محصولات/نمایندگی-جی-بی-ال-در-ایران/",
+   "note": "JBL hub: strongest JBL page (9,370 imp, 468 clicks, pos 6.89, CTR 5.0%; GSC 3 months to 2026-12-02) while JBL categories get 32–137 imp. Queries: «نمایندگی جی بی ال در تهران» 1,356 imp pos 5.76 CTR 4.0%; «نمایندگی جی بی ال» 564 imp; «نمایندگی jbl» 467 imp pos 7.9 CTR 3.2%; «آدرس نمایندگی جی بی ال در تهران» 384 imp CTR 10.7%; «غرب/شرق تهران», «پاساژ چارسو», «پاساژ پایتخت», «جی بی ال مرکزی». Title must start «نمایندگی جی بی ال در تهران»; description with the store address/area ONLY if it is on the site's contact page. Back up first. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-06",
+   "task": "hub",
+   "url": "https://lalehstore.com/برچسب-محصولات/نمایندگی-اینفینیتی-در-تهران/",
+   "note": "Infinity hub (202 imp, pos 6.68; GSC 3 months to 2026-12-02). Same as JBL hub. Then the two competing Infinity tags: /برچسب-محصولات/نمایمایندڇی-اینفینیتی-در-تهران/ (misspelled) and /برچسب-محصولات/نمایندگی-خودرو-اینفینیتی-در-ایران/ (58 imp, pos 8.5): Rank Math robots noindex,follow on both (term) and, in each one's description block, one sentence linking to the main Infinity hub. Do not delete or redirect them. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-07",
+   "task": "term-ctr",
+   "urls": [
+    "https://lalehstore.com/modem/tp-link-modem/",
+    "https://lalehstore.com/modem/"
+   ],
+   "note": "Modem categories: TP-Link 407 imp pos 29.3 CTR 0.7%; /modem/ 209 imp pos 29.2 (GSC 3 months to 2026-12-02); queries «قیمت مودم» 210 imp pos 12.7, «مودم vdsl» 137 pos 8.9, «خرید مودم» 120 pos 15.3, «مودم تی پی لینک» 80 pos 36.8. Rank Math title/description + focus keyword only (look up term ids by slug). Titles start «مودم تی پی لینک» / «خرید مودم». Extra item, does not count toward the car-audio quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-08",
+   "task": "product-ctr",
+   "urls": [
+    "https://lalehstore.com/پریز-روکار-صنعتی-ارت-دار-پارت-الکتریک/",
+    "https://lalehstore.com/محافظ-پکیج-10-آمپر-پارت-الکتریک/",
+    "https://lalehstore.com/محافظ-4-خانه-ارت-دار-پارت-الکتریک-1-8-متری/",
+    "https://lalehstore.com/سه-راهی-صنعتی-پارت/",
+    "https://lalehstore.com/مادگی-صنعتی-پارت-الکتریک/",
+    "https://lalehstore.com/محافظ-برق-یخچال-2-خانه-پارت-الکتریک-1-8-متری/",
+    "https://lalehstore.com/محافظ-برق-6-خانه-پارت-الکتریک-1-8-متری/"
+   ],
+   "note": "Part Electric products not in any queue (GSC 3 months to 2026-12-02): پریز روکار 346 imp pos 8.3 CTR 1.45%; محافظ پکیج 10A 162 imp pos 10.3; محافظ 4 خانه 139 imp pos 7.9; سه راهی 68; مادگی 35; یخچال 2 خانه 22 pos 14.3; 6 خانه 22 pos 15.2. Check stock live: in stock → Rank Math title (product name + key spec from attributes, e.g. آمپر/طول کابل) + description with the warranty text as on the page; out of stock → out-of-stock policy. Extra items after the daily quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-09",
+   "task": "product-ctr",
+   "urls": [
+    "https://lalehstore.com/d-link-dsl-124-modem-router/",
+    "https://lalehstore.com/modem-tp-link-td-w9960/",
+    "https://lalehstore.com/modem-tp-link-td-w8961n/"
+   ],
+   "note": "Modem products (GSC 3 months to 2026-12-02): DSL-124 54 imp pos 15.9; TD-W9960 15 imp pos 25.4; TD-W8961N 9 imp pos 35.1. Same as Part Electric item (meta only if in stock, else out-of-stock policy). Extra items. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-10",
+   "task": "category",
+   "url": "https://lalehstore.com/amplifier/kenwood-amplifier/",
+   "note": "Kenwood amplifier category, not in queue.categories (23 imp, pos 14.4; GSC 3 months to 2026-12-02). Look up the id by slug, add it to queue.categories, apply the category template (amp → /best-car-amplifier/). Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-10",
+   "task": "hub",
+   "url": "https://lalehstore.com/برچسب-محصولات/kenwood-agent/",
+   "note": "Kenwood hub (675 imp, CTR 16.4%, pos 6.11; GSC 3 months to 2026-12-02): links block only — keep its Rank Math title/description (CTR is already good). Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota."
+  },
+  {
+   "date": "2026-12-11",
+   "task": "category",
+   "url": "https://lalehstore.com/amplifier/amplifier-infinity/",
+   "note": "Infinity amplifier category, not in queue.categories (2 imp, pos 20; GSC 3 months to 2026-12-02). Same as Kenwood amp category. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-12",
+   "task": "category",
+   "note": "JBL amplifier category (look it up under /amplifier/ by name/slug; not in GSC export, not in queue.categories). Same as Kenwood amp category. Skip and say so if it has no in-stock product. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+  },
+  {
+   "date": "2026-12-14",
+   "task": "review",
+   "note": "Add to the 28-day review: (1) query «ضبط کاروزریا ساخت کجاست» (379 imp, pos 5.2, CTR 1.3%; GSC 3 months to 2026-12-02): find its landing page in GSC; if CTR still < 3%, put the question at the start of that page's Rank Math title (answer only from the existing text / official page). (2) Hubs touched on 12-05/06/10: impressions of the JBL/Infinity categories before vs after. (3) In the report, tell Mohammad two things the job may not change: filter URLs with ?filter_brand=…&filter_color=… are indexed (fix with a Rank Math / robots setting), and Kenwood digital receiver category is indexed at two paths (/car-digital-receiver/kenwood-digital-receiver/ and /محصولات/car-digital-receiver/kenwood-digital-receiver/)."
   }
  ]
 }
