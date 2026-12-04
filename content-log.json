@@ -1045,6 +1045,41 @@
    "time": "20:30",
    "status": "cancelled",
    "note": "Mohammad 2026-12-03: «این ریل رو موافق نیستم» — not posted; car audio only"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio",
+   "topic": "کامپوننت یا باند گرد سه‌راهه برای درب جلو؛ اینفینیتی Reference 6530CX در برابر جی‌بی‌ال Stage2 634",
+   "hook": "باند جلو عوض می‌کنی؟ کامپوننت یا سه‌راهه؟",
+   "hook_type": "this-or-that (numbered choice)",
+   "products": [
+    "Infinity Reference 6530CX",
+    "JBL Stage2 634"
+   ],
+   "sources": [
+    "https://lalehstore.com/infinity-reference-6530cx/",
+    "https://lalehstore.com/jbl-stage2-634/"
+   ],
+   "facts_from": "repo specs (stories/2026-11-25, stories/2026-11-26) — lalehstore.com unreachable from this run (curl 000, WebFetch not approved, no browser)",
+   "style": "studio-modern",
+   "cover": "creative-cover",
+   "music": "Euphoria Rave (Instrumental) — bbox (IG audio 4003093963296771); video bed internal house seed1204",
+   "folder": "posts/2026-12-04-component-vs-3way",
+   "video": "reel.mp4",
+   "goal": "views+saves+comments+sales",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "first_comment": "تو کدومو برمی‌داری؟ کامنت کن: ۱ یا ۲؟ 👇",
+   "time": "20:30",
+   "status": "scheduled",
+   "metricool_id": 453695706,
+   "metricool_uuid": "-6389100730869791003",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-6389100730869791003",
+   "stock_checked": "repo 2026-11-25/2026-11-26",
+   "stock_note": "site unreachable 2026-12-04; Mohammad asked to double-check both are still in stock",
+   "angle_note": "both used 25-26 Nov as single Black Friday offers; new angle = comparison pair + buyer rule",
+   "warranty": "12 ماه ضمانت صوت ایران کیش"
   }
  ],
  "stories": [
@@ -1259,6 +1294,15 @@
    "style": "spot",
    "note": "night version rejected by Mohammad («استوری هم بده»), replaced by new spot style",
    "status": "cancelled"
+  },
+  {
+   "date": "2026-12-04",
+   "product": "Infinity Reference 6530CX",
+   "url": "https://lalehstore.com/infinity-reference-6530cx/",
+   "folder": "stories/2026-12-04",
+   "style": "spot",
+   "big": "93dB حساسیت",
+   "cta": "کلمه «باند» رو دایرکت کن"
   }
  ],
  "articles_used": [
@@ -1357,6 +1401,12 @@
   },
   {
    "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
+  },
+  {
+   "idea": "ماشینت پخش فابریکه؟ باند عقب ۶x9 یا ۱۶ سانت؛ مقایسه دو مدل موجود با حساسیت از صفحه (قانون انتخاب: جای نصب)"
+  },
+  {
+   "idea": "آمپ داری ولی ساب نداری؟ ساب ۱۰ اینچ جی‌بی‌ال یا اینفینیتی (دو مدل موجود، RMS و امپدانس از صفحه)"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1510,6 +1560,11 @@
    "date": "2026-12-03",
    "finding": "آمار 2 دسامبر تکرار 1 دسامبر و ناقص. آخرین روز کامل 1 دسامبر: ریچ950/بازدید1039/+4−0؛ میانگین 25تا30نوامبر ریچ114.7 (حدود 8 برابر). ریل Stage102 (هوک buyer-constraint) 1859 بازدید، view-rate 63.4%، تماشای 6.5ثانیه، 4 ذخیره؛ Alpha2804A 1016 بازدید، 62.5%، 5 ذخیره. هر دو ریل در Metricool منتشر شدند. داده استوری برای مقایسه سبک کافی نیست. lalehstore.com امروز از محیط اجرا در دسترس نبود.",
    "apply": "هوک نیازمحور کوتاه با محصول از فریم صفر حفظ شد؛ تنوع دسته با زاویه فصلی (محافظ پکیج زمستان) و هوک numbered."
+  },
+  {
+   "date": "2026-12-04",
+   "finding": "آمار 3 دسامبر تکرار 2 دسامبر (ریچ58/بازدید73) و ناقص؛ دنبال‌کننده 11391. میانگین ریچ 26 نوامبر تا 2 دسامبر 287.6. ریل Stage102: 1875 بازدید، view-rate 63.2%، 6.5ثانیه، 4 ذخیره، 3 اشتراک، 0 کامنت؛ Alpha2804A: 1383 بازدید، 56.6%، 5.1ثانیه، 6 ذخیره، 4 اشتراک، 0 کامنت. هر دو ریل صفر کامنت. داده استوری ناقص. سایت از محیط ابری در دسترس نبود.",
+   "apply": "ریل مقایسه دو مدل با سؤال عددی «۱ یا ۲؟» در هوک، اوترو، کپشن و کامنت اول برای شکستن صفر کامنت؛ قانون انتخاب + ذخیره کن."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -1864,23 +1919,34 @@
   },
   {
    "date": "2026-12-01",
-   "account_reach": 950.0,
-   "views": 1039.0,
-   "accounts_engaged": 14.0,
+   "account_reach": 1700.0,
+   "views": 1883.0,
+   "accounts_engaged": 36.0,
    "followers_gained": 4.0,
    "followers_lost": 0.0,
-   "followers": 11392.0
+   "followers": 11392.0,
+   "revised": "2026-12-04"
   },
   {
    "date": "2026-12-02",
-   "account_reach": 950.0,
-   "views": 1039.0,
-   "accounts_engaged": 14.0,
+   "account_reach": 58.0,
+   "views": 73.0,
+   "accounts_engaged": 25.0,
+   "followers_gained": 1.0,
+   "followers_lost": 1.0,
+   "followers": 11391.0,
+   "revised": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "account_reach": 58.0,
+   "views": 73.0,
+   "accounts_engaged": 2.0,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "repeats 2026-12-01; followers missing"
+   "note": "reach/views repeat 2026-12-02; followers missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2064,6 +2130,11 @@
    "type": "buyer-constraint",
    "template": "[محدودیت خریدار]؟ [انتخاب متناسب]",
    "example": "صندوقت کوچیکه؟ ساب رو جمع‌وجور بگیر"
+  },
+  {
+   "type": "this-or-that (numbered choice)",
+   "example": "باند جلو عوض می‌کنی؟ ۱ یا ۲؟",
+   "note": "two numbered options in the hook, answer asked in comments; added 2026-12-04"
   }
  ],
  "hook_bank_sources": [
@@ -2085,7 +2156,9 @@
   "https://later.com/blog/black-friday-social-media-posts/",
   "https://getviralsnap.com/resources/instagram-reel-hook-taxonomy",
   "https://studio.viton13.com/guides/instagram-reels-that-sell (read 2026-12-01; buyer situation and one CTA)",
-  "https://www.bereel.pro/blog/turn-product-photos-into-on-brand-instagram-reels (read 2026-12-02; buyer question maps to product photo)"
+  "https://www.bereel.pro/blog/turn-product-photos-into-on-brand-instagram-reels (read 2026-12-02; buyer question maps to product photo)",
+  "https://www.opus.pro/blog/instagram-reels-hook-formulas",
+  "https://instantdm.com/blog/10-instagram-hook-templates-that-get-500k-views-and-the-bad-versions-that-get-50"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
  "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories.",
