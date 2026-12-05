@@ -8119,40 +8119,45 @@
    "note": "Kenwood digital receiver category is indexed at two paths: /car-digital-receiver/kenwood-digital-receiver/ (10 imp, pos 19.7) and /محصولات/car-digital-receiver/kenwood-digital-receiver/ (7 imp, pos 9.7). STEP 1: open both live. If the /محصولات/… URL already 301s to the other, or returns 404, change nothing and log it. STEP 2 only if it returns 200: Rank Math → Redirections → add ONE 301 redirect, source /محصولات/car-digital-receiver/kenwood-digital-receiver/ (exact match) → https://lalehstore.com/car-digital-receiver/kenwood-digital-receiver/. If the /محصولات/ prefix serves OTHER category pages too (check 1–2 others), do NOT add a pattern redirect; only report it to Mohammad. Verify the redirect live (301, one hop). Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report."
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-14",
    "task": "category",
    "url": "https://lalehstore.com/speaker/",
-   "note": "Bluetooth/home speaker MAIN category (GSC 3 months to 2026-12-05 (export 2026-12-05): 3,683 imp, pos 44.1, 22 clicks; queries «اسپیکر» 550 imp pos 52.6, «اسپیکر خانگی» 255 pos 57, «قیمت اسپیکر» 248 pos 50, «خرید اسپیکر» 197 pos 63). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. Never noindex this category. Look up the term id by slug. Category template adapted to speakers: Rank Math title ≤60 starting «خرید اسپیکر بلوتوثی» (e.g. «خرید اسپیکر بلوتوثی و خانگی اصل | قیمت روز در لاله استور»), description ≤160 with «قیمت روز» + warranty wording from in-stock product pages, focus «اسپیکر بلوتوثی,اسپیکر». ls-seo block: 60–90 word intro, table of IN-STOCK speakers only (model linked + only attributes that exist on the products, e.g. توان، باتری، ضد آب، بلوتوث), «راهنمای انتخاب» links (in-stock speaker products, posts /بهترین-اسپیکر-قابل-حمل-بلوتوثی/ and /بهترین-اسپیکر-های-خانگی/, Harman Kardon tag /برچسب-محصولات/هارمن-کاردن-ساخت-کجاست/), 3 FAQ from facts on the pages. «نمایندگی» only for JBL. If it has no in-stock product: title/description only and report it. Counts as the day's category."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. Bluetooth/home speaker MAIN category (GSC 3 months to 2026-12-05 (export 2026-12-05): 3,683 imp, pos 44.1, 22 clicks; queries «اسپیکر» 550 imp pos 52.6, «اسپیکر خانگی» 255 pos 57, «قیمت اسپیکر» 248 pos 50, «خرید اسپیکر» 197 pos 63). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. Never noindex this category. Look up the term id by slug. Category template adapted to speakers: Rank Math title ≤60 starting «خرید اسپیکر بلوتوثی» (e.g. «خرید اسپیکر بلوتوثی و خانگی اصل | قیمت روز در لاله استور»), description ≤160 with «قیمت روز» + warranty wording from in-stock product pages, focus «اسپیکر بلوتوثی,اسپیکر». ls-seo block: 60–90 word intro, table of IN-STOCK speakers only (model linked + only attributes that exist on the products, e.g. توان، باتری، ضد آب، بلوتوث), «راهنمای انتخاب» links (in-stock speaker products, posts /بهترین-اسپیکر-قابل-حمل-بلوتوثی/ and /بهترین-اسپیکر-های-خانگی/, Harman Kardon tag /برچسب-محصولات/هارمن-کاردن-ساخت-کجاست/), 3 FAQ from facts on the pages. «نمایندگی» only for JBL. If it has no in-stock product: title/description only and report it.",
+   "extra": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-15",
    "task": "post-ctr",
    "url": "https://lalehstore.com/10-مدل-بهترین-میکروفون-یقه-ای-برای-تولید-محتوا/",
-   "note": "Lavalier-mic article CTR fix (GSC 3 months to 2026-12-05 (export 2026-12-05): 7,055 imp, pos 13.1, 34 clicks, CTR 0.48%; queries «بهترین میکروفون یقه ای برای تولید محتوا» 1,088 imp pos 6.3 CTR 0.3%, «میکرفن برای تولید محتوا» 677 pos 7.8, «میکروفون برای تولید محتوا» 640 pos 15.3, «بهترین میکروفون برای تولید محتوا» 635 pos 22). Rank Math title/description/focus only (objectType post; look up the post id by slug): title ≤60 starting «بهترین میکروفون یقه ای برای تولید محتوا» + year 1405 + a promise (e.g. «… ۱۴۰۵ | ۱۰ مدل بویا برای موبایل»), description ≤160 naming موبایل/آیفون/اندروید, بی سیم and «قیمت روز». Do not change the post content."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. Lavalier-mic article CTR fix (GSC 3 months to 2026-12-05 (export 2026-12-05): 7,055 imp, pos 13.1, 34 clicks, CTR 0.48%; queries «بهترین میکروفون یقه ای برای تولید محتوا» 1,088 imp pos 6.3 CTR 0.3%, «میکرفن برای تولید محتوا» 677 pos 7.8, «میکروفون برای تولید محتوا» 640 pos 15.3, «بهترین میکروفون برای تولید محتوا» 635 pos 22). Rank Math title/description/focus only (objectType post; look up the post id by slug): title ≤60 starting «بهترین میکروفون یقه ای برای تولید محتوا» + year 1405 + a promise (e.g. «… ۱۴۰۵ | ۱۰ مدل بویا برای موبایل»), description ≤160 naming موبایل/آیفون/اندروید, بی سیم and «قیمت روز». Do not change the post content.",
+   "extra": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-15",
    "task": "noindex-posts",
    "urls": [
     "https://lalehstore.com/بهترین-میکروفون-یقه-ای-ارزان/",
     "https://lalehstore.com/بهترین-میکروفون-یقه-ای-بی-سیم/"
    ],
-   "note": "Two weak lavalier-mic posts that compete with the main article (GSC 3 months to 2026-12-05 (export 2026-12-05): 430 imp pos 50.6, 2 clicks; 326 imp pos 62.4, 0 clicks). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. Rank Math robots noindex,follow (objectType post), back up first, verify live. Never delete/unpublish/redirect. Extra item, does not count toward the quota."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. Two weak lavalier-mic posts that compete with the main article (GSC 3 months to 2026-12-05 (export 2026-12-05): 430 imp pos 50.6, 2 clicks; 326 imp pos 62.4, 0 clicks). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. Rank Math robots noindex,follow (objectType post), back up first, verify live. Never delete/unpublish/redirect. Extra item, does not count toward the quota.",
+   "extra": true
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "task": "category",
    "url": "https://lalehstore.com/speaker/jbl-speaker/",
-   "note": "JBL Bluetooth speaker category (GSC 3 months to 2026-12-05 (export 2026-12-05): 2,896 imp, pos 33.2, 19 clicks; «خرید اسپیکر جی بی ال» 364 imp pos 23, «قیمت اسپیکر jbl» 214 pos 34, «اسپیکر جی بی ال» 189 pos 48; but «نمایندگی اسپیکر جی بی ال» 147 imp pos 6.2). Never noindex (Mohammad sells speakers). Check stock live: ≥3 in-stock JBL speakers → full category template (title «خرید اسپیکر جی بی ال اصل | نمایندگی جی بی ال در لاله استور», table, FAQ, links to /speaker/ and the JBL hub). Fewer → Rank Math title/description only + a short ls-seo block linking to /speaker/ and to in-stock speakers, and ask Mohammad in the report whether JBL speakers will be restocked."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. JBL Bluetooth speaker category (GSC 3 months to 2026-12-05 (export 2026-12-05): 2,896 imp, pos 33.2, 19 clicks; «خرید اسپیکر جی بی ال» 364 imp pos 23, «قیمت اسپیکر jbl» 214 pos 34, «اسپیکر جی بی ال» 189 pos 48; but «نمایندگی اسپیکر جی بی ال» 147 imp pos 6.2). Never noindex (Mohammad sells speakers). Check stock live: ≥3 in-stock JBL speakers → full category template (title «خرید اسپیکر جی بی ال اصل | نمایندگی جی بی ال در لاله استور», table, FAQ, links to /speaker/ and the JBL hub). Fewer → Rank Math title/description only + a short ls-seo block linking to /speaker/ and to in-stock speakers, and ask Mohammad in the report whether JBL speakers will be restocked.",
+   "extra": true
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
    "task": "category",
    "url": "https://lalehstore.com/collar-microphone/boya-collar-microphones/",
-   "note": "BOYA lavalier-mic category (GSC 3 months to 2026-12-05 (export 2026-12-05): 119 imp, pos 22.4). BOYA products sit at pos ~9 (boya-mini-2-02, by-v20). Category template adapted to mics: title starting «میکروفون یقه ای بویا», table of in-stock BOYA mics (attributes that exist: نوع اتصال، برد، باتری، سازگاری), link to the main article /10-مدل-بهترین-میکروفون-یقه-ای-برای-تولید-محتوا/ and /boyalink3-vs-hollyland-lark-m2/, 3 FAQ (warranty text exactly as on product pages). No «نمایندگی» for BOYA. If the parent /collar-microphone/ exists and has no ls-seo block, give it Rank Math title/description only."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. BOYA lavalier-mic category (GSC 3 months to 2026-12-05 (export 2026-12-05): 119 imp, pos 22.4). BOYA products sit at pos ~9 (boya-mini-2-02, by-v20). Category template adapted to mics: title starting «میکروفون یقه ای بویا», table of in-stock BOYA mics (attributes that exist: نوع اتصال، برد، باتری، سازگاری), link to the main article /10-مدل-بهترین-میکروفون-یقه-ای-برای-تولید-محتوا/ and /boyalink3-vs-hollyland-lark-m2/, 3 FAQ (warranty text exactly as on product pages). No «نمایندگی» for BOYA. If the parent /collar-microphone/ exists and has no ls-seo block, give it Rank Math title/description only.",
+   "extra": true
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-18",
    "task": "noindex-sweep",
    "urls": [
     "https://lalehstore.com/flashlight/",
@@ -8161,18 +8166,37 @@
     "https://lalehstore.com/game-console/sony-console/playstation/",
     "https://lalehstore.com/game-console/microsoft-console/xbox/"
    ],
-   "note": "Product categories with position > 20 (GSC 3 months to 2026-12-05 (export 2026-12-05): flashlight 730 imp pos 27.3; android-tv-box 648 pos 40.1; desktop-antenna 637 pos 20.5; playstation 296 pos 28.5; xbox 105 pos 26.3). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. For each: count IN-STOCK published products live. 0 in stock → Rank Math robots noindex,follow on the term (back up, verify live, page stays). ≥1 in stock → keep indexed, Rank Math title/description only with the category keyword at the start. Never touch /game-console/sony-console/playstation/playstation-5/ (pos 14) or the post /نصب-بازی-ps5/. Extra item."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. Product categories with position > 20 (GSC 3 months to 2026-12-05 (export 2026-12-05): flashlight 730 imp pos 27.3; android-tv-box 648 pos 40.1; desktop-antenna 637 pos 20.5; playstation 296 pos 28.5; xbox 105 pos 26.3). Mohammad 2026-12-05 (chat): weak pages are noindexed, never redirected; he still sells Bluetooth/home speakers, Part Electric, modems and BOYA mics. For each: count IN-STOCK published products live. 0 in stock → Rank Math robots noindex,follow on the term (back up, verify live, page stays). ≥1 in stock → keep indexed, Rank Math title/description only with the category keyword at the start. Never touch /game-console/sony-console/playstation/playstation-5/ (pos 14) or the post /نصب-بازی-ps5/. Extra item.",
+   "extra": true
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-19",
    "task": "category",
    "url": "https://lalehstore.com/power-strip/",
-   "note": "Part Electric power-strip category (GSC 3 months to 2026-12-05 (export 2026-12-05): 284 imp, pos 29.2, 4 clicks). Part Electric is still sold: never noindex. Category template adapted: title starting «محافظ برق و چندراهی پارت الکتریک», table of in-stock products (attributes that exist: تعداد خانه، آمپر، طول کابل، کاربرد), links to the AC-protector and industrial-plug products, 3 FAQ from page facts."
+   "note": "EXTRA (non JBL/Infinity): do it only after the day's JBL/Infinity work is complete; otherwise move it to the next day. Part Electric power-strip category (GSC 3 months to 2026-12-05 (export 2026-12-05): 284 imp, pos 29.2, 4 clicks). Part Electric is still sold: never noindex. Category template adapted: title starting «محافظ برق و چندراهی پارت الکتریک», table of in-stock products (attributes that exist: تعداد خانه، آمپر، طول کابل، کاربرد), links to the AC-protector and industrial-plug products, 3 FAQ from page facts.",
+   "extra": true
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "task": "review",
    "note": "Review of this plan (seo/plan_2026-12-05.md): for every page touched since 2026-12-05 compare GSC position/CTR (from its change date) with the 3 months before; site average position for the last 7 days; list pages still at position > 20 that are not yet noindexed or improved. Write it in the log and ask Mohammad for a fresh 3-month GSC export on 2027-01-05."
+  },
+  {
+   "date": "2026-12-06",
+   "task": "blog-sync",
+   "recurring": true,
+   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active."
+  },
+  {
+   "date": "2026-12-06",
+   "task": "clarion-watch",
+   "recurring": true,
+   "note": "EVERY RUN (Mohammad 2026-12-05): Clarion Android monitors, dash cams and rear-view cameras are DRAFTS; Lalehstore is the Clarion dealer for these three types only. Check (wc/v3 products search «کلاریون» and «clarion», status publish). Until some are published and in stock: do nothing. When they are: apply the in-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», no «خرید» spam), and if ≥3 are published give their category the category template (look it up by slug; if none exists, report it — never create categories). «نمایندگی کلاریون» only for these three types and only once the scheduled task's prompt allows it (it currently lists JBL, Infinity, Kenwood, Carozeria only) — until then write no «نمایندگی» for Clarion. Report the first time Clarion products appear. Never mark done."
+  },
+  {
+   "date": "2027-01-03",
+   "task": "jbl-infinity-ctr-pass",
+   "note": "Second CTR pass for JBL + Infinity (Mohammad 2026-12-05: target position 3–4 and high CTR): for every JBL/Infinity product, category and hub changed on or before 2026-12-06, compare GSC CTR/position since its change with the 28 days before. CTR < 3% at position ≤ 10 → rewrite Rank Math title/description once more (model code + one key number + «نمایندگی {برند}» where it fits ≤60). Position 8–15 → add 2 more internal links to it from the strongest related pages (JBL hub, Infinity hub, /jbl-1000-subwoofer-rms/, the matching blog pillar). Log before/after."
   }
  ]
 }

@@ -33,6 +33,12 @@ Rank Math title/description/robots). The repo is public: never commit nonces, co
 ## Priority items (read first)
 `queue.priority`: items whose `date` is today (or earlier and not done) are done FIRST and count toward the quota below.
 Mark each `status: done <date>` (or why it was skipped) and mention it in the log and the report.
+- Order (Mohammad 1405-09-14: goal = position 3–4 and high CTR for JBL + Infinity): JBL/Infinity items first, then the
+  rest. Items with `"extra": true` are done only after the day's JBL/Infinity work is complete; if time runs short,
+  leave them for the next day (do not change their date, they are simply still pending).
+- Items with `"recurring": true` (blog-sync, clarion-watch) run on EVERY run and are never marked done; log what they did.
+- Clarion: dealer for Android monitors, dash cams and rear-view cameras only (still drafts on 1405-09-14). The scheduled
+  task's prompt does not list Clarion among the «نمایندگی» brands yet: write no «نمایندگی» for Clarion until it does.
 
 ## Daily quota (in this order; stop early rather than rush)
 A. **1 category** from `queue.categories` (status todo).

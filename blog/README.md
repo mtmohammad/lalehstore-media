@@ -9,6 +9,17 @@ Sections «ساختار پیلار و کلاستر» and «قواعد جلوگی
 `blog-log.json` (this folder) = what was published: number, title, post id, URL, date, pillar, products linked,
 images. Read it first; append after publishing. Pillar URLs are taken from here when writing clusters.
 
+## Priority and Clarion rule (Mohammad, 1405-09-14) — required every run
+- The calendar was re-ordered: JBL + Infinity articles first (rows 8–15), then Clarion (rows 16–18), then the rest;
+  Pioneer/Kenwood head-unit and microphone articles moved to the end. Keep taking the lowest-numbered «در صف» row.
+- Lalehstore is the dealer (نمایندگی) of Clarion ONLY for Android monitors, dash cams (دوربین ثبت وقایع) and rear-view
+  cameras (دوربین دنده عقب). «نمایندگی کلاریون» may be written only about these three product types, never «رسمی».
+- A Clarion row is SKIPPED (status stays «در صف», say why in the report) until at least one Clarion product of that
+  row's type is PUBLISHED and IN STOCK on the site (they are drafts on 1405-09-14). Then take the next row.
+- Every JBL/Infinity article links with the exact category keyword as anchor to its JBL/Infinity category
+  (e.g. «ساب ووفر جی بی ال» → /car-subwoofer/sub-woofer-jbl/, «ساب ووفر اینفینیتی» → /car-subwoofer/sub-woofer-infinity/),
+  and to the brand hub. The daily SEO job links the category back to the article (seo/DAILY.md, «Blog sync»).
+
 ## Justified text — required in every article (Mohammad, 1405-08-09)
 Every `<p>` and `<li>` of the body gets `style="text-align:justify;text-justify:inter-word"` so lines are flush on both
 sides (headings, figures and table cells keep their own alignment). Check it on the 390 px screenshot.
