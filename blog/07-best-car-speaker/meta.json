@@ -1,0 +1,57 @@
+{
+ "number": 7,
+ "status": "ready",
+ "type": "pillar",
+ "pillar": "باند",
+ "title": "بهترین باند ماشین در سال ۱۴۰۵؛ گرد و بیضی، با آمپلی و بدون آمپلی",
+ "slug": "best-car-speaker",
+ "focus_keyword": "بهترین باند ماشین",
+ "rank_math_title": "بهترین باند ماشین ۱۴۰۵؛ گرد و بیضی، با آمپ و بدون آمپ",
+ "rank_math_description": "بهترین باند ماشین برای پخش بدون آمپ یا با آمپلی فایر: مقایسه حساسیت، اهم و توان RMS باندهای گرد و بیضی جی بی ال، اینفینیتی و کنوود موجود.",
+ "excerpt": "راهنمای انتخاب باند ماشین گرد و بیضی با آمپ و بدون آمپ: جدول مشخصات رسمی باندهای موجود جی بی ال، اینفینیتی و کنوود، مقایسه درست حساسیت و سه چیدمان پیشنهادی.",
+ "categories": [
+  1543
+ ],
+ "featured": "best-car-speaker-1405-cover.webp",
+ "images": {
+  "best-car-speaker-1405-cover": "بهترین باند ماشین گرد و بیضی؛ باند اینفینیتی REF 9633ix، جی بی ال Stadium 62F و کنوود KFC-PS1797",
+  "speaker-system-door-deck-no-amp": "چیدمان باند ماشین بدون آمپ؛ جی بی ال Stadium 62F در درب و اینفینیتی REF 9633ix در طاقچه عقب",
+  "jbl-stadium-62f-vs-kenwood-ps1797": "مقایسه باند جی بی ال Stadium 62F و کنوود KFC-PS1797؛ توان RMS، اهم و حساسیت",
+  "infinity-9633ix-vs-jbl-stage1-9631": "مقایسه باند بیضی اینفینیتی REF 9633ix و جی بی ال Stage1 9631؛ حساسیت ۹۴ و ۸۹ دسی بل"
+ },
+ "products_linked": [
+  57455,
+  56485,
+  57016,
+  57458,
+  56347,
+  57457,
+  56617,
+  57031,
+  56486,
+  56343,
+  56345,
+  56553,
+  57452,
+  56739,
+  56744
+ ],
+ "named_not_linked": [
+  "Primus 503F 57459",
+  "Stage3 427F 57449",
+  "REF 4032CFX 57450 (in stock, named only)"
+ ],
+ "sources": [
+  "https://global.jbl.com/car-speakers/STADIUM62F-.html",
+  "https://support.harmanaudio.com/gb/en/car-marine/car-speakers/car-speakers-multi-element/REFERENCE+9633IX.html",
+  "https://www2.jvckenwood.com/sg/car/speaker&amplifier/pm_ps",
+  "https://ca.jbl.com/.../JBL_Stage3_Speakers_Spec_Sheet_English_GLOBAL(NO USA).pdf",
+  "https://kh.jbl.com/.../JBL_Club_Speaker_SpecSheet_English.pdf",
+  "https://vn.jbl.com/.../JBL_GX_Series_Speakers_Spec_Sheet_English.pdf",
+  "https://support.harmanaudio.com/gb/en/car-marine/car-speakers/car-speakers-midrange/ALPHA+6530.html",
+  "https://id.jbl.com/.../JBL_Stage1_Speakers_Spec_Sheet_English.pdf",
+  "https://vn.jbl.com/.../CA_JBL_Stage 2_OM_Global_online_V2_EN.pdf",
+  "Store API / wc v3 products"
+ ],
+ "related_list": "«مقالات مرتبط» H2 + ul at end; باند clusters append <li> there"
+}
