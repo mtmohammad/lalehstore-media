@@ -1072,14 +1072,15 @@
    "cta": "کلمه «باند» رو دایرکت کن",
    "first_comment": "تو کدومو برمی‌داری؟ کامنت کن: ۱ یا ۲؟ 👇",
    "time": "20:30",
-   "status": "scheduled",
+   "status": "published",
    "metricool_id": 453695706,
    "metricool_uuid": "-6389100730869791003",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-6389100730869791003",
    "stock_checked": "repo 2026-11-25/2026-11-26",
    "stock_note": "site unreachable 2026-12-04; Mohammad asked to double-check both are still in stock",
    "angle_note": "both used 25-26 Nov as single Black Friday offers; new angle = comparison pair + buyer rule",
-   "warranty": "12 ماه ضمانت صوت ایران کیش"
+   "warranty": "12 ماه ضمانت صوت ایران کیش",
+   "public_url": "https://www.instagram.com/reel/DgiNlGHiUei/"
   }
  ],
  "stories": [
@@ -1303,6 +1304,16 @@
    "style": "spot",
    "big": "93dB حساسیت",
    "cta": "کلمه «باند» رو دایرکت کن"
+  },
+  {
+   "date": "2026-12-05",
+   "product": "JBL Stage2 634",
+   "url": "https://lalehstore.com/jbl-stage2-634/",
+   "folder": "stories/2026-12-05",
+   "style": "spot",
+   "big": "91dB حساسیت",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "note": "Saturday, no reel; product from Dec 4 auto reel (6530CX already used twice)"
   }
  ],
  "articles_used": [
@@ -1565,6 +1576,17 @@
    "date": "2026-12-04",
    "finding": "آمار 3 دسامبر تکرار 2 دسامبر (ریچ58/بازدید73) و ناقص؛ دنبال‌کننده 11391. میانگین ریچ 26 نوامبر تا 2 دسامبر 287.6. ریل Stage102: 1875 بازدید، view-rate 63.2%، 6.5ثانیه، 4 ذخیره، 3 اشتراک، 0 کامنت؛ Alpha2804A: 1383 بازدید، 56.6%، 5.1ثانیه، 6 ذخیره، 4 اشتراک، 0 کامنت. هر دو ریل صفر کامنت. داده استوری ناقص. سایت از محیط ابری در دسترس نبود.",
    "apply": "ریل مقایسه دو مدل با سؤال عددی «۱ یا ۲؟» در هوک، اوترو، کپشن و کامنت اول برای شکستن صفر کامنت؛ قانون انتخاب + ذخیره کن."
+  },
+  {
+   "date": "2026-12-05",
+   "finding": "ریل 13 آذر (کامپوننت یا سه‌راهه) منتشر شد؛ بعد از حدود 14 ساعت 248 بازدید، view-rate 55.9%، تماشای 5.5ثانیه، 1 کامنت، 2 ذخیره (زود برای قضاوت). 3 دسامبر بدون ریل: ریچ83، 4 ریزش. 4 دسامبر ناقص.",
+   "apply": "استوری شنبه Stage2 634 با عدد 91dB و استیکر سؤال؛ ریل یکشنبه با هوک موقعیت خریدار (برنده هفته) و سؤال عددی در کامنت اول ادامه پیدا کند."
+  },
+  {
+   "date": "2026-12-05",
+   "type": "weekly",
+   "finding": "هفته 28 نوامبر تا 4 دسامبر: 3 ریل انتشار خودکار؛ بهترین Stage102 با 1890 بازدید و 63.2% view-rate (هوک موقعیت خریدار)، Alpha2804A 1402 بازدید و 6 ذخیره. ریچ حساب در روزهای ریل (1700 و 1402) حدود 20 تا 40 برابر روزهای بدون ریل (32 تا 83). فالوور 11388 به 11389؛ کامنت ریل‌ها تقریباً صفر.",
+   "apply": "ریل فقط در 5 روز انتشار خودکار؛ هوک موقعیت خریدار + محصول از فریم صفر + سؤال «۱ یا ۲؟» برای کامنت؛ فروش منتسب داده نیامد."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -1929,24 +1951,34 @@
   },
   {
    "date": "2026-12-02",
-   "account_reach": 58.0,
-   "views": 73.0,
+   "account_reach": 1402.0,
+   "views": 1546.0,
    "accounts_engaged": 25.0,
    "followers_gained": 1.0,
    "followers_lost": 1.0,
    "followers": 11391.0,
-   "revised": "2026-12-04"
+   "revised": "2026-12-05"
   },
   {
    "date": "2026-12-03",
-   "account_reach": 58.0,
-   "views": 73.0,
-   "accounts_engaged": 2.0,
+   "account_reach": 83.0,
+   "views": 107.0,
+   "accounts_engaged": 6.0,
+   "followers_gained": 0.0,
+   "followers_lost": 4.0,
+   "followers": 11389.0,
+   "revised": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "account_reach": 240.0,
+   "views": 343.0,
+   "accounts_engaged": 6.0,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "reach/views repeat 2026-12-02; followers missing"
+   "note": "followers missing; reel published 20:30, partial day"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
