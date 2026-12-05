@@ -1372,6 +1372,42 @@
   ],
   "planned_next": [
     {
+      "idea": "باند پایونیر 6975 پیدا نمی‌کنی؟ جایگزین بیضی 6x9: جی بی ال یا اینفینیتی (دو مدل موجود؛ حساسیت و RMS از صفحه؛ قانون بدون آمپ/با آمپ)",
+      "products": [],
+      "note": "2026-12-05 Mohammad: JBL/Infinity first; 6975 is the most searched page of the site"
+    },
+    {
+      "idea": "جی‌بی‌ال Stage3 607CF یا Club 64SQ برای ارتقای صدای جلو، فقط پس از تأیید مشخصات و موجودی"
+    },
+    {
+      "idea": "بلندگوی ۴ اینچ جی‌بی‌ال Stage3 427F یا اینفینیتی 4032CFX، انتخاب بر اساس ابعاد نصب تأییدشده"
+    },
+    {
+      "idea": "باکس بسته یا دریچه دار؟ ساب 12 اینچ توی کدوم باکس (از متن صفحات GX1200 و Primus 1270؛ هوک obscured/label reveal)"
+    },
+    {
+      "idea": "آمپ 4 کانال یا 2 کانال؟ کدوم آمپ برای کدوم سیستم (JBL Concert A704 و یک مدل 2 کانال موجود)",
+      "products": [
+        "JBL Concert A704"
+      ]
+    },
+    {
+      "idea": "آمپ 4 کانال برای کامپوننت جلو + باند عقب: کنوود 804 یا JBL A704؟ (بعد از 2026-12-03 برای A704)"
+    },
+    {
+      "idea": "آمپ داری ولی ساب نداری؟ ساب ۱۰ اینچ جی‌بی‌ال یا اینفینیتی (دو مدل موجود، RMS و امپدانس از صفحه)"
+    },
+    {
+      "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
+    },
+    {
+      "idea": "دو باند 16 سانت با یه پخش: اینفینیتی Alpha 603 یا کنوود 1666؟ (مقایسه حساسیت و توان)",
+      "products": [
+        "Infinity Alpha 603",
+        "Kenwood KFC-S1666"
+      ]
+    },
+    {
       "idea": "پخشت ساده‌ست، آمپ نداری؟ باند ۱۶ سانت درب جلو: کاروزریا CRX-616 یا اینفینیتی Alpha 6530 (حساسیت و RMS از صفحه؛ قانون انتخاب بدون آمپ/با آمپ؛ استوری versus)",
       "products": [
         "Carozzeria CRX-616",
@@ -1379,13 +1415,23 @@
       ]
     },
     {
-      "idea": "ساب ووفر 10 یا 12 اینچ؟ (از زاویه جدید، نه تکرار ریل راهنما)"
+      "idea": "باند 16 سانت درب جلو روی پخش ساده: کاروزریا CRX-616 یا اینفینیتی Alpha 6530؟ (3Way در هر دو؛ حساسیت و RMS از صفحه)",
+      "products": [
+        "Carozzeria CRX-616",
+        "Infinity Alpha 6530"
+      ]
     },
     {
-      "idea": "آمپ 4 کانال یا 2 کانال؟ کدوم آمپ برای کدوم سیستم (JBL Concert A704 و یک مدل 2 کانال موجود)",
-      "products": [
-        "JBL Concert A704"
-      ]
+      "idea": "ماشینت پخش فابریکه؟ باند عقب ۶x9 یا ۱۶ سانت؛ مقایسه دو مدل موجود با حساسیت از صفحه (قانون انتخاب: جای نصب)"
+    },
+    {
+      "idea": "برای ساب Stage 102، انتخاب آمپ بر پایه225وات در4اهم؛ پس از30روز"
+    },
+    {
+      "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
+    },
+    {
+      "idea": "ساب ووفر 10 یا 12 اینچ؟ (از زاویه جدید، نه تکرار ریل راهنما)"
     },
     {
       "idea": "آنتن یا بلوتوث پخش ضعیفه؟ پخش ساده رو با ساب اکتیو زیر صندلی کامل کن (Nakamichi NBF8.1A + پخش با خروجی ساب)"
@@ -1404,20 +1450,10 @@
       ]
     },
     {
-      "idea": "دو باند 16 سانت با یه پخش: اینفینیتی Alpha 603 یا کنوود 1666؟ (مقایسه حساسیت و توان)",
-      "products": [
-        "Infinity Alpha 603",
-        "Kenwood KFC-S1666"
-      ]
-    },
-    {
       "idea": "سیم پک آمپ: چرا ضخامت سیم و فیوز نزدیک باتری مهمه؟ (از صفحات محصول سیم پک موجود)"
     },
     {
       "idea": "کامپوننت داری؟ تیوتر رو کجا نصب کنم: بالای درب، رکاب آینه یا داشبورد (از صفحه 170C/609؛ زاویه آموزشی در ریل)"
-    },
-    {
-      "idea": "آمپ 4 کانال برای کامپوننت جلو + باند عقب: کنوود 804 یا JBL A704؟ (بعد از 2026-12-03 برای A704)"
     },
     {
       "idea": "پخش کنوود 5200 یا پایونیر 720؟ پخش تک دین برای سیستمی که بعدا آمپ و ساب میگیره (3 خروجی RCA هر دو؛ بعد از 2026-12-06 برای 720)",
@@ -1434,41 +1470,10 @@
       "note": "2026-11-13: no mono amps in stock (JBL/Kenwood/Pioneer/Infinity) — skip until restocked"
     },
     {
-      "idea": "باند 16 سانت درب جلو روی پخش ساده: کاروزریا CRX-616 یا اینفینیتی Alpha 6530؟ (3Way در هر دو؛ حساسیت و RMS از صفحه)",
-      "products": [
-        "Carozzeria CRX-616",
-        "Infinity Alpha 6530"
-      ]
-    },
-    {
-      "idea": "باکس بسته یا دریچه دار؟ ساب 12 اینچ توی کدوم باکس (از متن صفحات GX1200 و Primus 1270؛ هوک obscured/label reveal)"
-    },
-    {
-      "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
-    },
-    {
-      "idea": "جی‌بی‌ال Stage3 607CF یا Club 64SQ برای ارتقای صدای جلو، فقط پس از تأیید مشخصات و موجودی"
-    },
-    {
-      "idea": "بلندگوی ۴ اینچ جی‌بی‌ال Stage3 427F یا اینفینیتی 4032CFX، انتخاب بر اساس ابعاد نصب تأییدشده"
-    },
-    {
-      "idea": "برای ساب Stage 102، انتخاب آمپ بر پایه225وات در4اهم؛ پس از30روز"
-    },
-    {
       "idea": "آمپ دو کانال برای باند عقب، فقط مدل موجود و تکرارنشده"
     },
     {
       "idea": "برای باند روی پخش ساده، مدل موجود با توان و حساسیت مستند؛ تکرارنشده در30روز"
-    },
-    {
-      "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
-    },
-    {
-      "idea": "ماشینت پخش فابریکه؟ باند عقب ۶x9 یا ۱۶ سانت؛ مقایسه دو مدل موجود با حساسیت از صفحه (قانون انتخاب: جای نصب)"
-    },
-    {
-      "idea": "آمپ داری ولی ساب نداری؟ ساب ۱۰ اینچ جی‌بی‌ال یا اینفینیتی (دو مدل موجود، RMS و امپدانس از صفحه)"
     }
   ],
   "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2246,7 +2251,7 @@
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories.",
-  "content_focus": "2026-12-03 Mohammad: «محتوا ها رو کلا ببر به سمت ویو گرفتن، کامنت، فروش محصول و ذخیره ریل … تمرکزمون رو میخوام فقط روی فروش محصولات صوتی خودرو تا فعلا بزاریم». Only car-audio products until he says otherwise. Every reel: frame-0 buyer hook + product (views), rule frame + save pill (saves), comment question in outro/caption/first comment (comments), DM-keyword CTA (sales).",
+  "content_focus": "2026-12-03 Mohammad: «محتوا ها رو کلا ببر به سمت ویو گرفتن، کامنت، فروش محصول و ذخیره ریل … تمرکزمون رو میخوام فقط روی فروش محصولات صوتی خودرو تا فعلا بزاریم». Only car-audio products until he says otherwise. Every reel: frame-0 buyer hook + product (views), rule frame + save pill (saves), comment question in outro/caption/first comment (comments), DM-keyword CTA (sales). | 2026-12-05 Mohammad: priority = JBL and Infinity (goal: Google position 3–4 and high CTR for their categories/products). At least 4 of every 5 auto reels feature a JBL or Infinity product (a comparison may pair one with another brand). Story Link sticker → the JBL/Infinity product page, or its category (e.g. /car-subwoofer/sub-woofer-jbl/) when the story is about a type. Caption: name the brand + type in Persian on line 1 (e.g. «ساب ووفر جی بی ال») so people search it. Clarion (Android monitor, dash cam, rear camera — Lalehstore is the Clarion dealer for these only) joins only after its products are published on the site; until then never feature Clarion.",
   "style_rule_modern": {
     "date": "2026-12-03",
     "rule": "studio.py spec must have \"look\": \"modern\" (progress bar, zoom-punch, per-step count-up stat, rule frame with [condition,result] pairs and save pill, outro comment pill, optional hook badge). No arrow glyphs.",

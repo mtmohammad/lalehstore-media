@@ -74,6 +74,8 @@ D. Pending one-off items in `seo/2026-11-16/` (12 titles) on the first run that 
   from the product attributes (only attributes that exist), one «مناسب برای» sentence derived from the specs, and
   links: its category (anchor = category keyword), the blog pillar, 1–2 in-stock siblings. Keep the rest as is.
 - Every image `alt` = product name (POST `/wp-json/wp/v2/media/<id>` `{alt_text}`), only if empty.
+- JBL/Infinity products (1405-09-14): the ls-seo block also gets 2–3 FAQ (<h3> question + <p> answer) built from that
+  page's real GSC queries (≥ 5 impressions / 90 days), answered only from attributes or the manufacturer page.
 
 ### C. Out-of-stock policy
 Always re-check `stock_status` right before writing (the product and every replacement). A product back in stock: remove its block.

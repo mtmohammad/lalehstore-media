@@ -8197,6 +8197,32 @@
    "date": "2027-01-03",
    "task": "jbl-infinity-ctr-pass",
    "note": "Second CTR pass for JBL + Infinity (Mohammad 2026-12-05: target position 3–4 and high CTR): for every JBL/Infinity product, category and hub changed on or before 2026-12-06, compare GSC CTR/position since its change with the 28 days before. CTR < 3% at position ≤ 10 → rewrite Rank Math title/description once more (model code + one key number + «نمایندگی {برند}» where it fits ≤60). Position 8–15 → add 2 more internal links to it from the strongest related pages (JBL hub, Infinity hub, /jbl-1000-subwoofer-rms/, the matching blog pillar). Log before/after."
+  },
+  {
+   "date": "2026-12-08",
+   "task": "pioneer-crosslink",
+   "per_day": 2,
+   "urls": [
+    "https://lalehstore.com/باند-پایونیر-6975/",
+    "https://lalehstore.com/ضبط-پایونیر-4250-bt/",
+    "https://lalehstore.com/ضبط-پایونیر-1950/",
+    "https://lalehstore.com/ضبط-پایونیر-1053/",
+    "https://lalehstore.com/ساب-باکس-پایونیر-306/",
+    "https://lalehstore.com/ضبط-پایونیر-7750/",
+    "https://lalehstore.com/ضبط-بوستر-4750/",
+    "https://lalehstore.com/باند-پایونیر-6986/",
+    "https://lalehstore.com/ضبط-پایونیر-2050/",
+    "https://lalehstore.com/باند-بیضی-پایونیر-6990/",
+    "https://lalehstore.com/ضبط-پایونیر-2950/",
+    "https://lalehstore.com/ضبط-پایونیر-9650bt/"
+   ],
+   "note": "JBL/Infinity item (Mohammad 2026-12-05): pass the authority of the high-impression Pioneer/Booster pages (GSC 3 months to 2026-12-05: 6975 17,194 imp; 4250 7,695; 1950 5,640; 1053 5,002; 306 3,446; 7750 1,829; 4750 2,250; 6986 1,620; 2050 1,463; 6990 1,266; 2950 1,112; 9650bt 1,102) to the JBL/Infinity categories. 2 pages per day, in this order, until done. Never change their Rank Math title/description and never noindex them. Head-unit pages: add (inside the existing ls-seo block, or a new one at the END of the description) a short section «باند و ساب مناسب برای این پخش» = 1 sentence + links to the JBL and Infinity speaker, component and subwoofer CATEGORIES (anchor = category keyword, e.g. «باند جی بی ال», «ساب ووفر اینفینیتی») + 2 in-stock JBL/Infinity products whose high sensitivity suits a head unit without amp (sensitivity from attributes only). Speaker/sub pages (6975, 6986, 6990, 306): the replacement block already exists → add one line linking the JBL and Infinity CATEGORY of the same type. Elementor pages (check `_elementor_edit_mode`, e.g. 6975 = post 12597): do not write post_content; list them in the report for Mohammad. Facts only from attributes; no claim that a model is «compatible» beyond what the specs show."
+  },
+  {
+   "date": "2026-12-14",
+   "task": "faq-backfill",
+   "per_day": 4,
+   "note": "JBL/Infinity item (Mohammad 2026-12-05): add 2–3 FAQ to the ls-seo block of every JBL/Infinity product already done (status done in queue.products, oldest first), 4 per day until done; new products get it from template B. Questions = that page's real GSC queries with ≥ 5 impressions in 90 days phrased as questions («… چند وات RMS است؟», «… چند اهم است؟», «… ساخت کجاست؟», «… بدون آمپ کار می‌کند؟», «… مناسب کدام ماشین است؟»); answers 1–2 sentences only from the product's attributes / the manufacturer page you opened; no question without a verifiable answer. Markup: <h3> per question + <p>, inside the ls-seo block. Example that works: post /jbl-1000-subwoofer-rms/ ranks 5.6 with CTR 5.7% by answering «چند وات RMS»."
   }
  ]
 }
