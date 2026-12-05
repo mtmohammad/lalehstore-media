@@ -47,4 +47,5 @@ Rank Math title 53 chars · meta 137 chars · Internal links: 21 (4 posts, 2 cat
 | **Total** | **89** | **100** | |
 
 P0 issues: none
-DECISION: PUBLISH
+Live checks: images 200 ✓ · Rank Math title/desc live ✓ · schema Article ✓ · robots index ✓ · 390px page no overflow (375), table scrolls in wrapper ✓
+DECISION: PUBLISHED post 58360

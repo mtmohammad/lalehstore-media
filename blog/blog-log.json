@@ -180,6 +180,43 @@
     "club-64csq-a704-system": 58201
    },
    "note": "calendar date 1405-08-26; earlier runs missed. WordPress was logged out at start, Mohammad logged in during the run. Link added to pillar «مقالات مرتبط». Same day (Mohammad's request): pillar out-of-stock paragraph fixed, «موجود نیست» rule applied; see seo/log/2026-12-03-oos-mojood-nist.md."
+  },
+  {
+   "number": 7,
+   "title": "بهترین باند ماشین در سال ۱۴۰۵؛ گرد و بیضی، با آمپلی و بدون آمپلی",
+   "type": "pillar",
+   "pillar": "باند",
+   "post_id": 58360,
+   "url": "https://lalehstore.com/best-car-speaker/",
+   "date": "2026-12-05",
+   "jalali": "1405-09-14",
+   "focus_keyword": "بهترین باند ماشین",
+   "words": 2557,
+   "products_linked": [
+    57455,
+    56485,
+    57016,
+    57458,
+    56347,
+    57457,
+    56617,
+    57031,
+    56486,
+    56343,
+    56345,
+    56553,
+    57452,
+    56739,
+    56744
+   ],
+   "images": {
+    "best-car-speaker-1405-cover": 58356,
+    "speaker-system-door-deck-no-amp": 58357,
+    "jbl-stadium-62f-vs-kenwood-ps1797": 58358,
+    "infinity-9633ix-vs-jbl-stage1-9631": 58359
+   },
+   "related_list": "«مقالات مرتبط» H2 + ul in post; append باند cluster <li> there",
+   "note": "run started on Mohammad's request; WordPress was logged out, he logged in during the run. Stock of every linked product re-checked before publish. Table scrolls inside wrapper on 390px (page no overflow)."
   }
  ]
 }
