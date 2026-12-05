@@ -13,6 +13,11 @@ Rank Math title/description/robots). The repo is public: never commit nonces, co
 - The store sells head units (رادیو پخش), speakers, components, subwoofers, amplifiers. It does NOT sell
   head-unit panels or spare parts: never target «پنل/قطعات ضبط» queries.
 - Most out-of-stock products will not come back.
+- (1405-09-14) Weak pages are taken out of the index with Rank Math noindex,follow, never redirected. Lalehstore still
+  sells Bluetooth/home speakers, Part Electric, modems and BOYA mics: their categories are improved, never noindexed.
+  High-traffic Pioneer pages (e.g. 6975, head units 4250/1950/1053) are never noindexed. Current plan: `seo/plan_2026-12-05.md`.
+- Priority items may cover pages outside the four car-audio brands (speakers, mics, modems, Part Electric, other
+  categories); apply them as their notes say, with the same write paths, backups and checks.
 - No price figures typed anywhere (prices change); «قیمت روز» wording is fine. No invented specs, tests, reviews,
   customer quotes or statistics. Specs only from the product's own attributes or the manufacturer page.
   If they disagree, leave the number out.
