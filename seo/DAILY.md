@@ -84,6 +84,9 @@ Never delete or redirect a product. Never change stock status, price or the prod
   replace `description`, delete `rank_math_term_metabox_nonce`, POST to `edit-tags.php`). The REST term save strips
   table/h2/p. Rank Math term meta: `rankmath/v1/updateMeta` with `objectType: "term"`.
 - Table wrapper: `overflow:auto` (kses removes `overflow-x`); the theme clips the page, so without it wide tables are cut.
+- Elementor pages (product/post meta `_elementor_edit_mode` = `builder`, visible in wc/v3 `meta_data`) do NOT render
+  post_content: an ls-seo block written there is invisible. Check this meta first; for such pages change only Rank Math meta
+  and list them in the report (found 2026-12-05: 12597 post 6975, 36106 Flip 6, 23738).
 - Long browser loops: run them in the background and store results on `window`, then poll (tool timeout 45 s).
 
 ## After the quota

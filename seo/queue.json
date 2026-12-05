@@ -23,7 +23,7 @@
    "name": "بلندگو کنوود (Kenwood)",
    "brand": "kenwood",
    "type": "speaker",
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 3082,
@@ -31,7 +31,7 @@
    "name": "بلندگو جی بی ال",
    "brand": "jbl",
    "type": "speaker",
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 3130,
@@ -96,7 +96,7 @@
    "url": "https://lalehstore.com/jbl-a1500hi/",
    "name": "ساب جی بی ال A1500HI سایز 12 اینچ",
    "imp60": 103,
-   "status": "done 2026-11-16"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56420,
@@ -159,14 +159,14 @@
    "url": "https://lalehstore.com/jbl-gx1200/",
    "name": "ساب جی بی ال GX1200 سایز 12 اینچ",
    "imp60": 47,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56421,
    "url": "https://lalehstore.com/jbl-club-ws1200/",
    "name": "ساب جی بی ال Club WS1200 کم عمق 12 اینچ",
    "imp60": 44,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56555,
@@ -194,7 +194,7 @@
    "url": "https://lalehstore.com/jbl-concert-a704/",
    "name": "آمپلی فایر جی بی ال Concert A704 چهار کانال",
    "imp60": 36,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56346,
@@ -215,7 +215,7 @@
    "url": "https://lalehstore.com/kenwood-kac-ps804ex/",
    "name": "آمپلی فایر کنوود 804 | Kenwood KAC-PS804EX چهار کانال",
    "imp60": 32,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56553,
@@ -292,14 +292,14 @@
    "url": "https://lalehstore.com/kenwood-kac-ps802ex/",
    "name": "آمپلی فایر کنوود 802 | Kenwood KAC-PS802EX دو کانال",
    "imp60": 23,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 23972,
    "url": "https://lalehstore.com/باند-کنوود-1666/",
    "name": "باند کنوود 1666 | Kenwood KFC-S1666 سایز 16 سانت",
    "imp60": 23,
-   "status": "todo"
+   "status": "done 2026-12-05"
   },
   {
    "id": 56739,
@@ -1041,7 +1041,7 @@
    "imp60": 4,
    "clk60": 1,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 36106,
@@ -1054,7 +1054,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (block saved but NOT visible: Elementor page) — needs Elementor edit"
   },
   {
    "id": 27526,
@@ -1067,7 +1067,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 27573,
@@ -1080,7 +1080,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (0 impressions: noindex,follow)"
   },
   {
    "id": 26607,
@@ -1093,7 +1093,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 23879,
@@ -1106,7 +1106,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 24059,
@@ -1119,7 +1119,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 22290,
@@ -1132,7 +1132,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 22041,
@@ -1145,7 +1145,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 21751,
@@ -1158,7 +1158,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 21219,
@@ -1171,7 +1171,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 20881,
@@ -1184,7 +1184,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 20662,
@@ -1197,7 +1197,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 20574,
@@ -1210,7 +1210,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 20409,
@@ -1223,7 +1223,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (1-29 impressions: replacement block only)"
   },
   {
    "id": 20371,
@@ -1236,7 +1236,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 20212,
@@ -1249,7 +1249,7 @@
    "imp60": 26,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 48925,
@@ -1262,7 +1262,7 @@
    "imp60": 25,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 29547,
@@ -1275,7 +1275,7 @@
    "imp60": 25,
    "clk60": 4,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 55201,
@@ -1287,7 +1287,7 @@
    "imp60": 24,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "skipped 2026-12-05: published < 6 months (no block rule)"
   },
   {
    "id": 12572,
@@ -1300,7 +1300,7 @@
    "imp60": 21,
    "clk60": 2,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title, no in-stock replacement)"
   },
   {
    "id": 29657,
@@ -1313,7 +1313,7 @@
    "imp60": 20,
    "clk60": 1,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 13751,
@@ -1326,7 +1326,7 @@
    "imp60": 20,
    "clk60": 1,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 44720,
@@ -1339,7 +1339,7 @@
    "imp60": 16,
    "clk60": 5,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-05 (keep + specs title + replacement block)"
   },
   {
    "id": 56488,
@@ -1352,7 +1352,7 @@
    "imp60": 15,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "skipped 2026-12-05: back in stock"
   },
   {
    "id": 47467,
@@ -7822,25 +7822,29 @@
    "date": "2026-12-04",
    "task": "category",
    "id": 3087,
-   "note": "Kenwood speaker category first (GSC 3 months: 240 impressions, position 13.7, 1 click; query «باند کنوود» position 18)."
+   "note": "Kenwood speaker category first (GSC 3 months: 240 impressions, position 13.7, 1 click; query «باند کنوود» position 18).",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-04",
    "task": "product",
    "id": 56418,
-   "note": "GX1200: in-stock template. Old URL /ساب-جی-بی-ال-1000/ (draft 12776, JBL CS1214) already 301s here (1,543 impressions/3 months). Add one sentence in the block: «ساب جی بی ال 1000 قدیمی (CS1214) دیگر تولید نمی‌شود؛ GX1200 جایگزین آن است» with a link to post 57204 /jbl-1000-subwoofer-rms/ (anchor «ساب جی بی ال 1000 چند وات RMS است»). Focus keyword may include «ساب جی بی ال 1000» only if that query appears for this page in GSC."
+   "note": "GX1200: in-stock template. Old URL /ساب-جی-بی-ال-1000/ (draft 12776, JBL CS1214) already 301s here (1,543 impressions/3 months). Add one sentence in the block: «ساب جی بی ال 1000 قدیمی (CS1214) دیگر تولید نمی‌شود؛ GX1200 جایگزین آن است» with a link to post 57204 /jbl-1000-subwoofer-rms/ (anchor «ساب جی بی ال 1000 چند وات RMS است»). Focus keyword may include «ساب جی بی ال 1000» only if that query appears for this page in GSC.",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-04",
    "task": "product",
    "id": 56421,
-   "note": "Club WS1200: in-stock template; title starts «ساب کم عمق جی بی ال Club WS1200» (113 impressions, position 7, 1 click)."
+   "note": "Club WS1200: in-stock template; title starts «ساب کم عمق جی بی ال Club WS1200» (113 impressions, position 7, 1 click).",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-04",
    "task": "product-ctr",
    "id": 56422,
-   "note": "A1500HI CTR fix (233 impressions, position 7.45, 1 click; query «قیمت ساب جی بی ال 1500» 42 impressions 0 clicks). Rank Math title/description only (block exists from 2026-11-16): title «ساب جی بی ال 1500 (A1500HI) 12 اینچ | مشخصات و قیمت روز», description with 325 وات RMS, 4 اهم, گارانتی. Counts as one of the 4 products."
+   "note": "A1500HI CTR fix (233 impressions, position 7.45, 1 click; query «قیمت ساب جی بی ال 1500» 42 impressions 0 clicks). Rank Math title/description only (block exists from 2026-11-16): title «ساب جی بی ال 1500 (A1500HI) 12 اینچ | مشخصات و قیمت روز», description with 325 وات RMS, 4 اهم, گارانتی. Counts as one of the 4 products.",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-04",
@@ -7863,25 +7867,29 @@
     20409,
     20371
    ],
-   "note": "All 19 JBL Bluetooth speakers (category 4734) are out of stock (3 done 2026-11-16). Do these 16 first (normal policy); the other 9 from the queue. Do NOT optimise category 4734 for «خرید/قیمت اسپیکر جی بی ال» while nothing is in stock; ask Mohammad in the report whether they will be restocked."
+   "note": "All 19 JBL Bluetooth speakers (category 4734) are out of stock (3 done 2026-11-16). Do these 16 first (normal policy); the other 9 from the queue. Do NOT optimise category 4734 for «خرید/قیمت اسپیکر جی بی ال» while nothing is in stock; ask Mohammad in the report whether they will be restocked.",
+   "status": "done 2026-12-05 (16 JBL speakers: 15 handled, 27573 noindex; + 7 from queue; 55201 skipped <6 months, 56488 back in stock)"
   },
   {
    "date": "2026-12-05",
    "task": "category",
    "id": 3082,
-   "note": "Next category from queue (JBL speaker)."
+   "note": "Next category from queue (JBL speaker).",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-05",
    "task": "review",
-   "note": "Saturday: 7 vs previous 7 days for all pages touched on 2026-11-16 and 2026-12-03/04 (GSC page filter). Category 3086: query «باند کاروزریا» CTR 1.9% at position 6.8 (3 months) — if CTR since 2026-11-17 is still < 3%, rewrite its Rank Math title/description (keep «باند کاروزریا» at the start, keep the «ساخت کجاست» answer in the text). Note in log which of the 12 titles of seo/2026-11-16 improved (full 28-day review on 2026-12-14)."
+   "note": "Saturday: 7 vs previous 7 days for all pages touched on 2026-11-16 and 2026-12-03/04 (GSC page filter). Category 3086: query «باند کاروزریا» CTR 1.9% at position 6.8 (3 months) — if CTR since 2026-11-17 is still < 3%, rewrite its Rank Math title/description (keep «باند کاروزریا» at the start, keep the «ساخت کجاست» answer in the text). Note in log which of the 12 titles of seo/2026-11-16 improved (full 28-day review on 2026-12-14).",
+   "status": "done 2026-12-05 (see seo/log/2026-12-05.md; 3086 title rewritten)"
   },
   {
    "date": "2026-12-05",
    "task": "product-replacement",
    "id": 12597,
    "url": "https://lalehstore.com/باند-پایونیر-6975/",
-   "note": "Highest-impression page of the site (17,049 impressions, 550 clicks, position 7.05, CTR 3.2%; GSC 3 months to 2026-12-02 (export 2026-12-04)). Not in any queue yet. Title/description were already changed 2026-11-16 — do NOT change them again. Add the out-of-stock replacement block (normal policy) linking only to published IN-STOCK JBL/Infinity 6x9 (oval) speakers. If the page is a blog post rather than a product, add the same block as a short section «مدل‌های جایگزین موجود» at the end of the content instead. Mohammad 2026-12-04: he now mainly sells JBL and Infinity; old Pioneer pages should send traffic to them."
+   "note": "Highest-impression page of the site (17,049 impressions, 550 clicks, position 7.05, CTR 3.2%; GSC 3 months to 2026-12-02 (export 2026-12-04)). Not in any queue yet. Title/description were already changed 2026-11-16 — do NOT change them again. Add the out-of-stock replacement block (normal policy) linking only to published IN-STOCK JBL/Infinity 6x9 (oval) speakers. If the page is a blog post rather than a product, add the same block as a short section «مدل‌های جایگزین موجود» at the end of the content instead. Mohammad 2026-12-04: he now mainly sells JBL and Infinity; old Pioneer pages should send traffic to them.",
+   "status": "saved 2026-12-05 but NOT visible: post 12597 is built with Elementor (post_content not rendered). Needs the section added in the Elementor editor."
   },
   {
    "date": "2026-12-06",
@@ -7928,7 +7936,8 @@
     57028,
     56617,
     23972
-   ]
+   ],
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-06",
@@ -8029,7 +8038,8 @@
    "date": "2026-12-05",
    "task": "hub",
    "url": "https://lalehstore.com/برچسب-محصولات/نمایندگی-جی-بی-ال-در-ایران/",
-   "note": "JBL hub: strongest JBL page (9,370 imp, 468 clicks, pos 6.89, CTR 5.0%; GSC 3 months to 2026-12-02) while JBL categories get 32–137 imp. Queries: «نمایندگی جی بی ال در تهران» 1,356 imp pos 5.76 CTR 4.0%; «نمایندگی جی بی ال» 564 imp; «نمایندگی jbl» 467 imp pos 7.9 CTR 3.2%; «آدرس نمایندگی جی بی ال در تهران» 384 imp CTR 10.7%; «غرب/شرق تهران», «پاساژ چارسو», «پاساژ پایتخت», «جی بی ال مرکزی». Title must start «نمایندگی جی بی ال در تهران»; description with the store address/area ONLY if it is on the site's contact page. Back up first. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "JBL hub: strongest JBL page (9,370 imp, 468 clicks, pos 6.89, CTR 5.0%; GSC 3 months to 2026-12-02) while JBL categories get 32–137 imp. Queries: «نمایندگی جی بی ال در تهران» 1,356 imp pos 5.76 CTR 4.0%; «نمایندگی جی بی ال» 564 imp; «نمایندگی jbl» 467 imp pos 7.9 CTR 3.2%; «آدرس نمایندگی جی بی ال در تهران» 384 imp CTR 10.7%; «غرب/شرق تهران», «پاساژ چارسو», «پاساژ پایتخت», «جی بی ال مرکزی». Title must start «نمایندگی جی بی ال در تهران»; description with the store address/area ONLY if it is on the site's contact page. Back up first. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "status": "done 2026-12-05"
   },
   {
    "date": "2026-12-06",
