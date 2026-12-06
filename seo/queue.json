@@ -63,7 +63,7 @@
    "name": "بلندگو خودرو اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "speaker",
-   "status": "todo"
+   "status": "done 2026-12-06"
   },
   {
    "id": 3131,
@@ -180,14 +180,14 @@
    "url": "https://lalehstore.com/kenwood-kfc-s1366/",
    "name": "باند کنوود 1366 | Kenwood KFC-S1366 سایز 13 سانت",
    "imp60": 39,
-   "status": "todo"
+   "status": "done 2026-12-06"
   },
   {
    "id": 56556,
    "url": "https://lalehstore.com/infinity-alpha-650c/",
    "name": "کامپوننت اینفینیتی Alpha 650C سایز 16 سانت",
    "imp60": 37,
-   "status": "todo"
+   "status": "done 2026-12-06"
   },
   {
    "id": 56617,
@@ -201,7 +201,7 @@
    "url": "https://lalehstore.com/jbl-stage3-627/",
    "name": "باند جی بی ال 627",
    "imp60": 35,
-   "status": "todo"
+   "status": "skipped 2026-12-06: out of stock, published 2026-10-17 (< 6 months)"
   },
   {
    "id": 56740,
@@ -222,7 +222,7 @@
    "url": "https://lalehstore.com/infinity-alpha-6530/",
    "name": "باند اینفینیتی Alpha 6530 سایز 16 سانت 3Way",
    "imp60": 32,
-   "status": "todo"
+   "status": "done 2026-12-06"
   },
   {
    "id": 56609,
@@ -341,7 +341,7 @@
    "url": "https://lalehstore.com/infinity-alpha-2804a/",
    "name": "آمپلی فایر اینفینیتی Alpha 2804A چهار کانال",
    "imp60": 16,
-   "status": "todo"
+   "status": "done 2026-12-06"
   },
   {
    "id": 56345,
@@ -1364,7 +1364,7 @@
    "imp60": 14,
    "clk60": 2,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 42: specs title)"
   },
   {
    "id": 49047,
@@ -1377,7 +1377,7 @@
    "imp60": 12,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 104: specs title + block)"
   },
   {
    "id": 56161,
@@ -1389,7 +1389,7 @@
    "imp60": 11,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "skipped 2026-12-06: published 2026-09-29 (< 6 months)"
   },
   {
    "id": 48758,
@@ -1402,7 +1402,7 @@
    "imp60": 11,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 57: specs title + block)"
   },
   {
    "id": 52259,
@@ -1415,7 +1415,7 @@
    "imp60": 9,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 21: block)"
   },
   {
    "id": 46395,
@@ -1430,7 +1430,7 @@
    "imp60": 9,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 37: specs title)"
   },
   {
    "id": 46929,
@@ -1443,7 +1443,7 @@
    "imp60": 8,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 43: specs title + block)"
   },
   {
    "id": 45449,
@@ -1456,7 +1456,7 @@
    "imp60": 8,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 37: specs title + block)"
   },
   {
    "id": 53226,
@@ -1469,7 +1469,7 @@
    "imp60": 7,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 165: specs title + block)"
   },
   {
    "id": 46323,
@@ -1483,7 +1483,7 @@
    "imp60": 7,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 74: specs title)"
   },
   {
    "id": 39811,
@@ -1496,7 +1496,7 @@
    "imp60": 7,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 29: nothing: no in-stock replacement)"
   },
   {
    "id": 52978,
@@ -1509,7 +1509,7 @@
    "imp60": 6,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 38: specs title + block)"
   },
   {
    "id": 49301,
@@ -1522,7 +1522,7 @@
    "imp60": 6,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 38: specs title + block)"
   },
   {
    "id": 47918,
@@ -1534,7 +1534,7 @@
    "imp60": 6,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 30: specs title)"
   },
   {
    "id": 46879,
@@ -1549,7 +1549,7 @@
    "imp60": 6,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 126: specs title)"
   },
   {
    "id": 53294,
@@ -1562,7 +1562,7 @@
    "imp60": 5,
    "clk60": 1,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 7: block)"
   },
   {
    "id": 44936,
@@ -1575,7 +1575,7 @@
    "imp60": 5,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 15: block)"
   },
   {
    "id": 33488,
@@ -1588,7 +1588,7 @@
    "imp60": 5,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 19: nothing: no in-stock replacement)"
   },
   {
    "id": 26878,
@@ -1601,7 +1601,7 @@
    "imp60": 5,
    "clk60": 1,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 5: nothing: no in-stock replacement)"
   },
   {
    "id": 50671,
@@ -1614,7 +1614,7 @@
    "imp60": 4,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 40: specs title)"
   },
   {
    "id": 48066,
@@ -1626,7 +1626,7 @@
    "imp60": 4,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 50: specs title)"
   },
   {
    "id": 47075,
@@ -1639,7 +1639,7 @@
    "imp60": 4,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 40: specs title + block)"
   },
   {
    "id": 21201,
@@ -1652,7 +1652,7 @@
    "imp60": 4,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 279: specs title)"
   },
   {
    "id": 55170,
@@ -1665,7 +1665,7 @@
    "imp60": 3,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 41: specs title + block)"
   },
   {
    "id": 52525,
@@ -1677,7 +1677,7 @@
    "imp60": 3,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 30: specs title + block)"
   },
   {
    "id": 18428,
@@ -1690,7 +1690,7 @@
    "imp60": 3,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-06 (12m imp 32: specs title)"
   },
   {
    "id": 47360,
@@ -7895,14 +7895,16 @@
    "date": "2026-12-06",
    "task": "category",
    "id": 3080,
-   "note": "Infinity speaker category moved up (only 72 impressions, position 7.5; GSC 3 months to 2026-12-02 (export 2026-12-04)). Mohammad's focus is JBL + Infinity."
+   "note": "Infinity speaker category moved up (only 72 impressions, position 7.5; GSC 3 months to 2026-12-02 (export 2026-12-04)). Mohammad's focus is JBL + Infinity.",
+   "status": "done 2026-12-06"
   },
   {
    "date": "2026-12-06",
    "task": "term-ctr",
    "slug": "d-link-modem",
    "url": "https://lalehstore.com/modem/d-link-modem/",
-   "note": "D-Link modem category CTR fix: 3,167 impressions, position 9.3, CTR 1.1% (GSC 3 months to 2026-12-02 (export 2026-12-04)); queries «مودم دی لینک» (383 imp, pos 12.6), «قیمت مودم دی لینک» (72 imp, pos 6.5, 0 clicks). Rank Math title/description only (look up the term id by slug; objectType term). Title starts «مودم دی لینک», description with «قیمت روز» and the warranty text as on in-stock product pages. No category-description change. Does not count toward the car-audio category quota."
+   "note": "D-Link modem category CTR fix: 3,167 impressions, position 9.3, CTR 1.1% (GSC 3 months to 2026-12-02 (export 2026-12-04)); queries «مودم دی لینک» (383 imp, pos 12.6), «قیمت مودم دی لینک» (72 imp, pos 6.5, 0 clicks). Rank Math title/description only (look up the term id by slug; objectType term). Title starts «مودم دی لینک», description with «قیمت روز» and the warranty text as on in-stock product pages. No category-description change. Does not count toward the car-audio category quota.",
+   "status": "done 2026-12-06 (term 7023, Rank Math title/description/focus)"
   },
   {
    "date": "2026-12-07",
@@ -7948,7 +7950,8 @@
     57023,
     56346,
     56553
-   ]
+   ],
+   "status": "done 2026-12-06 (56618, 57023, 56553 + 56556 instead of 56346: JBL Stage3 627 out of stock and published < 6 months -> no block)"
   },
   {
    "date": "2026-12-07",
@@ -8045,7 +8048,8 @@
    "date": "2026-12-06",
    "task": "hub",
    "url": "https://lalehstore.com/برچسب-محصولات/نمایندگی-اینفینیتی-در-تهران/",
-   "note": "Infinity hub (202 imp, pos 6.68; GSC 3 months to 2026-12-02). Same as JBL hub. Then the two competing Infinity tags: /برچسب-محصولات/نمایمایندڇی-اینفینیتی-در-تهران/ (misspelled) and /برچسب-محصولات/نمایندگی-خودرو-اینفینیتی-در-ایران/ (58 imp, pos 8.5): Rank Math robots noindex,follow on both (term) and, in each one's description block, one sentence linking to the main Infinity hub. Do not delete or redirect them. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "Infinity hub (202 imp, pos 6.68; GSC 3 months to 2026-12-02). Same as JBL hub. Then the two competing Infinity tags: /برچسب-محصولات/نمایمایندڇی-اینفینیتی-در-تهران/ (misspelled) and /برچسب-محصولات/نمایندگی-خودرو-اینفینیتی-در-ایران/ (58 imp, pos 8.5): Rank Math robots noindex,follow on both (term) and, in each one's description block, one sentence linking to the main Infinity hub. Do not delete or redirect them. Hub = product_tag page. Rank Math title/description + a links block between <!-- ls-seo:start --> and <!-- ls-seo:end --> in the tag description (same wp-admin term-form method as categories, taxonomy=product_tag, rest kept byte-for-byte): links to every {brand} × type category that exists (speaker, sub, component, amplifier, head unit), the matching blog pillars, and 3–6 published IN-STOCK best products. No invented facts; «نمایندگی» wording allowed for JBL/Infinity/Kenwood only (never «رسمی»). Does not count toward the category quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "status": "done 2026-12-06 (tag 3013 meta + block; tag 3025 noindex,follow + link block; misspelled tag does not exist: URL redirects to home)"
   },
   {
    "date": "2026-12-07",
