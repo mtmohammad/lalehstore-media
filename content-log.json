@@ -1123,9 +1123,56 @@
           "shares": 0.0,
           "avg_watch_time": 5.485,
           "view_rate": 55.9
+        },
+        {
+          "observed_at": "2026-12-06T11:05:00+03:30",
+          "post_age_hours": 38.6,
+          "reach": 1122.0,
+          "views": 1258.0,
+          "likes": 8.0,
+          "comments": 1.0,
+          "saved": 9.0,
+          "shares": 1.0,
+          "avg_watch_time": 6.189,
+          "view_rate": 60.7
         }
       ],
       "instagram_url": "https://www.instagram.com/reel/DgiNlGHiUei/"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "type": "reel",
+      "category": "car audio",
+      "topic": "ساب اکتیو یا ساب معمولی برای ماشین بدون آمپ؛ جی‌بی‌ال BassPro Nano در برابر Stage 102",
+      "hook": "اینو اونی ببینه که آمپ نداره / ساب اکتیو یا ساب معمولی؟",
+      "hook_type": "audience call-out",
+      "products": [
+        "JBL BassPro Nano",
+        "JBL Stage 102"
+      ],
+      "sources": [
+        "https://lalehstore.com/jbl-basspro-nano/",
+        "https://lalehstore.com/jbl-stage-102/"
+      ],
+      "facts_from": "repo specs (posts/2026-11-28-jbl-active-passive, posts/2026-12-01-jbl-stage102, stories/2026-11-28, stories/2026-12-01) — lalehstore.com unreachable from this run (curl 000 twice, WebFetch permission withdrawn, no browser tools)",
+      "stock_checked": "repo 2026-11-28/2026-12-01",
+      "stock_note": "site unreachable 2026-12-06; Mohammad asked to double-check both are still in stock",
+      "angle_note": "Nano used 28 Nov (vs FUSE, manual), Stage 102 used 1 Dec (single); new angle = new pair + no-amp buyer rule",
+      "style": "studio-modern",
+      "cover": "creative-cover",
+      "music": "The Hideout — Trout Recording (IG audio 678622549587599, search 'bass boost instrumental'); video bed internal pop seed1206",
+      "folder": "posts/2026-12-06-jbl-sub-active-vs-passive",
+      "video": "reel.mp4",
+      "goal": "views+saves+comments+sales",
+      "cta": "کلمه «ساب» رو دایرکت کن",
+      "first_comment": "ماشینت آمپ داره؟ کامنت کن: آره یا نه؟ 👇",
+      "time": "20:30",
+      "status": "scheduled",
+      "metricool_id": 456136898,
+      "metricool_uuid": "-8010410605273067765",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-8010410605273067765",
+      "warranty": "Stage 102: 12 ماه ضمانت صوت ایران کیش; Nano: صوت ایران"
     }
   ],
   "stories": [
@@ -1365,6 +1412,18 @@
       "interaction_question": "باندت چند ساله‌ست؟",
       "music": "suggested: Lumina Flow Loris",
       "verified_existing": true
+    },
+    {
+      "date": "2026-12-06",
+      "product": "JBL Stage 102",
+      "url": "https://lalehstore.com/jbl-stage-102/",
+      "folder": "stories/2026-12-06",
+      "style": "spot",
+      "big": "10 inch سایز ساب",
+      "cta": "کلمه «ساب» رو دایرکت کن",
+      "interaction_question": "ماشینت آمپ داره؟",
+      "stock_checked": "repo 2026-12-01",
+      "note": "product of today's reel; rule frame highlights its RMS"
     }
   ],
   "articles_used": [
@@ -1474,6 +1533,19 @@
     },
     {
       "idea": "برای باند روی پخش ساده، مدل موجود با توان و حساسیت مستند؛ تکرارنشده در30روز"
+    },
+    {
+      "idea": "پخش ماشینت رو عوض می‌کنی؟ صفحه ۹ اینچ یا خروجی RCA؟ جی‌بی‌ال Origin A9 یا کنوود KDC-X5200BT (قانون: نقشه و گوشی/بعدا آمپ و ساب؛ فقط پس از تأیید موجودی روی سایت)",
+      "products": [
+        "JBL Origin A9",
+        "Kenwood KDC-X5200BT"
+      ]
+    },
+    {
+      "idea": "آمپ چهار کانال اینفینیتی Alpha 2804A برای ساب + باند جلو (حالت bridge اگر در صفحه آمده) — فقط با تأیید مشخصات از صفحه، بعد از 2027-01-01",
+      "products": [
+        "Infinity Alpha 2804A"
+      ]
     }
   ],
   "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1643,6 +1715,11 @@
       "type": "weekly",
       "finding": "هفته28نوامبرتا4دسامبر3ریل دارای داده، همگی خودکار. بیشترین Stage1021890view/63.2درصد؛ کمترین فعلی ریل4دسامبر248view هنوزکمتر24ساعت و قابل‌قضاوت نهایی نیست. در دو ریل قدیمی‌تر هوک محدودیت خریدار Stage102 از clear-premise آمپ Alpha درویو و view-rate بالاتر است، سن نابرابر علت قطعی را ثابت نمی‌کند. میانگین ریچ هفت روزکامل27نوامبرتا3دسامبر480.4 دربرابر20تا26نوامبر520 حدود7.6درصد کمتر. آخرین عددکامل دنبال‌کنندگان11389. سفارش/فروش منتسب، دایرکت خرید، بازدید صفحه محصول و کلیک لینک داده نیامد.",
       "apply": "هفته بعد هوک وضعیت واقعی خریدار و نمایش محصول از فریم صفر؛ سؤال انتخاب مشخص و یک CTA اصلی خرید با کلمه مرتبط در دایرکت. اندازه‌گیری24/72ساعت با سن واقعی. پاسخ به پیام خرید در ساعت اول و بررسی لینک محصول در استوری."
+    },
+    {
+      "date": "2026-12-06",
+      "finding": "آخرین روز کامل 4دسامبر: ریچ369/بازدید422/درگیر18، +5/-3 دنبال‌کننده (11389). 5دسامبر عین 4دسامبر=ناقص. میانگین ریچ 27نوامبر-3دسامبر 480.4؛ 4دسامبر حدود23٪ کمتر. ریل مقایسه 4دسامبر (6530CX/634 با قاب قانون انتخاب) بعد از 38ساعت: 1258view، 60.7٪، 9save (بیشترین ذخیره اخیر)، 1comment. Stage102 (1دسامبر) همچنان بیشترین ویو: 1895/63٪. کامنت در همه ریل‌ها ≤1.",
+      "apply": "ریل امروز: مقایسه دو مدل جی‌بی‌ال + قاب قانون انتخاب (برای save) و سؤال کامنت ساده آره/نه به جای ۱/۲ برای کامنت بیشتر؛ هوک call-out. سایت در دسترس نبود، از داده‌های مخزن استفاده شد."
     }
   ],
   "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2027,14 +2104,24 @@
     },
     {
       "date": "2026-12-04",
-      "account_reach": 240.0,
-      "views": 343.0,
-      "accounts_engaged": 6.0,
+      "account_reach": 369.0,
+      "views": 422.0,
+      "accounts_engaged": 18.0,
+      "followers_gained": 5.0,
+      "followers_lost": 3.0,
+      "followers": 11389.0,
+      "revised": "2026-12-06"
+    },
+    {
+      "date": "2026-12-05",
+      "account_reach": 369.0,
+      "views": 422.0,
+      "accounts_engaged": 3.0,
       "followers_gained": null,
       "followers_lost": null,
       "followers": null,
       "likely_incomplete": true,
-      "note": "Follower metrics not yet returned."
+      "note": "reach/views identical to Dec 4; followers missing"
     }
   ],
   "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2223,6 +2310,12 @@
       "type": "this-or-that (numbered choice)",
       "example": "باند جلو عوض می‌کنی؟ ۱ یا ۲؟",
       "note": "two numbered options in the hook, answer asked in comments; added 2026-12-04"
+    },
+    {
+      "type": "audience call-out",
+      "template": "«اینو اونی ببینه که [وضعیت خریدار]» + یک انتخاب روشن",
+      "example": "اینو اونی ببینه که آمپ نداره / ساب اکتیو یا ساب معمولی؟",
+      "note": "added 2026-12-06; viewer self-identifies in 1s"
     }
   ],
   "hook_bank_sources": [
@@ -2247,7 +2340,8 @@
     "https://www.bereel.pro/blog/turn-product-photos-into-on-brand-instagram-reels (read 2026-12-02; buyer question maps to product photo)",
     "https://www.opus.pro/blog/instagram-reels-hook-formulas",
     "https://instantdm.com/blog/10-instagram-hook-templates-that-get-500k-views-and-the-bad-versions-that-get-50",
-    "https://app.chatmo.io/en/blog/instagram-stories-for-selling"
+    "https://app.chatmo.io/en/blog/instagram-stories-for-selling",
+    "https://www.opus.pro/blog/instagram-reels-hook-formulas"
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories.",
