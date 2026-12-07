@@ -1173,6 +1173,35 @@
       "metricool_uuid": "-8010410605273067765",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-8010410605273067765",
       "warranty": "Stage 102: 12 ماه ضمانت صوت ایران کیش; Nano: صوت ایران"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "evening",
+      "type": "reel",
+      "category": "car audio",
+      "topic": "جایگزین بیضی ۶×۹ برای جست‌وجوی «پایونیر 6975»؛ جی‌بی‌ال Stage3 9637 در برابر اینفینیتی Primus 693M",
+      "hook": "دنبال پایونیر 6975 می‌گردی؟ اینجا وایسا!",
+      "hook_type": "search-intent (must-watch for)",
+      "products": [
+        "JBL Stage3 9637",
+        "Infinity Primus 693M"
+      ],
+      "sources": [
+        "https://lalehstore.com/jbl-stage3-9637/",
+        "https://lalehstore.com/infinity-primus-693m/"
+      ],
+      "facts_from": "repo (posts/2026-10-31-oval/spec.json + caption, posts/2026-11-15-6x9-693m-6986/spec.json, stories/2026-11-15/spec.json, seo/blocks/2026-12-05.json in-stock 6x9 table) — lalehstore.com unreachable from this run (curl 000 twice, WebFetch classifier no verdict, no browser tools)",
+      "stock_checked": "repo 2026-12-05",
+      "stock_note": "site unreachable 2026-12-07; هر دو مدل در جدول موجودی 5 دسامبر سئو هستند — قبل از انتشار موجودی را چک کن",
+      "angle_note": "9637 used 31 Oct (vs Carozzeria 6970), 693M used 15 Nov (vs Carozzeria 6986); new angle = the two in-stock 6x9 models paired against each other for the 6975 search intent",
+      "style": "studio-modern",
+      "cover": "creative-cover",
+      "folder": "posts/2026-12-07-6x9-9637-693m",
+      "video": "reel.mp4",
+      "goal": "views+saves+comments+sales",
+      "cta": "کلمه «باند» رو دایرکت کن",
+      "first_comment": "ماشینت چیه؟ کامنت کن تا بگیم کدوم بیضی بهش می‌خوره 👇",
+      "time": "20:30"
     }
   ],
   "stories": [
@@ -1424,6 +1453,18 @@
       "interaction_question": "ماشینت آمپ داره؟",
       "stock_checked": "repo 2026-12-01",
       "note": "product of today's reel; rule frame highlights its RMS"
+    },
+    {
+      "date": "2026-12-07",
+      "product": "JBL Stage3 9637",
+      "url": "https://lalehstore.com/jbl-stage3-9637/",
+      "folder": "stories/2026-12-07",
+      "style": "spot",
+      "big": "75W توان RMS",
+      "cta": "کلمه «باند» رو دایرکت کن",
+      "interaction_question": "ماشینت چیه؟",
+      "stock_checked": "repo 2026-12-05 (seo/blocks/2026-12-05.json in-stock 6x9 list)",
+      "note": "product of today's reel; rule frame compares its RMS with 693M"
     }
   ],
   "articles_used": [
@@ -1431,9 +1472,13 @@
   ],
   "planned_next": [
     {
-      "idea": "باند پایونیر 6975 پیدا نمی‌کنی؟ جایگزین بیضی 6x9: جی بی ال یا اینفینیتی (دو مدل موجود؛ حساسیت و RMS از صفحه؛ قانون بدون آمپ/با آمپ)",
-      "products": [],
-      "note": "2026-12-05 Mohammad: JBL/Infinity first; 6975 is the most searched page of the site"
+      "idea": "باند بیضی 6x9 با بیشترین توان: جی‌بی‌ال GX9638 (100W RMS، 2.3ohm، 94dB) در برابر اینفینیتی Kappa 693M (120W RMS، 3ohm، 94dB) — فقط برای ماشینی که آمپ دارد",
+      "products": ["JBL GX9638", "Infinity Kappa 693M"],
+      "note": "added 2026-12-07; ادامه موضوع 6975 با دو مدل پرتوان‌تر"
+    },
+    {
+      "idea": "طاقچه عقب یا درب جلو؟ باند بیضی در برابر باند گرد ۱۶ سانت برای همان پخش (یک مدل بیضی و یک مدل گرد موجود؛ قانون انتخاب: جای نصب)",
+      "note": "added 2026-12-07"
     },
     {
       "idea": "جی‌بی‌ال Stage3 607CF یا Club 64SQ برای ارتقای صدای جلو، فقط پس از تأیید مشخصات و موجودی"
@@ -1720,6 +1765,11 @@
       "date": "2026-12-06",
       "finding": "آخرین روز کامل 4دسامبر: ریچ369/بازدید422/درگیر18، +5/-3 دنبال‌کننده (11389). 5دسامبر عین 4دسامبر=ناقص. میانگین ریچ 27نوامبر-3دسامبر 480.4؛ 4دسامبر حدود23٪ کمتر. ریل مقایسه 4دسامبر (6530CX/634 با قاب قانون انتخاب) بعد از 38ساعت: 1258view، 60.7٪، 9save (بیشترین ذخیره اخیر)، 1comment. Stage102 (1دسامبر) همچنان بیشترین ویو: 1895/63٪. کامنت در همه ریل‌ها ≤1.",
       "apply": "ریل امروز: مقایسه دو مدل جی‌بی‌ال + قاب قانون انتخاب (برای save) و سؤال کامنت ساده آره/نه به جای ۱/۲ برای کامنت بیشتر؛ هوک call-out. سایت در دسترس نبود، از داده‌های مخزن استفاده شد."
+    },
+    {
+      "date": "2026-12-07",
+      "finding": "آمار 4 و 5 دسامبر بازنگری شد: 4دسامبر ریچ844/بازدید1062 (قبلا369/422) و 5دسامبر ریچ400/بازدید302/درگیر5، +2/-3، دنبال‌کننده11387. 6دسامبر (260/302/5) بازدید و درگیر عین 5دسامبر = ناقص. میانگین ریچ 29نوامبر-5دسامبر 643.7؛ 5دسامبر حدود38٪ کمتر ولی 4دسامبر بالاتر از میانگین بود. ریل 6دسامبر (ساب اکتیو/معمولی) بعد از حدود14ساعت: 264view، 61.4٪، 6.15ثانیه، 1comment، 0save، 1share. ریل 4دسامبر (مقایسه با قاب قانون): 1282view، 60٪، 9save. ریل 1دسامبر Stage102 همچنان رکورد: 1906view، 63٪. داده استوری ناقص (فقط2-3 ردیف).",
+      "apply": "ذخیره در ریل مقایسه‌ای 4دسامبر بیشترین بود؛ امروز هم قاب قانون انتخاب با یک عدد مشترک (93dB) و پیل ذخیره. برای کامنت، سؤال باز «ماشینت چیه؟» به جای ۱/۲ یا آره/نه تا جواب دادن راحت‌تر باشد. هوک جست‌وجومحور روی «پایونیر 6975» که پربازدیدترین صفحه سایت است."
     }
   ],
   "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2104,24 +2154,34 @@
     },
     {
       "date": "2026-12-04",
-      "account_reach": 369.0,
-      "views": 422.0,
+      "account_reach": 844.0,
+      "views": 1062.0,
       "accounts_engaged": 18.0,
       "followers_gained": 5.0,
       "followers_lost": 3.0,
       "followers": 11389.0,
-      "revised": "2026-12-06"
+      "revised": "2026-12-07"
     },
     {
       "date": "2026-12-05",
-      "account_reach": 369.0,
-      "views": 422.0,
-      "accounts_engaged": 3.0,
+      "account_reach": 400.0,
+      "views": 302.0,
+      "accounts_engaged": 5.0,
+      "followers_gained": 2.0,
+      "followers_lost": 3.0,
+      "followers": 11387.0,
+      "revised": "2026-12-07"
+    },
+    {
+      "date": "2026-12-06",
+      "account_reach": 260.0,
+      "views": 302.0,
+      "accounts_engaged": 5.0,
       "followers_gained": null,
       "followers_lost": null,
       "followers": null,
       "likely_incomplete": true,
-      "note": "reach/views identical to Dec 4; followers missing"
+      "note": "views/engaged identical to Dec 5; followers missing"
     }
   ],
   "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2316,6 +2376,17 @@
       "template": "«اینو اونی ببینه که [وضعیت خریدار]» + یک انتخاب روشن",
       "example": "اینو اونی ببینه که آمپ نداره / ساب اکتیو یا ساب معمولی؟",
       "note": "added 2026-12-06; viewer self-identifies in 1s"
+    },
+    {
+      "type": "search-intent (must-watch for)",
+      "template": "«دنبال [مدل/چیزی که نیست] می‌گردی؟ اینجا وایسا» — هوک روی همان چیزی که در گوگل/اینستاگرام جست‌وجو می‌شود",
+      "example": "دنبال پایونیر 6975 می‌گردی؟ اینجا وایسا!",
+      "note": "added 2026-12-07; از must-watch for [audience] + stop-if؛ مناسب مدل‌های پرجست‌وجو که موجود نیستند و جایگزین داریم"
+    },
+    {
+      "type": "stop-if (goal gate)",
+      "template": "«اگه دنبال [هدف] هستی، وایسا» — بیننده بر اساس هدف خودش فیلتر می‌شود",
+      "example": "اگه می‌خوای صدای طاقچه عقب رو عوض کنی، وایسا"
     }
   ],
   "hook_bank_sources": [
@@ -2341,7 +2412,9 @@
     "https://www.opus.pro/blog/instagram-reels-hook-formulas",
     "https://instantdm.com/blog/10-instagram-hook-templates-that-get-500k-views-and-the-bad-versions-that-get-50",
     "https://app.chatmo.io/en/blog/instagram-stories-for-selling",
-    "https://www.opus.pro/blog/instagram-reels-hook-formulas"
+    "https://www.opus.pro/blog/instagram-reels-hook-formulas",
+    "https://www.upgrow.com/blog/reels-hook-formulas-stop-scroll (read 2026-12-07: must-watch-for, stop-if, right-way)",
+    "https://tlinky.com/3-second-hook/ (2026-12-07)"
   ],
   "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
   "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories.",
