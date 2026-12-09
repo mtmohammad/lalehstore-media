@@ -41,6 +41,17 @@ def cut(path):
     out = im.convert("RGBA"); out.putalpha(m)
     return out.crop(out.getbbox())
 
+def round_cut(path, inset=4, ss=4):
+    """Round product whose site photo has a jagged (stair-stepped) alpha edge: keep the pixels, replace the edge
+       with a smooth ellipse fitted to the alpha (or non-white) bounding box, inset a few px, supersampled."""
+    rgba = Image.open(path).convert("RGBA"); a = np.array(rgba)
+    m = a[..., 3] > 128 if a[..., 3].min() < 255 else a[..., :3].min(axis=2) < 235
+    ys, xs = np.nonzero(m); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+    W, H = rgba.size; mk = Image.new("L", (W * ss, H * ss), 0)
+    ImageDraw.Draw(mk).ellipse(((x0 + inset) * ss, (y0 + inset) * ss, (x1 - inset) * ss, (y1 - inset) * ss), fill=255)
+    out = rgba.convert("RGB").convert("RGBA"); out.putalpha(mk.resize((W, H), Image.LANCZOS))
+    return out.crop(out.getbbox())
+
 def place(fg):
     inner = int(SIZE * (1 - 2 * PAD))
     fg.thumbnail((inner, inner), Image.LANCZOS)

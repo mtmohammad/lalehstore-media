@@ -88,6 +88,11 @@ Before writing, pull the row's keyword family from Search Console (MCP `Google_S
      combinations), `compare_banner(...)`, `product_banner(...)`.
    - cutouts: download the product's main image (≥ 700 px) and cut it with `tools/blog/prodimg.py` (`cut()`),
      save as `<CUT_DIR>/<name>.png`. Brand colours are in sysgfx `BRAND`.
+   - Edge check (Mohammad, 1405-09-18): before rendering, zoom every cutout's edge (crop ~200 px, enlarge 3x, open with
+     Read). Many site photos have stair-stepped (jagged) transparent edges from a bad background removal, and `cut()`
+     copies them. If the edge is jagged: round products (subwoofers, round speakers, tweeters) → `round_cut()` in
+     prodimg.py (smooth ellipse from the alpha bbox); other shapes → another photo of the same product from its gallery.
+     Never publish a cutout with a jagged edge. Zoom the rendered graphics too.
    - Open every rendered image with Read and fix overlaps, cut-off text, reversed mixed text.
    - Save the WebPs in `blog/<NN>-<slug>/` (NN = calendar number) and commit them.
 4b. Quality gate (Mohammad, 1405-08-21): run `blog/QUALITY-CHECKLIST.md` sections 2–8 on the final draft
