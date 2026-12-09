@@ -8402,12 +8402,6 @@
    "task": "keyword-pass",
    "id": 3086,
    "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: weak (673 words, 25 links): meta now; the text is completed as a «content» day item (Category content section)."
-  },
-  {
-   "date": "2026-12-10",
-   "task": "page-health",
-   "url": "https://lalehstore.com/speaker/jbl-speaker/",
-   "note": "Mohammad 2026-12-09: apply DAILY.md «Page health checklist» to the JBL Bluetooth speaker category first (outside audit found: many 0-price/out-of-stock products in the listing, e.g. BoomBox 2, Charge 5, PartyBox 1000/310; color filter mixes BLACK/مشکی, green/سبز and model-prefixed values like clip 4 مشکی, شارژ 4 ارتشی, اکستریم چریکی, کیف مشکی/نارنجی; «پربازدید» block shows unrelated products; title has «حرفه ایی»; text types price ranges «از 14.000.000 تا 42.000.000 تومان» and claims large JBL speakers are built for concert halls/stadiums). Fix what is allowed, report the rest."
   }
  ],
  "content_order_note": "Category text order: DAILY.md «Category content (pillar)». Done categories needing text (from audit): 3086 weak, 3113 short; review+complete: 3118, 3082, 3080, 3087."

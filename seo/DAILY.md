@@ -174,10 +174,14 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
 ## Page health checklist (Mohammad 2026-12-09 — EVERY page the job touches, binding)
 Mohammad: «هر صفحه رو که بررسی می‌کنه و می‌خواد موارد دیگه رو انجام بده، این موارد و موارد مشابه رو در اون صفحه بررسی و رفع کنه».
 Trigger: an outside SEO audit of `/speaker/jbl-speaker/` (2026-12-09) found these; check them, and anything similar, on every
-category, tag and product page before finishing it. Fix what the allowed write paths can fix (backup first, re-read after);
+category, tag and product page before finishing it.
+**The plan does NOT change** (Mohammad 2026-12-09: «اولویت‌ها مثل قبل باشه، برنامه‌ریزی رو تغییر نده»): no new queue or priority
+items, no reordering, no extra pages opened for this. The checklist runs only on the page that the normal queue brings up that day,
+as part of that page's work. Fix what the allowed write paths can fix (backup first, re-read after);
 everything else goes to the log section «نیاز به تصمیم محمد» with page, problem and exact proposed fix, and into the report.
 1. **0-price / out-of-stock products in listings.** On a category/tag page, list every product shown with «0 تومان», no price or
-   «ناموجود» (all pages of the listing). Apply «Out-of-stock policy» to each one now (it counts toward the 25 quota). Price, stock,
+   «ناموجود» (all pages of the listing) in the log. Do NOT process them out of turn: they get the «Out-of-stock policy» when the
+   normal queue reaches them; a link to them inside the page's own text is swapped per item 5. Price, stock,
    hiding out-of-stock items from catalog (WooCommerce setting) → never changed by the job: list them for Mohammad.
 2. **Filter values (color and other attributes).** Read the layered-nav filters of the page. Flag duplicates and bad values: same
    colour in two languages or cases (BLACK / مشکی, green / سبز), model names inside the value (clip 4 مشکی, شارژ 4 ارتشی,
