@@ -7,7 +7,8 @@
    "name": "بلندگو کاروزریا (Carozeria)",
    "brand": "carozeria",
    "type": "speaker",
-   "status": "done 2026-11-16"
+   "status": "done 2026-11-16",
+   "audit": "weak 673w 25l"
   },
   {
    "id": 3118,
@@ -15,7 +16,8 @@
    "name": "ساب ووفر جی بی ال (JBL)",
    "brand": "jbl",
    "type": "sub",
-   "status": "done 2026-12-03"
+   "status": "done 2026-12-03",
+   "audit": "review 634w 28l"
   },
   {
    "id": 3087,
@@ -23,7 +25,8 @@
    "name": "بلندگو کنوود (Kenwood)",
    "brand": "kenwood",
    "type": "speaker",
-   "status": "done 2026-12-05"
+   "status": "done 2026-12-05",
+   "audit": "review 525w 10l"
   },
   {
    "id": 3082,
@@ -31,7 +34,8 @@
    "name": "بلندگو جی بی ال",
    "brand": "jbl",
    "type": "speaker",
-   "status": "done 2026-12-05"
+   "status": "done 2026-12-05",
+   "audit": "review 812w 31l"
   },
   {
    "id": 3130,
@@ -39,7 +43,8 @@
    "name": "کامپوننت جی بی ال (JBL)",
    "brand": "jbl",
    "type": "component",
-   "status": "todo"
+   "status": "todo",
+   "audit": "weak 308w 11l"
   },
   {
    "id": 3128,
@@ -47,7 +52,8 @@
    "name": "کامپوننت اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "component",
-   "status": "todo"
+   "status": "todo",
+   "audit": "short 239w 6l"
   },
   {
    "id": 3113,
@@ -55,7 +61,8 @@
    "name": "ساب ووفر اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "sub",
-   "status": "partial 2026-12-09: Rank Math title/description/focus applied; ls-seo block NOT added (wp-admin term form mangled the HTML with the 2026-12-09 login → reverted the same minute via REST to the original text). Retry the block when term saves keep HTML."
+   "status": "partial 2026-12-09: Rank Math title/description/focus applied; ls-seo block NOT added (wp-admin term form mangled the HTML with the 2026-12-09 login → reverted the same minute via REST to the original text). Retry the block when term saves keep HTML.",
+   "audit": "short 243w 10l"
   },
   {
    "id": 3080,
@@ -63,7 +70,8 @@
    "name": "بلندگو خودرو اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "speaker",
-   "status": "done 2026-12-06"
+   "status": "done 2026-12-06",
+   "audit": "review 566w 22l"
   },
   {
    "id": 3131,
@@ -71,7 +79,8 @@
    "name": "کامپوننت کنوود (Kenwood)",
    "brand": "kenwood",
    "type": "component",
-   "status": "todo"
+   "status": "todo",
+   "audit": "none 2w 0l"
   },
   {
    "id": 3107,
@@ -79,7 +88,8 @@
    "name": "رادیو پخش کنوود (Kenwood)",
    "brand": "kenwood",
    "type": "headunit",
-   "status": "todo"
+   "status": "todo",
+   "audit": "short 267w 0l"
   },
   {
    "id": 3122,
@@ -87,7 +97,8 @@
    "name": "ساب ووفر کنوود (Kenwood)",
    "brand": "kenwood",
    "type": "sub",
-   "status": "todo"
+   "status": "todo",
+   "audit": "short 253w 0l"
   },
   {
    "id": 3059,
@@ -96,7 +107,8 @@
    "brand": "generic",
    "type": "amp",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 54w 2l"
   },
   {
    "id": 3110,
@@ -105,7 +117,8 @@
    "brand": "generic",
    "type": "sub",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 72w 0l"
   },
   {
    "id": 3077,
@@ -114,7 +127,8 @@
    "brand": "generic",
    "type": "speaker",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 79w 0l"
   },
   {
    "id": 3127,
@@ -123,7 +137,8 @@
    "brand": "generic",
    "type": "component",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 117w 0l"
   },
   {
    "id": 3134,
@@ -132,7 +147,8 @@
    "brand": "generic",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "none 2w 0l"
   },
   {
    "id": 7315,
@@ -141,7 +157,8 @@
    "brand": "jbl",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 117w 1l"
   },
   {
    "id": 7312,
@@ -150,7 +167,8 @@
    "brand": "clarion",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 122w 1l"
   },
   {
    "id": 7269,
@@ -159,7 +177,8 @@
    "brand": "generic",
    "type": "dashcam",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 162w 4l"
   },
   {
    "id": 7313,
@@ -168,7 +187,8 @@
    "brand": "clarion",
    "type": "dashcam",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 120w 1l"
   },
   {
    "id": 7316,
@@ -177,7 +197,8 @@
    "brand": "generic",
    "type": "camera",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
+   "audit": "short 159w 2l"
   }
  ],
  "products": [
@@ -8350,37 +8371,38 @@
    "date": "2026-12-10",
    "task": "keyword-pass",
    "id": 3118,
-   "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (634 words, 28 links): meta now; text: review + complete as a «content» day item."
   },
   {
    "date": "2026-12-10",
    "task": "keyword-pass",
    "id": 3082,
-   "note": "Keyword map pass (Mohammad 2026-12-09): JBL speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (812 words, 31 links): meta now; text: review + complete as a «content» day item."
   },
   {
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3080,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (566 words, 22 links): meta now; text: review + complete as a «content» day item."
   },
   {
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3113,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: apply the map to Rank Math meta only. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: apply the map to Rank Math meta only. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: short (243 words, 10 links): meta now; the text is completed as a «content» day item (Category content section)."
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3087,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (525 words, 10 links): meta now; text: review + complete as a «content» day item."
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3086,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: weak (673 words, 25 links): meta now; the text is completed as a «content» day item (Category content section)."
   }
- ]
+ ],
+ "content_order_note": "Category text order: DAILY.md «Category content (pillar)». Done categories needing text (from audit): 3086 weak, 3113 short; review+complete: 3118, 3082, 3080, 3087."
 }

@@ -94,8 +94,8 @@ Never delete or redirect a product. Never change stock status, price or the prod
 `seo/keywords.json` (built by `seo/build_keywords.py`) lists, per category page, the approved keywords: `main` (one per page),
 `sub` (خرید/قیمت/English-brand variants), `post`/`hub` (belong to an article or the dealer tag page: link to it, do not target),
 and for speaker categories `size_keywords` (round sizes 4″/10 cm, 5″/13 cm, 6″/16 cm, 6.5″/16.5 cm in inch/اینچی/سانت/سانتی/سانتیمتر forms).
-Mohammad 2026-12-09: the keyword map changes ONLY Rank Math meta of categories (title, description, focus keywords).
-Category text (ls-seo block / description) is NOT rewritten or extended for keywords; already-applied blocks stay as they are.
+Keywords go into Rank Math meta of categories (title, description, focus keywords). Category TEXT is handled by the
+«Category content (pillar)» section below, only where the audit says it is missing, short, weak or incomplete.
 - Rank Math title ≤ 60 starts with `main` and contains «خرید» (or «قیمت»); description ≤ 160 uses one «خرید …» and one «قیمت …» sub
   keyword naturally, plus the English brand once if it fits (e.g. «JBL»). Speaker categories: the description names the round
   sizes that have IN-STOCK models, both units once (e.g. «باند گرد 10، 13 و 16.5 سانت (4 تا 6.5 اینچ)»).
@@ -109,6 +109,39 @@ Category text (ls-seo block / description) is NOT rewritten or extended for keyw
 - Groups with `status: "proposed"` (phase 2) are NOT applied until Mohammad approves them (then status → new/queue).
 - Next phases (lists built with Mohammad first, then added here): phase 2 Part Electric, power protectors, Bluetooth speakers,
   desktop antenna, outdoor antenna; phase 3 every other category.
+
+## Category content (pillar) — Mohammad 2026-12-09 (binding)
+Audit: `seo/category_audit.json` (141 categories, 2026-12-09): `none` < 20 words, `short` 20–299, `weak` ≥ 300 but < 3 internal
+links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the live description before writing (it may have changed).
+- `none` / `short` / `weak` → write a strong pillar text for that category. `review` → read it fully, keep what is correct, and
+  COMPLETE what is missing (keywords of the map, in-stock table, links, FAQ, outdated/out-of-stock models removed from lists).
+- Content quota: **1 category text per day** (it is the day's category item A). Order: phase-1 groups of `seo/keywords.json`
+  (JBL/Infinity → Kenwood/Carozeria → generic main categories 3077, 3110, 3059, 3127, 3134, 3098 → the rest of phase 1), then
+  phase 2 once approved, then phase 3 (all other categories, by 90-day GSC impressions, highest first). Empty categories
+  (0 published products) are skipped.
+- Competitiveness: before writing, WebSearch the `main` keyword (standard mode) and open the top 3 Iranian shop/category
+  results with WebFetch: note their length, headings and the questions they answer. Our text covers at least the same
+  topics and is not shorter than their median (cap 1,500 words). If search/fetch is unavailable, use the length targets below.
+- Length: brand categories 500–900 words; main/generic categories (3077, 3110, 3059, 3127, 3134, 3098, 4958, 6895, 4491) 900–1,500.
+- Structure (inside `<!-- ls-seo:start -->…<!-- ls-seo:end -->`, the rest of the description kept byte-for-byte; when the old
+  text is boilerplate or wrong, it is NOT deleted: Mohammad decides; mention it in the report):
+  1. H2 = `main`; 60–90 word intro using the «خرید …» and «قیمت …» variants once each (no prices typed).
+  2. «راهنمای خرید {دسته}»: H3 sections on what matters for this type (size, RMS/peak, impedance, sensitivity, channels, mounting,
+     compatibility — only facts from attributes, manufacturer pages opened that day, or the blog pillar). Speaker categories:
+     H3 «باند گرد» with one line per in-stock size «باند {inch} اینچ ({cm} سانت)» + H3 «باند بیضی».
+  3. Table of IN-STOCK models (linked, spec columns that exist), same table styles as `blog/README.md`, wrapper overflow:auto.
+  4. Internal links (pillar hub): the matching blog pillar + 1–3 related articles from `blog/blog-log.json`, parent category,
+     sibling categories (same brand other type / same type other brand), brand hub (4 dealer brands only), 3–6 in-stock products.
+     Anchors = the target's keyword, each anchor text used once.
+  5. FAQ 3–5 (H3 + p) from that category's real GSC queries (≥ 5 impressions / 90 days) and the competitors' questions,
+     answered only from verified facts.
+  Natural language; each keyword form at most twice on the page; never a bare keyword list. Dealer rule unchanged.
+- Write path + safety: term form save, then re-read and compare (see «Write paths»). If HTML structure is stripped that day,
+  restore the old text at once and retry with a REST-safe version: paragraphs separated by blank lines (wpautop), H2/H3 as
+  `<strong>` lines, links as `<a>`, no table (list the models as linked lines). Log which version was used.
+- Mobile check at 390 px: products must still appear within the first two screens; if the description pushes them further,
+  say so in the report (the theme's «category description position» is Mohammad's setting, never changed by the job).
+- Backup the full old description to `seo/backup/<date>/term-<id>.json` before writing. Log words before → after.
 
 ## Write paths (learned 2026-12-03 — binding)
 - Product description: POST `/wp-json/wp/v2/product/<id>` `{content}` (keeps HTML byte-exact). Do NOT use PUT
