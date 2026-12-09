@@ -242,13 +242,15 @@ def cover(sp, P):
     p = P[0]
     badge = sp.get("badge", "")
     if len(P) >= 2:                           # comparison: two products + VS badge
-        imgs = (f'<img src="{P[0]}" class="abs" style="left:560px;top:860px;width:470px;height:600px;object-fit:contain;transform:rotate(7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
-                f'<img src="{P[1]}" class="abs" style="left:50px;top:860px;width:470px;height:600px;object-fit:contain;transform:rotate(-7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
-                '<div class="abs" style="left:440px;top:1050px;width:200px;height:200px;border-radius:50%;background:#FFE45C;border:8px solid var(--ink);'
+        # bigger products (Mohammad 2026-12-09: «عکس محصول در کاور ها خیلی کوچکه»); override with cmp_w / cmp_h / cmp_top
+        cw, ch, ct = sp.get("cmp_w", 580), sp.get("cmp_h", 660), sp.get("cmp_top", 800)
+        imgs = (f'<img src="{P[0]}" class="abs" style="left:{1080 - cw - 4}px;top:{ct}px;width:{cw}px;height:{ch}px;object-fit:contain;transform:rotate(7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
+                f'<img src="{P[1]}" class="abs" style="left:4px;top:{ct}px;width:{cw}px;height:{ch}px;object-fit:contain;transform:rotate(-7deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">'
+                f'<div class="abs" style="left:440px;top:{ct + ch // 2 - 100}px;width:200px;height:200px;border-radius:50%;background:#FFE45C;border:8px solid var(--ink);'
                 'display:flex;align-items:center;justify-content:center;font-family:M;font-size:72px;color:var(--ink);transform:rotate(-8deg);box-shadow:0 14px 0 var(--ink)">VS</div>')
     else:
-        imgs = (f'<img src="{p}" class="abs" style="left:{sp.get("img_left", 250)}px;top:{sp.get("img_top", 820)}px;width:{sp.get("img_w", 620)}px;'
-                f'height:{sp.get("img_h", 760)}px;object-fit:contain;transform:rotate({sp.get("img_rot", 6)}deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">')
+        imgs = (f'<img src="{p}" class="abs" style="left:{sp.get("img_left", 180)}px;top:{sp.get("img_top", 780)}px;width:{sp.get("img_w", 760)}px;'
+                f'height:{sp.get("img_h", 860)}px;object-fit:contain;transform:rotate({sp.get("img_rot", 6)}deg);filter:drop-shadow(0 40px 40px rgba(20,18,43,.5))">')
     big = sp.get("big") if len(P) < 2 else None
     big_html = ""
     if big:
