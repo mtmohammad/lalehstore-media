@@ -217,6 +217,33 @@
    },
    "related_list": "«مقالات مرتبط» H2 + ul in post; append باند cluster <li> there",
    "note": "run started on Mohammad's request; WordPress was logged out, he logged in during the run. Stock of every linked product re-checked before publish. Table scrolls inside wrapper on 390px (page no overflow)."
+  },
+  {
+   "number": 8,
+   "title": "ساب جی بی ال Stage یا Club؟ تفاوت سری‌های ساب جی بی ال و اینفینیتی",
+   "type": "cluster",
+   "pillar": "ساب",
+   "pillar_post_id": 57141,
+   "post_id": 58824,
+   "url": "https://lalehstore.com/jbl-stage-vs-club-subwoofer/",
+   "date": "2026-12-09",
+   "jalali": "1405-09-18",
+   "focus_keyword": "تفاوت ساب stage و club",
+   "words": 1813,
+   "products_linked": [
+    56420,
+    56421,
+    56610,
+    56611,
+    56617
+   ],
+   "images": {
+    "jbl-stage-vs-club-subwoofer-cover": 58820,
+    "jbl-stage-122-vs-club-ws1200-specs": 58821,
+    "club-ws1200-a704-bridge-system": 58822,
+    "infinity-alpha-primus-reference-subwoofer": 58823
+   },
+   "note": "calendar date 1405-09-17 (Tue run fired a day late). WordPress logged in. Container could not reach lalehstore.com; product photos fetched via the desktop VM into shop-mcp/_blog08_tmp (temp copies left there, deletion not allowed), images/content fetched in-page from repo commit 9906212. Link added to pillar «مقالات مرتبط». Stage 102 and Alpha 121W named without link (link cap)."
   }
  ]
 }

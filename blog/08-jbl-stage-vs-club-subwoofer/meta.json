@@ -1,6 +1,6 @@
 {
  "number": 8,
- "status": "ready",
+ "status": "published 2026-12-09 (post 58824)",
  "type": "cluster",
  "pillar": "ساب",
  "pillar_post_id": 57141,
@@ -10,7 +10,9 @@
  "rank_math_title": "تفاوت ساب Stage و Club جی بی ال؛ مقایسه با ساب اینفینیتی",
  "rank_math_description": "تفاوت ساب stage و club جی بی ال: Stage 122 در برابر Club WS1200 کم عمق با کلید ۲ و ۴ اهم، و جایگاه سری‌های Alpha، Primus و Reference اینفینیتی.",
  "excerpt": "Stage 122 و Club WS1200 هر دو ۲۵۰ وات RMS دارند؛ فرق اصلی در عمق نصب و مقاومت قابل انتخاب Club است. مقایسه با مشخصات رسمی و جایگاه سه سری ساب اینفینیتی.",
- "categories": [1543],
+ "categories": [
+  1543
+ ],
  "featured": "jbl-stage-vs-club-subwoofer-cover.webp",
  "images": {
   "jbl-stage-vs-club-subwoofer-cover": "ساب جی بی ال Stage یا Club؛ ساب جی بی ال Stage 122، Club WS1200 و اینفینیتی Primus 1270",
@@ -18,8 +20,17 @@
   "club-ws1200-a704-bridge-system": "چیدمان ساب کم عمق جی بی ال Club WS1200 با آمپ ۴ کانال Concert A704 در حالت بریج",
   "infinity-alpha-primus-reference-subwoofer": "مقایسه سه سری ساب اینفینیتی Alpha 121W، Primus 1270 و Reference 123WSL"
  },
- "products_linked": [56420, 56421, 56610, 56611, 56617],
- "named_not_linked": ["Stage 102 56419 (in stock)", "Alpha 121W 56609 (in stock)"],
+ "products_linked": [
+  56420,
+  56421,
+  56610,
+  56611,
+  56617
+ ],
+ "named_not_linked": [
+  "Stage 102 56419 (in stock)",
+  "Alpha 121W 56609 (in stock)"
+ ],
  "sources": [
   "https://global.jbl.com/car-subwoofers/STAGE122.html",
   "https://global.jbl.com/car-subwoofers/STAGE102.html",
