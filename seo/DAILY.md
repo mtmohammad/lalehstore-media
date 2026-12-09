@@ -90,6 +90,26 @@ For each item first get its Search Console impressions for the last **12 months*
    Page stays live (no delete, no redirect, no draft), drops out of the sitemap automatically. Reversible.
 Never delete or redirect a product. Never change stock status, price or the product name.
 
+## Keyword map (Mohammad approved 1405-09-18 / 2026-12-09 — binding)
+`seo/keywords.json` (built by `seo/build_keywords.py`) lists, per category page, the approved keywords: `main` (one per page),
+`sub` (خرید/قیمت/English-brand variants), `post`/`hub` (belong to an article or the dealer tag page: link to it, do not target),
+and for speaker categories `size_keywords` (round sizes 4″/10 cm, 5″/13 cm, 6″/16 cm, 6.5″/16.5 cm in inch/اینچی/سانت/سانتی/سانتیمتر forms).
+When a category in the map is touched (new template or keyword pass):
+- Rank Math title starts with `main`, and contains «خرید» (or «قیمت»); description ≤ 160 uses one «خرید …» and one «قیمت …» sub
+  keyword naturally, plus the English brand once if it fits (e.g. «JBL»). Focus keywords: `main` first, then up to 4 subs with
+  the most GSC impressions (else: خرید, قیمت, English variant).
+- The ls-seo block: H2 = `main`; opening paragraph uses the خرید and قیمت variants once each; speaker categories get two H3 sections
+  «باند گرد {برند}» and «باند بیضی {برند}», and under round one line per size that has IN-STOCK models, written as
+  «باند {inch} اینچ ({cm} سانت)» linked to those models. Sizes without in-stock models are not mentioned. No keyword stuffing:
+  each form at most once on the page; never a list of bare keywords.
+- `dealer_word_allowed: false` groups (Clarion, generic, mics) never get «نمایندگی».
+- Carozeria component is excluded (Mohammad). Size keywords without brand → `/car-speaker/` (3077).
+- `keyword-pass` priority items: pages already done before the map; update Rank Math title/description/focus per the rules above and
+  add the round/oval + size sections inside the existing ls-seo block (same term-save safety check). Up to 2 per day, after the
+  day's category, JBL/Infinity first; they do not reduce the product/out-of-stock quota.
+- Next phases (lists built with Mohammad first, then added here): phase 2 Part Electric, power protectors, Bluetooth speakers,
+  desktop antenna, outdoor antenna; phase 3 every other category.
+
 ## Write paths (learned 2026-12-03 — binding)
 - Product description: POST `/wp-json/wp/v2/product/<id>` `{content}` (keeps HTML byte-exact). Do NOT use PUT
   `/wc/v3/products/<id>` for descriptions: it runs kses and strips <script>/iframe embeds (e.g. Aparat videos).

@@ -1,0 +1,1434 @@
+{
+ "approved": "2026-12-09 (Mohammad; Carozeria component excluded)",
+ "gsc_range": "2026-09-07..2026-12-06",
+ "sizes": [
+  [
+   "4",
+   "10"
+  ],
+  [
+   "5",
+   "13"
+  ],
+  [
+   "6",
+   "16"
+  ],
+  [
+   "6.5",
+   "16.5"
+  ]
+ ],
+ "groups": [
+  {
+   "group": "ساب ووفر جی بی ال",
+   "page_id": 3118,
+   "url": "/car-subwoofer/sub-woofer-jbl/",
+   "status": "done",
+   "note": "Keyword pass needed: خرید/قیمت/jbl into title, meta, focus.",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "ساب ووفر جی بی ال",
+     "imp": 2,
+     "pos": 18.5,
+     "role": "main"
+    },
+    {
+     "kw": "ساب جی بی ال",
+     "imp": 3,
+     "pos": 20,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید ساب ووفر جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید ساب جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ساب ووفر جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ساب جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "ساب jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "ساب ووفر jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "بهترین ساب جی بی ال",
+     "imp": 28,
+     "pos": 7.0,
+     "role": "post"
+    }
+   ]
+  },
+  {
+   "group": "باند و بلندگو جی بی ال",
+   "page_id": 3082,
+   "url": "/car-speaker/jbl-car-speaker/",
+   "status": "done",
+   "note": "Position 32. Add round/oval sections with size sub-headings.",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "باند جی بی ال",
+     "imp": 48,
+     "pos": 32.1,
+     "role": "main"
+    },
+    {
+     "kw": "خرید باند جی بی ال",
+     "imp": 9,
+     "pos": 6.2,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت باند جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "بلندگو جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند گرد جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند بیضی جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت باند گرد جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت باند بیضی جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "نمایندگی باند جی بی ال",
+     "imp": 44,
+     "pos": 5.5,
+     "role": "hub"
+    }
+   ],
+   "size_keywords": [
+    {
+     "size": "4 اینچ / 10 سانت",
+     "forms": [
+      "باند 4 اینچ جی بی ال",
+      "باند 4 اینچی جی بی ال",
+      "باند 10 سانت جی بی ال",
+      "باند 10 سانتی جی بی ال",
+      "باند 10 سانتیمتر جی بی ال"
+     ]
+    },
+    {
+     "size": "5 اینچ / 13 سانت",
+     "forms": [
+      "باند 5 اینچ جی بی ال",
+      "باند 5 اینچی جی بی ال",
+      "باند 13 سانت جی بی ال",
+      "باند 13 سانتی جی بی ال",
+      "باند 13 سانتیمتر جی بی ال"
+     ]
+    },
+    {
+     "size": "6 اینچ / 16 سانت",
+     "forms": [
+      "باند 6 اینچ جی بی ال",
+      "باند 6 اینچی جی بی ال",
+      "باند 16 سانت جی بی ال",
+      "باند 16 سانتی جی بی ال",
+      "باند 16 سانتیمتر جی بی ال"
+     ]
+    },
+    {
+     "size": "6.5 اینچ / 16.5 سانت",
+     "forms": [
+      "باند 6.5 اینچ جی بی ال",
+      "باند 6.5 اینچی جی بی ال",
+      "باند 16.5 سانت جی بی ال",
+      "باند 16.5 سانتی جی بی ال",
+      "باند 16.5 سانتیمتر جی بی ال"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "کامپوننت جی بی ال",
+   "page_id": 3130,
+   "url": "/component/jbl-component/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "کامپوننت جی بی ال",
+     "imp": 5,
+     "pos": 8.4,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت کامپوننت جی بی ال",
+     "imp": 3,
+     "pos": 9.7,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید کامپوننت جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "کامپوننت jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "کامپوننت jbl stage 3",
+     "imp": 1,
+     "pos": 9,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آمپ جی بی ال",
+   "page_id": 3067,
+   "url": "/amplifier/amplifier-jbl/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "آمپ جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "آمپلی فایر جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ 4 کانال جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آمپلی جی بی ال چهار کانال",
+     "imp": 1,
+     "pos": 9,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آمپلی جی بی ال 4 کانال",
+     "imp": 1,
+     "pos": 23,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید امپ جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ jbl",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "ساب ووفر اینفینیتی",
+   "page_id": 3113,
+   "url": "/car-subwoofer/sub-woofer-infinity/",
+   "status": "partial",
+   "note": "Meta done 12-09; page block pending.",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "ساب ووفر اینفینیتی",
+     "imp": 3,
+     "pos": 8.7,
+     "role": "main"
+    },
+    {
+     "kw": "ساب اینفینیتی",
+     "imp": 24,
+     "pos": 10.1,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ساب اینفینیتی",
+     "imp": 12,
+     "pos": 9.2,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید ساب اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید ساب ووفر اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "ساب infinity",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "باند و بلندگو اینفینیتی",
+   "page_id": 3080,
+   "url": "/car-speaker/infinity-car-speakers/",
+   "status": "done",
+   "note": "«باند اینفینیتی» has no impressions.",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "باند اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت باند اینفینیتی",
+     "imp": 2,
+     "pos": 4.5,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند گرد اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند بیضی اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند infinity",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند اینفینیتی قدیمی",
+     "imp": 10,
+     "pos": 8.5,
+     "role": "sub"
+    }
+   ],
+   "size_keywords": [
+    {
+     "size": "4 اینچ / 10 سانت",
+     "forms": [
+      "باند 4 اینچ اینفینیتی",
+      "باند 4 اینچی اینفینیتی",
+      "باند 10 سانت اینفینیتی",
+      "باند 10 سانتی اینفینیتی",
+      "باند 10 سانتیمتر اینفینیتی"
+     ]
+    },
+    {
+     "size": "5 اینچ / 13 سانت",
+     "forms": [
+      "باند 5 اینچ اینفینیتی",
+      "باند 5 اینچی اینفینیتی",
+      "باند 13 سانت اینفینیتی",
+      "باند 13 سانتی اینفینیتی",
+      "باند 13 سانتیمتر اینفینیتی"
+     ]
+    },
+    {
+     "size": "6 اینچ / 16 سانت",
+     "forms": [
+      "باند 6 اینچ اینفینیتی",
+      "باند 6 اینچی اینفینیتی",
+      "باند 16 سانت اینفینیتی",
+      "باند 16 سانتی اینفینیتی",
+      "باند 16 سانتیمتر اینفینیتی"
+     ]
+    },
+    {
+     "size": "6.5 اینچ / 16.5 سانت",
+     "forms": [
+      "باند 6.5 اینچ اینفینیتی",
+      "باند 6.5 اینچی اینفینیتی",
+      "باند 16.5 سانت اینفینیتی",
+      "باند 16.5 سانتی اینفینیتی",
+      "باند 16.5 سانتیمتر اینفینیتی"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "کامپوننت اینفینیتی",
+   "page_id": 3128,
+   "url": "/component/infinity-component/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "کامپوننت اینفینیتی",
+     "imp": 1,
+     "pos": 10,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت کامپوننت اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید کامپوننت اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "کامپوننت infinity",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آمپ اینفینیتی",
+   "page_id": 3062,
+   "url": "/amplifier/amplifier-infinity/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "آمپ اینفینیتی",
+     "imp": 13,
+     "pos": 9.4,
+     "role": "main"
+    },
+    {
+     "kw": "خرید امپ اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ 4 کانال اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آمپلی فایر اینفینیتی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ infinity",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "باند کنوود",
+   "page_id": 3087,
+   "url": "/car-speaker/kenwood-car-speaker/",
+   "status": "done",
+   "note": "Position 18.",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "باند کنوود",
+     "imp": 61,
+     "pos": 18.1,
+     "role": "main"
+    },
+    {
+     "kw": "کنوود باند",
+     "imp": 2,
+     "pos": 18,
+     "role": "sub"
+    },
+    {
+     "kw": "انواع باند کنوود",
+     "imp": 2,
+     "pos": 13.5,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت باند کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند kenwood",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ],
+   "size_keywords": [
+    {
+     "size": "4 اینچ / 10 سانت",
+     "forms": [
+      "باند 4 اینچ کنوود",
+      "باند 4 اینچی کنوود",
+      "باند 10 سانت کنوود",
+      "باند 10 سانتی کنوود",
+      "باند 10 سانتیمتر کنوود"
+     ]
+    },
+    {
+     "size": "5 اینچ / 13 سانت",
+     "forms": [
+      "باند 5 اینچ کنوود",
+      "باند 5 اینچی کنوود",
+      "باند 13 سانت کنوود",
+      "باند 13 سانتی کنوود",
+      "باند 13 سانتیمتر کنوود"
+     ]
+    },
+    {
+     "size": "6 اینچ / 16 سانت",
+     "forms": [
+      "باند 6 اینچ کنوود",
+      "باند 6 اینچی کنوود",
+      "باند 16 سانت کنوود",
+      "باند 16 سانتی کنوود",
+      "باند 16 سانتیمتر کنوود"
+     ]
+    },
+    {
+     "size": "6.5 اینچ / 16.5 سانت",
+     "forms": [
+      "باند 6.5 اینچ کنوود",
+      "باند 6.5 اینچی کنوود",
+      "باند 16.5 سانت کنوود",
+      "باند 16.5 سانتی کنوود",
+      "باند 16.5 سانتیمتر کنوود"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "ساب ووفر کنوود",
+   "page_id": 3122,
+   "url": "/car-subwoofer/sub-woofer-kenwood/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "ساب کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "ساب ووفر کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ساب کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید ساب کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "کامپوننت کنوود",
+   "page_id": 3131,
+   "url": "/component/kenwood-component/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "کامپوننت کنوود",
+     "imp": 1,
+     "pos": 5,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت کامپوننت کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید کامپوننت کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آمپ کنوود",
+   "page_id": 3072,
+   "url": "/amplifier/kenwood-amplifier/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "آمپ کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "امپ 4 کانال کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ 2 کانال کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آمپلی فایر کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید امپ کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "پخش کنوود",
+   "page_id": 3107,
+   "url": "/car-cd-player/kenwood-headunit/",
+   "status": "queue",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "ضبط کنوود",
+     "imp": 3,
+     "pos": 14,
+     "role": "main"
+    },
+    {
+     "kw": "انواع ضبط کنوود",
+     "imp": 12,
+     "pos": 13,
+     "role": "sub"
+    },
+    {
+     "kw": "پخش کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ضبط کنوود",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "نمایندگی ضبط کنوود",
+     "imp": 23,
+     "pos": 3.1,
+     "role": "hub"
+    }
+   ]
+  },
+  {
+   "group": "باند کاروزریا",
+   "page_id": 3086,
+   "url": "/car-speaker/car-speaker-carozeria/",
+   "status": "done",
+   "note": "Best brand category (position 6–8).",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "باند کاروزریا",
+     "imp": 633,
+     "pos": 6.8,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت باند کاروزریا",
+     "imp": 38,
+     "pos": 7.1,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد کاروزریا",
+     "imp": 28,
+     "pos": 8.1,
+     "role": "sub"
+    },
+    {
+     "kw": "بلندگو کاروزریا",
+     "imp": 22,
+     "pos": 7.2,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی کاروزریا",
+     "imp": 13,
+     "pos": 6.8,
+     "role": "sub"
+    },
+    {
+     "kw": "باند خربزه ای کاروزریا",
+     "imp": 12,
+     "pos": 6.6,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند کاروزریا",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ],
+   "size_keywords": [
+    {
+     "size": "4 اینچ / 10 سانت",
+     "forms": [
+      "باند 4 اینچ کاروزریا",
+      "باند 4 اینچی کاروزریا",
+      "باند 10 سانت کاروزریا",
+      "باند 10 سانتی کاروزریا",
+      "باند 10 سانتیمتر کاروزریا"
+     ]
+    },
+    {
+     "size": "5 اینچ / 13 سانت",
+     "forms": [
+      "باند 5 اینچ کاروزریا",
+      "باند 5 اینچی کاروزریا",
+      "باند 13 سانت کاروزریا",
+      "باند 13 سانتی کاروزریا",
+      "باند 13 سانتیمتر کاروزریا"
+     ]
+    },
+    {
+     "size": "6 اینچ / 16 سانت",
+     "forms": [
+      "باند 6 اینچ کاروزریا",
+      "باند 6 اینچی کاروزریا",
+      "باند 16 سانت کاروزریا",
+      "باند 16 سانتی کاروزریا",
+      "باند 16 سانتیمتر کاروزریا"
+     ]
+    },
+    {
+     "size": "6.5 اینچ / 16.5 سانت",
+     "forms": [
+      "باند 6.5 اینچ کاروزریا",
+      "باند 6.5 اینچی کاروزریا",
+      "باند 16.5 سانت کاروزریا",
+      "باند 16.5 سانتی کاروزریا",
+      "باند 16.5 سانتیمتر کاروزریا"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "آمپ، بدون برند",
+   "page_id": 3059,
+   "url": "/amplifier/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "آمپلی فایر ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "امپ 4 کانال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "امپ 2 کانال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آمپ ماشین",
+     "imp": 3,
+     "pos": 3.3,
+     "role": "sub"
+    },
+    {
+     "kw": "آمپلی فایر",
+     "imp": 2,
+     "pos": 59.5,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید امپ ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آمپلی فایر ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "بهترین آمپلی فایر 4 کانال",
+     "imp": 14,
+     "pos": 7.1,
+     "role": "post"
+    },
+    {
+     "kw": "بهترین آمپلی فایر 6 کانال",
+     "imp": 11,
+     "pos": 8.7,
+     "role": "post"
+    }
+   ]
+  },
+  {
+   "group": "ساب ووفر، بدون برند",
+   "page_id": 3110,
+   "url": "/car-subwoofer/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "ساب ووفر ماشین",
+     "imp": 2,
+     "pos": 7,
+     "role": "main"
+    },
+    {
+     "kw": "خرید ساب ووفر",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت ساب ووفر",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "بهترین ساب ووفر",
+     "imp": 55,
+     "pos": 5.1,
+     "role": "post"
+    }
+   ]
+  },
+  {
+   "group": "باند و بلندگو، بدون برند",
+   "page_id": 3077,
+   "url": "/car-speaker/",
+   "status": "new",
+   "note": "Size keywords without brand point here.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "باند ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "بلندگو خودرو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند گرد",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "باند بیضی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید باند ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت باند ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ],
+   "size_keywords": [
+    {
+     "size": "4 اینچ / 10 سانت",
+     "forms": [
+      "باند 4 اینچ",
+      "باند 4 اینچی",
+      "باند 10 سانت",
+      "باند 10 سانتی",
+      "باند 10 سانتیمتر",
+      "خرید باند 10 سانت",
+      "قیمت باند 10 سانت"
+     ]
+    },
+    {
+     "size": "5 اینچ / 13 سانت",
+     "forms": [
+      "باند 5 اینچ",
+      "باند 5 اینچی",
+      "باند 13 سانت",
+      "باند 13 سانتی",
+      "باند 13 سانتیمتر",
+      "خرید باند 13 سانت",
+      "قیمت باند 13 سانت"
+     ]
+    },
+    {
+     "size": "6 اینچ / 16 سانت",
+     "forms": [
+      "باند 6 اینچ",
+      "باند 6 اینچی",
+      "باند 16 سانت",
+      "باند 16 سانتی",
+      "باند 16 سانتیمتر",
+      "خرید باند 16 سانت",
+      "قیمت باند 16 سانت"
+     ]
+    },
+    {
+     "size": "6.5 اینچ / 16.5 سانت",
+     "forms": [
+      "باند 6.5 اینچ",
+      "باند 6.5 اینچی",
+      "باند 16.5 سانت",
+      "باند 16.5 سانتی",
+      "باند 16.5 سانتیمتر",
+      "خرید باند 16.5 سانت",
+      "قیمت باند 16.5 سانت"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "کامپوننت، بدون برند",
+   "page_id": 3127,
+   "url": "/component/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "کامپوننت",
+     "imp": 13,
+     "pos": 11.1,
+     "role": "main"
+    },
+    {
+     "kw": "خرید کامپوننت",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت کامپوننت",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "بهترین کامپوننت",
+     "imp": 8,
+     "pos": 8.1,
+     "role": "post"
+    }
+   ]
+  },
+  {
+   "group": "مانیتور ماشین و مانیتور اندروید",
+   "page_id": 3134,
+   "url": "/car-monitor/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "مانیتور اندروید",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "مانیتور ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور خودرو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور اندروید ماشین",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور اندروید خودرو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید مانیتور اندروید",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت مانیتور اندروید",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "مانیتور اندروید کلاریون",
+   "page_id": 7312,
+   "url": "/car-monitor/clarion-car-monitor/",
+   "status": "new",
+   "note": "No «نمایندگی» for Clarion.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "مانیتور اندروید کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "مانیتور کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید مانیتور اندروید کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت مانیتور کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور clarion",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "مانیتور اندروید جی بی ال",
+   "page_id": 7315,
+   "url": "/car-monitor/jbl-car-monitor/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "مانیتور جی بی ال",
+     "imp": 6,
+     "pos": 6.5,
+     "role": "main"
+    },
+    {
+     "kw": "مانیتور jbl",
+     "imp": 8,
+     "pos": 4.6,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور اندروید jbl",
+     "imp": 2,
+     "pos": 9.5,
+     "role": "sub"
+    },
+    {
+     "kw": "مانیتور اندروید جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت مانیتور جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "دوربین ثبت وقایع",
+   "page_id": 7269,
+   "url": "/dash-camera/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "دوربین ثبت وقایع",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "دوربین ثبت وقایع خودرو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "دش کم",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید دوربین ثبت وقایع",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت دوربین ثبت وقایع",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "دوربین ثبت وقایع کلاریون",
+   "page_id": 7313,
+   "url": "/dash-camera/clarion-dash-camera/",
+   "status": "new",
+   "note": "No «نمایندگی» for Clarion.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "دوربین ثبت وقایع کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "دش کم کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت دوربین ثبت وقایع کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "دوربین دنده عقب",
+   "page_id": 7316,
+   "url": "/car-monitor/car-monitor-camera/",
+   "status": "new",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "دوربین دنده عقب",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "دوربین دنده عقب خودرو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید دوربین دنده عقب",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت دوربین دنده عقب",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "دوربین دنده عقب کلاریون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "میکروفون یقه‌ای و بویا",
+   "page_id": 6915,
+   "url": "/collar-microphone/boya-collar-microphones/",
+   "status": "queue",
+   "note": "Also parent /collar-microphone/ (6637) and the lavalier article. Buy queries at position 30–80.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "میکروفون یقه ای",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "خرید میکروفون یقه ای",
+     "imp": 14,
+     "pos": 59.1,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت میکروفون یقه ای",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "میکروفون یقه ای بویا",
+     "imp": 10,
+     "pos": 50.4,
+     "role": "sub"
+    },
+    {
+     "kw": "میکروفون بویا",
+     "imp": 10,
+     "pos": 38.8,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید میکروفون بویا",
+     "imp": 2,
+     "pos": 31.5,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت میکروفون بویا",
+     "imp": 3,
+     "pos": 44,
+     "role": "sub"
+    },
+    {
+     "kw": "میکروفون boya",
+     "imp": 2,
+     "pos": 80,
+     "role": "sub"
+    },
+    {
+     "kw": "میکروفون تولید محتوا",
+     "imp": 115,
+     "pos": 13.9,
+     "role": "sub"
+    },
+    {
+     "kw": "میکروفون برای تولید محتوا",
+     "imp": 644,
+     "pos": 15.8,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید میکروفون برای تولید محتوا",
+     "imp": 131,
+     "pos": 7.7,
+     "role": "sub"
+    },
+    {
+     "kw": "بهترین میکروفون یقه ای برای تولید محتوا",
+     "imp": 773,
+     "pos": 6.4,
+     "role": "post"
+    },
+    {
+     "kw": "بهترین میکروفون یقه ای",
+     "imp": 237,
+     "pos": 68.2,
+     "role": "post"
+    }
+   ]
+  }
+ ]
+}

@@ -88,6 +88,96 @@
    "brand": "kenwood",
    "type": "sub",
    "status": "todo"
+  },
+  {
+   "id": 3059,
+   "url": "https://lalehstore.com/amplifier/",
+   "name": "آمپلی فایر خودرو",
+   "brand": "generic",
+   "type": "amp",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 3110,
+   "url": "https://lalehstore.com/car-subwoofer/",
+   "name": "ساب ووفر خودرو",
+   "brand": "generic",
+   "type": "sub",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 3077,
+   "url": "https://lalehstore.com/car-speaker/",
+   "name": "بلندگو خودرو",
+   "brand": "generic",
+   "type": "speaker",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 3127,
+   "url": "https://lalehstore.com/component/",
+   "name": "کامپوننت",
+   "brand": "generic",
+   "type": "component",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 3134,
+   "url": "https://lalehstore.com/car-monitor/",
+   "name": "مانیتور ماشین",
+   "brand": "generic",
+   "type": "monitor",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 7315,
+   "url": "https://lalehstore.com/car-monitor/jbl-car-monitor/",
+   "name": "مانیتور خودرو جی بی ال (JBL)",
+   "brand": "jbl",
+   "type": "monitor",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 7312,
+   "url": "https://lalehstore.com/car-monitor/clarion-car-monitor/",
+   "name": "مانیتور خودرو کلاریون (Clarion)",
+   "brand": "clarion",
+   "type": "monitor",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 7269,
+   "url": "https://lalehstore.com/dash-camera/",
+   "name": "دوربین ثبت وقایع خودرو (دش کم)",
+   "brand": "generic",
+   "type": "dashcam",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 7313,
+   "url": "https://lalehstore.com/dash-camera/clarion-dash-camera/",
+   "name": "دوربین ثبت وقایع کلاریون (Clarion)",
+   "brand": "clarion",
+   "type": "dashcam",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+  },
+  {
+   "id": 7316,
+   "url": "https://lalehstore.com/car-monitor/car-monitor-camera/",
+   "name": "دوربین دنده عقب خودرو",
+   "brand": "generic",
+   "type": "camera",
+   "status": "todo",
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
   }
  ],
  "products": [
@@ -8091,7 +8181,8 @@
    "date": "2026-12-10",
    "task": "category",
    "url": "https://lalehstore.com/amplifier/kenwood-amplifier/",
-   "note": "Kenwood amplifier category, not in queue.categories (23 imp, pos 14.4; GSC 3 months to 2026-12-02). Look up the id by slug, add it to queue.categories, apply the category template (amp → /best-car-amplifier/). Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "Kenwood amplifier category, not in queue.categories (23 imp, pos 14.4; GSC 3 months to 2026-12-02). Look up the id by slug, add it to queue.categories, apply the category template (amp → /best-car-amplifier/). Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3072 found 2026-12-09; use seo/keywords.json.)",
+   "id": 3072
   },
   {
    "date": "2026-12-10",
@@ -8103,12 +8194,14 @@
    "date": "2026-12-11",
    "task": "category",
    "url": "https://lalehstore.com/amplifier/amplifier-infinity/",
-   "note": "Infinity amplifier category, not in queue.categories (2 imp, pos 20; GSC 3 months to 2026-12-02). Same as Kenwood amp category. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "Infinity amplifier category, not in queue.categories (2 imp, pos 20; GSC 3 months to 2026-12-02). Same as Kenwood amp category. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3062 found 2026-12-09; use seo/keywords.json.)",
+   "id": 3062
   },
   {
    "date": "2026-12-12",
    "task": "category",
-   "note": "JBL amplifier category (look it up under /amplifier/ by name/slug; not in GSC export, not in queue.categories). Same as Kenwood amp category. Skip and say so if it has no in-stock product. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "JBL amplifier category (look it up under /amplifier/ by name/slug; not in GSC export, not in queue.categories). Same as Kenwood amp category. Skip and say so if it has no in-stock product. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3067 found 2026-12-09; use seo/keywords.json.)",
+   "id": 3067
   },
   {
    "date": "2026-12-14",
@@ -8252,6 +8345,42 @@
     57504
    ],
    "note": "Clarion products published & in stock (found 2026-12-09). In-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», spec block from attributes only, no «نمایندگی» for Clarion until the scheduled task prompt allows it). 4 per day after the JBL/Infinity work. When done: look up the Clarion category (monitor / dash cam) by slug and give it the category template; never create categories."
+  },
+  {
+   "date": "2026-12-10",
+   "task": "keyword-pass",
+   "id": 3118,
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+  },
+  {
+   "date": "2026-12-10",
+   "task": "keyword-pass",
+   "id": 3082,
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+  },
+  {
+   "date": "2026-12-11",
+   "task": "keyword-pass",
+   "id": 3080,
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+  },
+  {
+   "date": "2026-12-11",
+   "task": "keyword-pass",
+   "id": 3113,
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: retry the ls-seo block (term-save check) and apply the map. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+  },
+  {
+   "date": "2026-12-12",
+   "task": "keyword-pass",
+   "id": 3087,
+   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+  },
+  {
+   "date": "2026-12-12",
+   "task": "keyword-pass",
+   "id": 3086,
+   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
   }
  ]
 }
