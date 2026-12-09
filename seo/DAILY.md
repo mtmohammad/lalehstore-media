@@ -110,7 +110,7 @@ Keywords go into Rank Math meta of categories (title, description, focus keyword
 - Focus keywords (Rank Math, comma-separated, max 5): `main` first, then the subs/size forms with the most GSC impressions
   (else: the خرید, قیمت and English variants).
 - `dealer_word_allowed: false` groups (Clarion, generic, mics) never get «نمایندگی».
-- Carozeria component is excluded (Mohammad). Size keywords without brand → `/car-speaker/` (3077).
+- Carozeria component is excluded (Mohammad). Size keywords without brand → `/car-speaker/` (3077) for «باند …» and `/component/` (3127) for «کامپوننت …».
 - `keyword-pass` priority items: pages already done before the map; update ONLY Rank Math title/description/focus per the rules
   above (no description/text change). Up to 2 per day, after the day's category, JBL/Infinity first; they do not reduce the
   product/out-of-stock quota.
