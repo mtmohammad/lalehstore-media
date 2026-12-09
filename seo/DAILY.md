@@ -134,6 +134,8 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
 - Length: brand categories 500–900 words; main/generic categories (3077, 3110, 3059, 3127, 3134, 3098, 4958, 6895, 4491) 900–1,500.
 - Structure (inside `<!-- ls-seo:start -->…<!-- ls-seo:end -->`, the rest of the description kept byte-for-byte; when the old
   text is boilerplate or wrong, it is NOT deleted: Mohammad decides; mention it in the report):
+  0. Old text outside the block: fix it per «Page health checklist» item 4 (typos, wrong/generic claims, typed prices);
+     only a full rewrite or deletion of the old text is still Mohammad's call.
   1. H2 = `main`; 60–90 word intro using the «خرید …» and «قیمت …» variants once each (no prices typed).
   2. «راهنمای خرید {دسته}»: H3 sections on what matters for this type (size, RMS/peak, impedance, sensitivity, channels, mounting,
      compatibility — only facts from attributes, manufacturer pages opened that day, or the blog pillar). Speaker categories:
@@ -168,6 +170,37 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
   post_content: an ls-seo block written there is invisible. Check this meta first; for such pages change only Rank Math meta
   and list them in the report (found 2026-12-05: 12597 post 6975, 36106 Flip 6, 23738).
 - Long browser loops: run them in the background and store results on `window`, then poll (tool timeout 45 s).
+
+## Page health checklist (Mohammad 2026-12-09 — EVERY page the job touches, binding)
+Mohammad: «هر صفحه رو که بررسی می‌کنه و می‌خواد موارد دیگه رو انجام بده، این موارد و موارد مشابه رو در اون صفحه بررسی و رفع کنه».
+Trigger: an outside SEO audit of `/speaker/jbl-speaker/` (2026-12-09) found these; check them, and anything similar, on every
+category, tag and product page before finishing it. Fix what the allowed write paths can fix (backup first, re-read after);
+everything else goes to the log section «نیاز به تصمیم محمد» with page, problem and exact proposed fix, and into the report.
+1. **0-price / out-of-stock products in listings.** On a category/tag page, list every product shown with «0 تومان», no price or
+   «ناموجود» (all pages of the listing). Apply «Out-of-stock policy» to each one now (it counts toward the 25 quota). Price, stock,
+   hiding out-of-stock items from catalog (WooCommerce setting) → never changed by the job: list them for Mohammad.
+2. **Filter values (color and other attributes).** Read the layered-nav filters of the page. Flag duplicates and bad values: same
+   colour in two languages or cases (BLACK / مشکی, green / سبز), model names inside the value (clip 4 مشکی, شارژ 4 ارتشی,
+   اکستریم چریکی), values from another product type (کیف colours on a speaker page), meaningless values (صاف), empty terms.
+   Attribute terms are shared by variations: the job does NOT rename, merge or delete terms. Write one mapping table per attribute
+   (old term → proposed Persian standard value, products/variations using it) to `seo/attribute_cleanup.json` (append, keep
+   existing entries) and report it once per attribute.
+3. **Related / most-viewed / sidebar widgets.** If a «پربازدید», «محصولات مرتبط» or similar block shows products unrelated to the
+   page (other type or brand), out-of-stock or 0-price items: theme/widget settings are not changed by the job — log it with the
+   widget name and what it shows.
+4. **Existing text quality (description, short description, H1, Rank Math title/description).** Outside the ls-seo block too:
+   - typos and spacing errors (e.g. «حرفه ایی» → «حرفه‌ای», «مشخصاتT», stray Latin letters, doubled words, «می باشد» chains);
+   - wrong or generic technical claims (e.g. consumer PartyBox/Bluetooth speakers described as concert/stadium gear, colour counts
+     or specs that disagree with the product attributes/manufacturer page): correct from verified facts, else remove the sentence;
+   - typed prices or price ranges («از … تا … تومان») and outdated years → replace with «قیمت روز» wording;
+   - contradictions with live data (models listed as available that are out of stock, discontinued models presented as new).
+   Fix these in place with minimal edits (backup the full old text first; never rewrite or delete the old text wholesale — that
+   stays Mohammad's decision). Log every change as «قبل → بعد». Category descriptions: compare after save against the
+   corrected old text + block (same restore rule as «Write paths»).
+5. **Similar checks:** missing/duplicate H1, empty image alt texts, broken internal links (404) in the text (point them to a live
+   equivalent or unlink), links to out-of-stock products inside text blocks (swap for an in-stock sibling), noindex pages linked
+   from the text, title/description length limits.
+The log gets a «Page health» line per touched page (fixed / for Mohammad / clean).
 
 ## After the quota
 - Check every touched URL live: 200, new `<title>`, no `noindex` unless intended, table renders at 390 px.
