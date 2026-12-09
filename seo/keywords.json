@@ -1460,7 +1460,7 @@
    "phase": 2,
    "page_id": 6967,
    "url": "/power-strip/part-electric-electrical-protector/",
-   "status": "proposed",
+   "status": "queue",
    "note": "Model queries (16 A) already rank 4–9.",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1531,7 +1531,7 @@
    "phase": 2,
    "page_id": 6895,
    "url": "/power-strip/",
-   "status": "proposed",
+   "status": "queue",
    "note": "TV protector queries at position 38–49.",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1632,7 +1632,7 @@
    "phase": 2,
    "page_id": 4958,
    "url": "/speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "Big generic queries at position 40–60.",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1709,7 +1709,7 @@
    "phase": 2,
    "page_id": 4734,
    "url": "/speaker/jbl-speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "Dealer word allowed (JBL).",
    "dealer_word_allowed": true,
    "keywords": [
@@ -1768,7 +1768,7 @@
    "phase": 2,
    "page_id": 4852,
    "url": "/speaker/harman-kardon-speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1809,7 +1809,7 @@
    "phase": 2,
    "page_id": 4854,
    "url": "/speaker/sony-speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1850,8 +1850,8 @@
    "phase": 2,
    "page_id": 4430,
    "url": "/speaker/tesco-speaker/",
-   "status": "proposed",
-   "note": "«نمایندگی تسکو» 204 impressions: dealer? (ask Mohammad).",
+   "status": "queue",
+   "note": "No «نمایندگی» for Tsco (Mohammad 2026-12-09).",
    "dealer_word_allowed": false,
    "keywords": [
     {
@@ -1882,7 +1882,7 @@
      "kw": "نمایندگی اسپیکر تسکو در تهران",
      "imp": 10,
      "pos": 10.6,
-     "role": "hub"
+     "role": "skip"
     }
    ]
   },
@@ -1891,7 +1891,7 @@
    "phase": 2,
    "page_id": 5358,
    "url": "/speaker/anker-speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1932,7 +1932,7 @@
    "phase": 2,
    "page_id": 6486,
    "url": "/speaker/porodo-speaker/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -1967,7 +1967,7 @@
    "phase": 2,
    "page_id": 4491,
    "url": "/desktop-antenna/",
-   "status": "proposed",
+   "status": "queue",
    "note": "Brand queries (سیگنال، اسکای، سیماران) only if those antennas are sold.",
    "dealer_word_allowed": false,
    "keywords": [
@@ -2050,7 +2050,7 @@
    "phase": 2,
    "page_id": 4493,
    "url": "/desktop-antenna/gb-antenna/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -2085,7 +2085,7 @@
    "phase": 2,
    "page_id": 4492,
    "url": "/desktop-antenna/foroozesh-antenna/",
-   "status": "proposed",
+   "status": "queue",
    "note": "",
    "dealer_word_allowed": false,
    "keywords": [
@@ -2114,7 +2114,7 @@
    "phase": 2,
    "page_id": 7114,
    "url": "/tv-outdoor-antenna/",
-   "status": "proposed",
+   "status": "queue",
    "note": "No impressions at all yet.",
    "dealer_word_allowed": false,
    "keywords": [

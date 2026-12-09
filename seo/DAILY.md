@@ -40,11 +40,19 @@ Mark each `status: done <date>` (or why it was skipped) and mention it in the lo
 - Clarion: dealer for Android monitors, dash cams and rear-view cameras only (still drafts on 1405-09-14). The scheduled
   task's prompt does not list Clarion among the «نمایندگی» brands yet: write no «نمایندگی» for Clarion until it does.
 
-## Daily quota (in this order; stop early rather than rush)
-A. **1 category** from `queue.categories` (status todo).
-B. **4 in-stock brand products** from `queue.products`.
-C. **25 out-of-stock products** from `queue.out_of_stock`.
+## Daily quota (Mohammad 2026-12-09: 2 category texts a day, and everything else must still get done)
+Work in THIS order so nothing starves; if time runs short, stop at the end of a step and leave the rest pending (never rush):
+1. Priority items dated today or earlier (not `extra`), JBL/Infinity first.
+2. **Category text #1** (pillar or complete, «Category content (pillar)»), with its keyword-map meta.
+3. **4 in-stock brand products** from `queue.products`.
+4. **25 out-of-stock products** from `queue.out_of_stock`.
+5. **Category text #2.**
+6. Up to 2 `keyword-pass` items (meta only) whose category text is not scheduled in the next 7 days; otherwise they are merged
+   into that category's text day (one write, one backup).
+7. `extra` priority items, then the recurring ones (blog-sync, clarion-watch).
 D. Pending one-off items in `seo/2026-11-16/` (12 titles) on the first run that finds WordPress logged in.
+Category texts come from the order in «Category content (pillar)»; `queue.categories` items (old template) are done as text
+days in that order too. Content placement below the products is fine (Mohammad 2026-12-09).
 
 ### A. Category template (product_cat)
 - Rank Math title ≤ 60: `خرید {نوع} {برند} اصل | نمایندگی {برند} در لاله استور` (shorten if needed; keep
@@ -92,7 +100,7 @@ Never delete or redirect a product. Never change stock status, price or the prod
 
 ## Keyword map (Mohammad approved 1405-09-18 / 2026-12-09 — binding)
 `seo/keywords.json` (built by `seo/build_keywords.py`) lists, per category page, the approved keywords: `main` (one per page),
-`sub` (خرید/قیمت/English-brand variants), `post`/`hub` (belong to an article or the dealer tag page: link to it, do not target),
+`sub` (خرید/قیمت/English-brand variants), `post`/`hub`/`product` (belong to an article, the dealer tag page or a product: link to it, do not target; `skip` = never use),
 and for speaker categories `size_keywords` (round sizes 4″/10 cm, 5″/13 cm, 6″/16 cm, 6.5″/16.5 cm in inch/اینچی/سانت/سانتی/سانتیمتر forms).
 Keywords go into Rank Math meta of categories (title, description, focus keywords). Category TEXT is handled by the
 «Category content (pillar)» section below, only where the audit says it is missing, short, weak or incomplete.
@@ -106,7 +114,8 @@ Keywords go into Rank Math meta of categories (title, description, focus keyword
 - `keyword-pass` priority items: pages already done before the map; update ONLY Rank Math title/description/focus per the rules
   above (no description/text change). Up to 2 per day, after the day's category, JBL/Infinity first; they do not reduce the
   product/out-of-stock quota.
-- Groups with `status: "proposed"` (phase 2) are NOT applied until Mohammad approves them (then status → new/queue).
+- Phase 2 approved 2026-12-09. Tsco: NO «نمایندگی» (Mohammad). Brand antenna keywords (سیگنال، اسکای، سیماران) are used only if
+  the store has a published product of that brand (check live); otherwise skip them.
 - Next phases (lists built with Mohammad first, then added here): phase 2 Part Electric, power protectors, Bluetooth speakers,
   desktop antenna, outdoor antenna; phase 3 every other category.
 
@@ -115,7 +124,7 @@ Audit: `seo/category_audit.json` (141 categories, 2026-12-09): `none` < 20 words
 links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the live description before writing (it may have changed).
 - `none` / `short` / `weak` → write a strong pillar text for that category. `review` → read it fully, keep what is correct, and
   COMPLETE what is missing (keywords of the map, in-stock table, links, FAQ, outdated/out-of-stock models removed from lists).
-- Content quota: **1 category text per day** (it is the day's category item A). Order: phase-1 groups of `seo/keywords.json`
+- Content quota: **2 category texts per day** (steps 2 and 5 of «Daily quota»). Order: phase-1 groups of `seo/keywords.json`
   (JBL/Infinity → Kenwood/Carozeria → generic main categories 3077, 3110, 3059, 3127, 3134, 3098 → the rest of phase 1), then
   phase 2 once approved, then phase 3 (all other categories, by 90-day GSC impressions, highest first). Empty categories
   (0 published products) are skipped.
@@ -139,8 +148,8 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
 - Write path + safety: term form save, then re-read and compare (see «Write paths»). If HTML structure is stripped that day,
   restore the old text at once and retry with a REST-safe version: paragraphs separated by blank lines (wpautop), H2/H3 as
   `<strong>` lines, links as `<a>`, no table (list the models as linked lines). Log which version was used.
-- Mobile check at 390 px: products must still appear within the first two screens; if the description pushes them further,
-  say so in the report (the theme's «category description position» is Mohammad's setting, never changed by the job).
+- Mobile check at 390 px: page not wider than the viewport, tables scroll inside their wrapper. Text below the products is fine
+  (Mohammad 2026-12-09); the theme setting is never changed by the job.
 - Backup the full old description to `seo/backup/<date>/term-<id>.json` before writing. Log words before → after.
 
 ## Write paths (learned 2026-12-03 — binding)
