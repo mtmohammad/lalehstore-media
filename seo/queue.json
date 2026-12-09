@@ -55,7 +55,7 @@
    "name": "ساب ووفر اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "sub",
-   "status": "todo"
+   "status": "partial 2026-12-09: Rank Math title/description/focus applied; ls-seo block NOT added (wp-admin term form mangled the HTML with the 2026-12-09 login → reverted the same minute via REST to the original text). Retry the block when term saves keep HTML."
   },
   {
    "id": 3080,
@@ -173,7 +173,7 @@
    "url": "https://lalehstore.com/infinity-primus-693m/",
    "name": "باند اینفینیتی Primus 693M سایز 6 در 9 3Way",
    "imp60": 42,
-   "status": "todo"
+   "status": "done 2026-12-09"
   },
   {
    "id": 57023,
@@ -208,7 +208,7 @@
    "url": "https://lalehstore.com/carozeria-crx-616/",
    "name": "باند گرد کاروزریا CRX-616 سایز 16 سانت 3Way",
    "imp60": 34,
-   "status": "todo"
+   "status": "done 2026-12-09"
   },
   {
    "id": 57031,
@@ -271,7 +271,7 @@
    "url": "https://lalehstore.com/jbl-club-6520/",
    "name": "باند جی بی ال Club 6520 سایز 16 سانت",
    "imp60": 24,
-   "status": "todo"
+   "status": "done 2026-12-09"
   },
   {
    "id": 56344,
@@ -285,7 +285,7 @@
    "url": "https://lalehstore.com/کامپوننت-جی-بی-ال-609/",
    "name": "کامپوننت جی بی ال 609 | JBL GTO609C سایز 16 سانت",
    "imp60": 24,
-   "status": "todo"
+   "status": "done 2026-12-09"
   },
   {
    "id": 57028,
@@ -1703,7 +1703,7 @@
    "imp60": 2,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 3 imp: replacement block)"
   },
   {
    "id": 46484,
@@ -1718,7 +1718,7 @@
    "imp60": 2,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 7 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 46456,
@@ -1733,7 +1733,7 @@
    "imp60": 2,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 29 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 50914,
@@ -1746,7 +1746,7 @@
    "imp60": 1,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 12 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 39823,
@@ -1759,7 +1759,7 @@
    "imp60": 1,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 6 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 39622,
@@ -1772,7 +1772,7 @@
    "imp60": 1,
    "clk60": 0,
    "bucket": "review",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 3 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 56151,
@@ -1784,7 +1784,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "skipped 2026-12-09 (published 2026-09-29, < 6 months)"
   },
   {
    "id": 53539,
@@ -1797,7 +1797,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 20 imp: replacement block)"
   },
   {
    "id": 53499,
@@ -1810,7 +1810,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 31 imp: specs title + replacement block)"
   },
   {
    "id": 49096,
@@ -1823,7 +1823,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 37 imp: specs title + replacement block)"
   },
   {
    "id": 48225,
@@ -1836,7 +1836,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 47 imp: specs title, no in-stock replacement)"
   },
   {
    "id": 48217,
@@ -1849,7 +1849,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 35 imp: specs title, no in-stock replacement)"
   },
   {
    "id": 45155,
@@ -1862,7 +1862,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 4 imp: replacement block)"
   },
   {
    "id": 43031,
@@ -1875,7 +1875,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (0 imp/12m → noindex,follow)"
   },
   {
    "id": 42995,
@@ -1888,7 +1888,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 198 imp: specs title + replacement block)"
   },
   {
    "id": 42822,
@@ -1901,7 +1901,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 51 imp: specs title + replacement block)"
   },
   {
    "id": 42186,
@@ -1914,7 +1914,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 13 imp: replacement block)"
   },
   {
    "id": 42157,
@@ -1927,7 +1927,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 2 imp: replacement block)"
   },
   {
    "id": 42122,
@@ -1943,7 +1943,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 30 imp: specs title, no in-stock replacement)"
   },
   {
    "id": 42109,
@@ -1959,7 +1959,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 32 imp: specs title, no in-stock replacement)"
   },
   {
    "id": 42065,
@@ -1975,7 +1975,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 218 imp: specs title, no in-stock replacement)"
   },
   {
    "id": 42024,
@@ -1991,7 +1991,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 2 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 42013,
@@ -2007,7 +2007,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 8 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 41999,
@@ -2023,7 +2023,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 14 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 41977,
@@ -2039,7 +2039,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-09 (keep 4 imp: no in-stock replacement, nothing changed)"
   },
   {
    "id": 41964,
@@ -7904,13 +7904,14 @@
    "slug": "d-link-modem",
    "url": "https://lalehstore.com/modem/d-link-modem/",
    "note": "D-Link modem category CTR fix: 3,167 impressions, position 9.3, CTR 1.1% (GSC 3 months to 2026-12-02 (export 2026-12-04)); queries «مودم دی لینک» (383 imp, pos 12.6), «قیمت مودم دی لینک» (72 imp, pos 6.5, 0 clicks). Rank Math title/description only (look up the term id by slug; objectType term). Title starts «مودم دی لینک», description with «قیمت روز» and the warranty text as on in-stock product pages. No category-description change. Does not count toward the car-audio category quota.",
-   "status": "done 2026-12-06 (term 7023, Rank Math title/description/focus)"
+   "status": "done 2026-12-09: 7022 and 7021 Rank Math title/description/focus"
   },
   {
    "date": "2026-12-07",
    "task": "category",
    "id": 3113,
-   "note": "Infinity subwoofer category moved up (126 impressions, position 8.4; GSC 3 months to 2026-12-02 (export 2026-12-04))."
+   "note": "Infinity subwoofer category moved up (126 impressions, position 8.4; GSC 3 months to 2026-12-02 (export 2026-12-04)).",
+   "status": "partial 2026-12-09: Rank Math title/description/focus applied; ls-seo block NOT added (wp-admin term form mangled the HTML with the 2026-12-09 login → reverted the same minute via REST to the original text). Retry the block when term saves keep HTML."
   },
   {
    "date": "2026-12-08",
@@ -7962,7 +7963,8 @@
     13783,
     56485,
     56740
-   ]
+   ],
+   "status": "done 2026-12-09 (all 4 in stock: 56555, 13783, 56485, 56740)"
   },
   {
    "date": "2026-12-08",
@@ -8058,7 +8060,8 @@
     "https://lalehstore.com/modem/tp-link-modem/",
     "https://lalehstore.com/modem/"
    ],
-   "note": "Modem categories: TP-Link 407 imp pos 29.3 CTR 0.7%; /modem/ 209 imp pos 29.2 (GSC 3 months to 2026-12-02); queries «قیمت مودم» 210 imp pos 12.7, «مودم vdsl» 137 pos 8.9, «خرید مودم» 120 pos 15.3, «مودم تی پی لینک» 80 pos 36.8. Rank Math title/description + focus keyword only (look up term ids by slug). Titles start «مودم تی پی لینک» / «خرید مودم». Extra item, does not count toward the car-audio quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric)."
+   "note": "Modem categories: TP-Link 407 imp pos 29.3 CTR 0.7%; /modem/ 209 imp pos 29.2 (GSC 3 months to 2026-12-02); queries «قیمت مودم» 210 imp pos 12.7, «مودم vdsl» 137 pos 8.9, «خرید مودم» 120 pos 15.3, «مودم تی پی لینک» 80 pos 36.8. Rank Math title/description + focus keyword only (look up term ids by slug). Titles start «مودم تی پی لینک» / «خرید مودم». Extra item, does not count toward the car-audio quota. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric).",
+   "status": "done 2026-12-09: 7022 and 7021 Rank Math title/description/focus"
   },
   {
    "date": "2026-12-08",
@@ -8115,12 +8118,14 @@
   {
    "date": "2026-12-07",
    "task": "filter-urls",
-   "note": "WoodMart/Woo filter URLs are indexed, e.g. /برچسب-محصولات/نمایندگی-جی-بی-ال-تهران/?filter_brand=جی-بی-ال&stock_status=instock&filter_color=live500-black (20 imp, GSC 3 months). STEP 1: open 2–3 such URLs live and read <link rel=canonical> and meta robots. If the canonical already points to the clean URL without parameters → change nothing, only log it (Google drops them by itself). STEP 2 only if the canonical keeps the parameters or is missing: Rank Math → General Settings → Edit robots.txt: save a backup of the current text to seo/backup/<date>/robots.txt, then append exactly these lines under the existing «User-agent: *» group, keeping everything else byte-for-byte: «Disallow: /*?filter_», «Disallow: /*&filter_», «Disallow: /*?stock_status=», «Disallow: /*&stock_status=». Then open https://lalehstore.com/robots.txt and check the lines are there and that no normal product/category/tag URL (without ?) matches any rule. Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report."
+   "note": "WoodMart/Woo filter URLs are indexed, e.g. /برچسب-محصولات/نمایندگی-جی-بی-ال-تهران/?filter_brand=جی-بی-ال&stock_status=instock&filter_color=live500-black (20 imp, GSC 3 months). STEP 1: open 2–3 such URLs live and read <link rel=canonical> and meta robots. If the canonical already points to the clean URL without parameters → change nothing, only log it (Google drops them by itself). STEP 2 only if the canonical keeps the parameters or is missing: Rank Math → General Settings → Edit robots.txt: save a backup of the current text to seo/backup/<date>/robots.txt, then append exactly these lines under the existing «User-agent: *» group, keeping everything else byte-for-byte: «Disallow: /*?filter_», «Disallow: /*&filter_», «Disallow: /*?stock_status=», «Disallow: /*&stock_status=». Then open https://lalehstore.com/robots.txt and check the lines are there and that no normal product/category/tag URL (without ?) matches any rule. Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report.",
+   "status": "done 2026-12-09: STEP 1 only — filter URLs (tag /نمایندگی-جی-بی-ال-تهران/?filter_brand…, /car-speaker/?filter_brand=jbl, /car-subwoofer/?stock_status=instock) all have a clean canonical without parameters → nothing changed (robots.txt untouched)"
   },
   {
    "date": "2026-12-07",
    "task": "duplicate-path",
-   "note": "Kenwood digital receiver category is indexed at two paths: /car-digital-receiver/kenwood-digital-receiver/ (10 imp, pos 19.7) and /محصولات/car-digital-receiver/kenwood-digital-receiver/ (7 imp, pos 9.7). STEP 1: open both live. If the /محصولات/… URL already 301s to the other, or returns 404, change nothing and log it. STEP 2 only if it returns 200: Rank Math → Redirections → add ONE 301 redirect, source /محصولات/car-digital-receiver/kenwood-digital-receiver/ (exact match) → https://lalehstore.com/car-digital-receiver/kenwood-digital-receiver/. If the /محصولات/ prefix serves OTHER category pages too (check 1–2 others), do NOT add a pattern redirect; only report it to Mohammad. Verify the redirect live (301, one hop). Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report."
+   "note": "Kenwood digital receiver category is indexed at two paths: /car-digital-receiver/kenwood-digital-receiver/ (10 imp, pos 19.7) and /محصولات/car-digital-receiver/kenwood-digital-receiver/ (7 imp, pos 9.7). STEP 1: open both live. If the /محصولات/… URL already 301s to the other, or returns 404, change nothing and log it. STEP 2 only if it returns 200: Rank Math → Redirections → add ONE 301 redirect, source /محصولات/car-digital-receiver/kenwood-digital-receiver/ (exact match) → https://lalehstore.com/car-digital-receiver/kenwood-digital-receiver/. If the /محصولات/ prefix serves OTHER category pages too (check 1–2 others), do NOT add a pattern redirect; only report it to Mohammad. Verify the redirect live (301, one hop). Mohammad 2026-12-04 (chat) asked Claude to do these two himself; the scheduled-task prompt has a matching one-off exception. Back up before, verify live after, log and report.",
+   "status": "done 2026-12-09: STEP 1 only — /محصولات/car-digital-receiver/kenwood-digital-receiver/ already has a Rank Math redirect to /car-digital-receiver/kenwood-digital-receiver/ (admin debug page shows it; visitors redirected). /محصولات/car-speaker/ too → nothing added"
   },
   {
    "date": "2026-12-14",
@@ -8195,7 +8200,8 @@
    "date": "2026-12-06",
    "task": "clarion-watch",
    "recurring": true,
-   "note": "EVERY RUN (Mohammad 2026-12-05): Clarion Android monitors, dash cams and rear-view cameras are DRAFTS; Lalehstore is the Clarion dealer for these three types only. Check (wc/v3 products search «کلاریون» and «clarion», status publish). Until some are published and in stock: do nothing. When they are: apply the in-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», no «خرید» spam), and if ≥3 are published give their category the category template (look it up by slug; if none exists, report it — never create categories). «نمایندگی کلاریون» only for these three types and only once the scheduled task's prompt allows it (it currently lists JBL, Infinity, Kenwood, Carozeria only) — until then write no «نمایندگی» for Clarion. Report the first time Clarion products appear. Never mark done."
+   "note": "EVERY RUN (Mohammad 2026-12-05): Clarion Android monitors, dash cams and rear-view cameras are DRAFTS; Lalehstore is the Clarion dealer for these three types only. Check (wc/v3 products search «کلاریون» and «clarion», status publish). Until some are published and in stock: do nothing. When they are: apply the in-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», no «خرید» spam), and if ≥3 are published give their category the category template (look it up by slug; if none exists, report it — never create categories). «نمایندگی کلاریون» only for these three types and only once the scheduled task's prompt allows it (it currently lists JBL, Infinity, Kenwood, Carozeria only) — until then write no «نمایندگی» for Clarion. Report the first time Clarion products appear. Never mark done.",
+   "progress": "2026-12-09: 11 Clarion products now published and in stock (57465 done 12-06; 57466-57468, 57503 monitors; 57469-57472 dash cams; 57504 rear camera) → queued as priority item clarion-products (2026-12-10, 4/day, extra) + category template once category ids are looked up."
   },
   {
    "date": "2027-01-03",
@@ -8220,13 +8226,32 @@
     "https://lalehstore.com/ضبط-پایونیر-2950/",
     "https://lalehstore.com/ضبط-پایونیر-9650bt/"
    ],
-   "note": "JBL/Infinity item (Mohammad 2026-12-05): pass the authority of the high-impression Pioneer/Booster pages (GSC 3 months to 2026-12-05: 6975 17,194 imp; 4250 7,695; 1950 5,640; 1053 5,002; 306 3,446; 7750 1,829; 4750 2,250; 6986 1,620; 2050 1,463; 6990 1,266; 2950 1,112; 9650bt 1,102) to the JBL/Infinity categories. 2 pages per day, in this order, until done. Never change their Rank Math title/description and never noindex them. Head-unit pages: add (inside the existing ls-seo block, or a new one at the END of the description) a short section «باند و ساب مناسب برای این پخش» = 1 sentence + links to the JBL and Infinity speaker, component and subwoofer CATEGORIES (anchor = category keyword, e.g. «باند جی بی ال», «ساب ووفر اینفینیتی») + 2 in-stock JBL/Infinity products whose high sensitivity suits a head unit without amp (sensitivity from attributes only). Speaker/sub pages (6975, 6986, 6990, 306): the replacement block already exists → add one line linking the JBL and Infinity CATEGORY of the same type. Elementor pages (check `_elementor_edit_mode`, e.g. 6975 = post 12597): do not write post_content; list them in the report for Mohammad. Facts only from attributes; no claim that a model is «compatible» beyond what the specs show."
+   "note": "JBL/Infinity item (Mohammad 2026-12-05): pass the authority of the high-impression Pioneer/Booster pages (GSC 3 months to 2026-12-05: 6975 17,194 imp; 4250 7,695; 1950 5,640; 1053 5,002; 306 3,446; 7750 1,829; 4750 2,250; 6986 1,620; 2050 1,463; 6990 1,266; 2950 1,112; 9650bt 1,102) to the JBL/Infinity categories. 2 pages per day, in this order, until done. Never change their Rank Math title/description and never noindex them. Head-unit pages: add (inside the existing ls-seo block, or a new one at the END of the description) a short section «باند و ساب مناسب برای این پخش» = 1 sentence + links to the JBL and Infinity speaker, component and subwoofer CATEGORIES (anchor = category keyword, e.g. «باند جی بی ال», «ساب ووفر اینفینیتی») + 2 in-stock JBL/Infinity products whose high sensitivity suits a head unit without amp (sensitivity from attributes only). Speaker/sub pages (6975, 6986, 6990, 306): the replacement block already exists → add one line linking the JBL and Infinity CATEGORY of the same type. Elementor pages (check `_elementor_edit_mode`, e.g. 6975 = post 12597): do not write post_content; list them in the report for Mohammad. Facts only from attributes; no claim that a model is «compatible» beyond what the specs show.",
+   "progress": "2026-12-09: 4250-bt (15448) and 1950 (11782) done; 6975 = Elementor (post 12597) skipped → report. Next: 1053, 306"
   },
   {
    "date": "2026-12-14",
    "task": "faq-backfill",
    "per_day": 4,
    "note": "JBL/Infinity item (Mohammad 2026-12-05): add 2–3 FAQ to the ls-seo block of every JBL/Infinity product already done (status done in queue.products, oldest first), 4 per day until done; new products get it from template B. Questions = that page's real GSC queries with ≥ 5 impressions in 90 days phrased as questions («… چند وات RMS است؟», «… چند اهم است؟», «… ساخت کجاست؟», «… بدون آمپ کار می‌کند؟», «… مناسب کدام ماشین است؟»); answers 1–2 sentences only from the product's attributes / the manufacturer page you opened; no question without a verifiable answer. Markup: <h3> per question + <p>, inside the ls-seo block. Example that works: post /jbl-1000-subwoofer-rms/ ranks 5.6 with CTR 5.7% by answering «چند وات RMS»."
+  },
+  {
+   "date": "2026-12-10",
+   "task": "clarion-products",
+   "per_day": 4,
+   "extra": true,
+   "ids": [
+    57466,
+    57467,
+    57468,
+    57503,
+    57469,
+    57470,
+    57471,
+    57472,
+    57504
+   ],
+   "note": "Clarion products published & in stock (found 2026-12-09). In-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», spec block from attributes only, no «نمایندگی» for Clarion until the scheduled task prompt allows it). 4 per day after the JBL/Infinity work. When done: look up the Clarion category (monitor / dash cam) by slug and give it the category template; never create categories."
   }
  ]
 }

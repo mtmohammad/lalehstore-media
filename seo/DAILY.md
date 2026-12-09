@@ -96,6 +96,10 @@ Never delete or redirect a product. Never change stock status, price or the prod
 - Category description: the wp-admin term form (GET `term.php?taxonomy=product_cat&tag_ID=<id>`, take `#edittag` FormData,
   replace `description`, delete `rank_math_term_metabox_nonce`, POST to `edit-tags.php`). The REST term save strips
   table/h2/p. Rank Math term meta: `rankmath/v1/updateMeta` with `objectType: "term"`.
+- (2026-12-09) With the login active that day (user laleh_admin_store), the term form save ran kses on SLASHED data: every href became
+  `"//host/...""`, styles/table/h2/p stripped — for the old text too. REST `wp/v2/product_cat` also strips table/h2/p. So after EVERY term
+  save re-read the description and compare it with old+block; if it differs, restore the old text at once (REST `wp/v2/product_cat/<id>`
+  `{description: old}` keeps a/strong byte-exact except attribute order) and skip the block. Product content writes were byte-exact.
 - Table wrapper: `overflow:auto` (kses removes `overflow-x`); the theme clips the page, so without it wide tables are cut.
 - Elementor pages (product/post meta `_elementor_edit_mode` = `builder`, visible in wc/v3 `meta_data`) do NOT render
   post_content: an ls-seo block written there is invisible. Check this meta first; for such pages change only Rank Math meta
