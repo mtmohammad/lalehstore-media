@@ -96,7 +96,7 @@
    "brand": "generic",
    "type": "amp",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 3110,
@@ -105,7 +105,7 @@
    "brand": "generic",
    "type": "sub",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 3077,
@@ -114,7 +114,7 @@
    "brand": "generic",
    "type": "speaker",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 3127,
@@ -123,7 +123,7 @@
    "brand": "generic",
    "type": "component",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 3134,
@@ -132,7 +132,7 @@
    "brand": "generic",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 7315,
@@ -141,7 +141,7 @@
    "brand": "jbl",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 7312,
@@ -150,7 +150,7 @@
    "brand": "clarion",
    "type": "monitor",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 7269,
@@ -159,7 +159,7 @@
    "brand": "generic",
    "type": "dashcam",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 7313,
@@ -168,7 +168,7 @@
    "brand": "clarion",
    "type": "dashcam",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   },
   {
    "id": 7316,
@@ -177,7 +177,7 @@
    "brand": "generic",
    "type": "camera",
    "status": "todo",
-   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Same template; generic/Clarion: no «نمایندگی»; table = in-stock models with the spec columns that exist for this type."
+   "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Rank Math meta ONLY (title/description/focus), no text block (Mohammad 2026-12-09). Generic/Clarion: no «نمایندگی»."
   }
  ],
  "products": [
@@ -8350,37 +8350,37 @@
    "date": "2026-12-10",
    "task": "keyword-pass",
    "id": 3118,
-   "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   },
   {
    "date": "2026-12-10",
    "task": "keyword-pass",
    "id": 3082,
-   "note": "Keyword map pass (Mohammad 2026-12-09): JBL speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): JBL speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   },
   {
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3080,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   },
   {
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3113,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: retry the ls-seo block (term-save check) and apply the map. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: apply the map to Rank Math meta only. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3087,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3086,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (+round/oval + sizes). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Meta only, no text change (Mohammad 2026-12-09)."
   }
  ]
 }
