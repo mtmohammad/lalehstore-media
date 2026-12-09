@@ -22,6 +22,7 @@
  "groups": [
   {
    "group": "ساب ووفر جی بی ال",
+   "phase": 1,
    "page_id": 3118,
    "url": "/car-subwoofer/sub-woofer-jbl/",
    "status": "done",
@@ -86,6 +87,7 @@
   },
   {
    "group": "باند و بلندگو جی بی ال",
+   "phase": 1,
    "page_id": 3082,
    "url": "/car-speaker/jbl-car-speaker/",
    "status": "done",
@@ -222,6 +224,7 @@
   },
   {
    "group": "کامپوننت جی بی ال",
+   "phase": 1,
    "page_id": 3130,
    "url": "/component/jbl-component/",
    "status": "queue",
@@ -262,6 +265,7 @@
   },
   {
    "group": "آمپ جی بی ال",
+   "phase": 1,
    "page_id": 3067,
    "url": "/amplifier/amplifier-jbl/",
    "status": "queue",
@@ -314,6 +318,7 @@
   },
   {
    "group": "ساب ووفر اینفینیتی",
+   "phase": 1,
    "page_id": 3113,
    "url": "/car-subwoofer/sub-woofer-infinity/",
    "status": "partial",
@@ -360,6 +365,7 @@
   },
   {
    "group": "باند و بلندگو اینفینیتی",
+   "phase": 1,
    "page_id": 3080,
    "url": "/car-speaker/infinity-car-speakers/",
    "status": "done",
@@ -466,6 +472,7 @@
   },
   {
    "group": "کامپوننت اینفینیتی",
+   "phase": 1,
    "page_id": 3128,
    "url": "/component/infinity-component/",
    "status": "queue",
@@ -500,6 +507,7 @@
   },
   {
    "group": "آمپ اینفینیتی",
+   "phase": 1,
    "page_id": 3062,
    "url": "/amplifier/amplifier-infinity/",
    "status": "queue",
@@ -540,6 +548,7 @@
   },
   {
    "group": "باند کنوود",
+   "phase": 1,
    "page_id": 3087,
    "url": "/car-speaker/kenwood-car-speaker/",
    "status": "done",
@@ -640,6 +649,7 @@
   },
   {
    "group": "ساب ووفر کنوود",
+   "phase": 1,
    "page_id": 3122,
    "url": "/car-subwoofer/sub-woofer-kenwood/",
    "status": "queue",
@@ -674,6 +684,7 @@
   },
   {
    "group": "کامپوننت کنوود",
+   "phase": 1,
    "page_id": 3131,
    "url": "/component/kenwood-component/",
    "status": "queue",
@@ -702,6 +713,7 @@
   },
   {
    "group": "آمپ کنوود",
+   "phase": 1,
    "page_id": 3072,
    "url": "/amplifier/kenwood-amplifier/",
    "status": "queue",
@@ -742,6 +754,7 @@
   },
   {
    "group": "پخش کنوود",
+   "phase": 1,
    "page_id": 3107,
    "url": "/car-cd-player/kenwood-headunit/",
    "status": "queue",
@@ -782,6 +795,7 @@
   },
   {
    "group": "باند کاروزریا",
+   "phase": 1,
    "page_id": 3086,
    "url": "/car-speaker/car-speaker-carozeria/",
    "status": "done",
@@ -876,6 +890,7 @@
   },
   {
    "group": "آمپ، بدون برند",
+   "phase": 1,
    "page_id": 3059,
    "url": "/amplifier/",
    "status": "new",
@@ -940,6 +955,7 @@
   },
   {
    "group": "ساب ووفر، بدون برند",
+   "phase": 1,
    "page_id": 3110,
    "url": "/car-subwoofer/",
    "status": "new",
@@ -974,6 +990,7 @@
   },
   {
    "group": "باند و بلندگو، بدون برند",
+   "phase": 1,
    "page_id": 3077,
    "url": "/car-speaker/",
    "status": "new",
@@ -1070,6 +1087,7 @@
   },
   {
    "group": "کامپوننت، بدون برند",
+   "phase": 1,
    "page_id": 3127,
    "url": "/component/",
    "status": "new",
@@ -1104,6 +1122,7 @@
   },
   {
    "group": "مانیتور ماشین و مانیتور اندروید",
+   "phase": 1,
    "page_id": 3134,
    "url": "/car-monitor/",
    "status": "new",
@@ -1156,6 +1175,7 @@
   },
   {
    "group": "مانیتور اندروید کلاریون",
+   "phase": 1,
    "page_id": 7312,
    "url": "/car-monitor/clarion-car-monitor/",
    "status": "new",
@@ -1196,6 +1216,7 @@
   },
   {
    "group": "مانیتور اندروید جی بی ال",
+   "phase": 1,
    "page_id": 7315,
    "url": "/car-monitor/jbl-car-monitor/",
    "status": "new",
@@ -1236,6 +1257,7 @@
   },
   {
    "group": "دوربین ثبت وقایع",
+   "phase": 1,
    "page_id": 7269,
    "url": "/dash-camera/",
    "status": "new",
@@ -1276,6 +1298,7 @@
   },
   {
    "group": "دوربین ثبت وقایع کلاریون",
+   "phase": 1,
    "page_id": 7313,
    "url": "/dash-camera/clarion-dash-camera/",
    "status": "new",
@@ -1304,6 +1327,7 @@
   },
   {
    "group": "دوربین دنده عقب",
+   "phase": 1,
    "page_id": 7316,
    "url": "/car-monitor/car-monitor-camera/",
    "status": "new",
@@ -1344,6 +1368,7 @@
   },
   {
    "group": "میکروفون یقه‌ای و بویا",
+   "phase": 1,
    "page_id": 6915,
    "url": "/collar-microphone/boya-collar-microphones/",
    "status": "queue",
@@ -1427,6 +1452,707 @@
      "imp": 237,
      "pos": 68.2,
      "role": "post"
+    }
+   ]
+  },
+  {
+   "group": "محافظ برق پارت الکتریک",
+   "phase": 2,
+   "page_id": 6967,
+   "url": "/power-strip/part-electric-electrical-protector/",
+   "status": "proposed",
+   "note": "Model queries (16 A) already rank 4–9.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "محافظ برق پارت الکتریک",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "محافظ برق پارت الکتریک 16 آمپر",
+     "imp": 379,
+     "pos": 8.2,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ 16 آمپر پارت",
+     "imp": 78,
+     "pos": 4.2,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ برق 16 آمپر پارت الکتریک سیم دار",
+     "imp": 77,
+     "pos": 9.4,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید محافظ برق پارت الکتریک",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت محافظ برق پارت الکتریک",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ پکیج پارت الکتریک",
+     "imp": 4,
+     "pos": 25.2,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ کولر گازی پارت",
+     "imp": 4,
+     "pos": 1,
+     "role": "sub"
+    },
+    {
+     "kw": "دوشاخه صنعتی پارت",
+     "imp": 220,
+     "pos": 7.0,
+     "role": "product"
+    },
+    {
+     "kw": "قیمت دوشاخه صنعتی پارت",
+     "imp": 49,
+     "pos": 9.3,
+     "role": "product"
+    }
+   ]
+  },
+  {
+   "group": "چند راهی و محافظ ولتاژ",
+   "phase": 2,
+   "page_id": 6895,
+   "url": "/power-strip/",
+   "status": "proposed",
+   "note": "TV protector queries at position 38–49.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "محافظ برق",
+     "imp": 1,
+     "pos": 19,
+     "role": "main"
+    },
+    {
+     "kw": "محافظ ولتاژ",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "چند راهی برق",
+     "imp": 1,
+     "pos": 59,
+     "role": "sub"
+    },
+    {
+     "kw": "چند راهی برق و محافظ برق",
+     "imp": 11,
+     "pos": 44.4,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید محافظ برق",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت محافظ برق",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ برق تلویزیون",
+     "imp": 47,
+     "pos": 48.4,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید محافظ برق تلویزیون",
+     "imp": 44,
+     "pos": 49.4,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت محافظ برق تلویزیون",
+     "imp": 39,
+     "pos": 37.8,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ برق یخچال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ کولر گازی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ برق 16 آمپر",
+     "imp": 21,
+     "pos": 9.1,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ 16 آمپر",
+     "imp": 23,
+     "pos": 9.3,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ برق سه فاز صنعتی",
+     "imp": 95,
+     "pos": 16.0,
+     "role": "sub"
+    },
+    {
+     "kw": "محافظ ولتاژ jiuji",
+     "imp": 38,
+     "pos": 8.2,
+     "role": "product"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر بلوتوثی",
+   "phase": 2,
+   "page_id": 4958,
+   "url": "/speaker/",
+   "status": "proposed",
+   "note": "Big generic queries at position 40–60.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر بلوتوثی",
+     "imp": 117,
+     "pos": 41.2,
+     "role": "main"
+    },
+    {
+     "kw": "اسپیکر",
+     "imp": 536,
+     "pos": 52.0,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید اسپیکر",
+     "imp": 193,
+     "pos": 62.4,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید اسپیکر بلوتوثی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر بلوتوثی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر خانگی",
+     "imp": 254,
+     "pos": 56.4,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر بلوتوثی خانگی",
+     "imp": 59,
+     "pos": 28,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر قابل حمل",
+     "imp": 22,
+     "pos": 65.5,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر بلوتوثی قابل حمل",
+     "imp": 9,
+     "pos": 13,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر شیشه ای",
+     "imp": 74,
+     "pos": 18.8,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر ایستاده",
+     "imp": 67,
+     "pos": 17.2,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر جی بی ال",
+   "phase": 2,
+   "page_id": 4734,
+   "url": "/speaker/jbl-speaker/",
+   "status": "proposed",
+   "note": "Dealer word allowed (JBL).",
+   "dealer_word_allowed": true,
+   "keywords": [
+    {
+     "kw": "اسپیکر جی بی ال",
+     "imp": 190,
+     "pos": 48.3,
+     "role": "main"
+    },
+    {
+     "kw": "خرید اسپیکر جی بی ال",
+     "imp": 367,
+     "pos": 23.3,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر jbl",
+     "imp": 258,
+     "pos": 50.7,
+     "role": "sub"
+    },
+    {
+     "kw": "jbl اسپیکر",
+     "imp": 141,
+     "pos": 64.9,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر جی بی ال اصل",
+     "imp": 99,
+     "pos": 25.6,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر جی بی ال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر جی بی ال کوچک",
+     "imp": 38,
+     "pos": 26.5,
+     "role": "sub"
+    },
+    {
+     "kw": "نمایندگی اسپیکر جی بی ال",
+     "imp": 147,
+     "pos": 6.1,
+     "role": "hub"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر هارمن کاردن",
+   "phase": 2,
+   "page_id": 4852,
+   "url": "/speaker/harman-kardon-speaker/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر هارمن کاردن",
+     "imp": 6,
+     "pos": 29.3,
+     "role": "main"
+    },
+    {
+     "kw": "قیمت اسپیکر هارمن کاردن",
+     "imp": 4,
+     "pos": 21,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید اسپیکر هارمن کاردن",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر harman kardon",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر هارمن کاردن ساخت کجاست",
+     "imp": 54,
+     "pos": 2.6,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر سونی",
+   "phase": 2,
+   "page_id": 4854,
+   "url": "/speaker/sony-speaker/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر سونی",
+     "imp": 1,
+     "pos": 50,
+     "role": "main"
+    },
+    {
+     "kw": "خرید اسپیکر سونی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر سونی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر sony",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر سونی xp500",
+     "imp": 132,
+     "pos": 54.2,
+     "role": "product"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر تسکو",
+   "phase": 2,
+   "page_id": 4430,
+   "url": "/speaker/tesco-speaker/",
+   "status": "proposed",
+   "note": "«نمایندگی تسکو» 204 impressions: dealer? (ask Mohammad).",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر تسکو",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "خرید اسپیکر تسکو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر تسکو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر tsco",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "نمایندگی اسپیکر تسکو در تهران",
+     "imp": 10,
+     "pos": 10.6,
+     "role": "hub"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر انکر",
+   "phase": 2,
+   "page_id": 5358,
+   "url": "/speaker/anker-speaker/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر انکر",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "اسپیکر anker",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید اسپیکر انکر",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر انکر",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "اسپیکر ساندکور",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "اسپیکر پرودو",
+   "phase": 2,
+   "page_id": 6486,
+   "url": "/speaker/porodo-speaker/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "اسپیکر پرودو",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "اسپیکر porodo",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت اسپیکر پرودو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید اسپیکر پرودو",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آنتن رومیزی",
+   "phase": 2,
+   "page_id": 4491,
+   "url": "/desktop-antenna/",
+   "status": "proposed",
+   "note": "Brand queries (سیگنال، اسکای، سیماران) only if those antennas are sold.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "آنتن رومیزی",
+     "imp": 110,
+     "pos": 40.1,
+     "role": "main"
+    },
+    {
+     "kw": "خرید آنتن رومیزی",
+     "imp": 17,
+     "pos": 24.6,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آنتن رومیزی",
+     "imp": 9,
+     "pos": 11.6,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن رومیزی دیجیتال",
+     "imp": 7,
+     "pos": 10.3,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن رومیزی تلویزیون",
+     "imp": 6,
+     "pos": 13.5,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آنتن رومیزی تلویزیون",
+     "imp": 5,
+     "pos": 18.2,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن دیجیتال",
+     "imp": 22,
+     "pos": 33.7,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن تلویزیون",
+     "imp": 29,
+     "pos": 59.6,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت بهترین و قویترین آنتن رومیزی",
+     "imp": 37,
+     "pos": 33.6,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن رومیزی سیگنال",
+     "imp": 87,
+     "pos": 3.1,
+     "role": "product"
+    },
+    {
+     "kw": "آنتن رومیزی اسکای",
+     "imp": 54,
+     "pos": 7.6,
+     "role": "product"
+    },
+    {
+     "kw": "آنتن رومیزی سیماران",
+     "imp": 28,
+     "pos": 10.2,
+     "role": "product"
+    }
+   ]
+  },
+  {
+   "group": "آنتن رومیزی جنرال (GB)",
+   "phase": 2,
+   "page_id": 4493,
+   "url": "/desktop-antenna/gb-antenna/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "آنتن رومیزی جنرال",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "آنتن رومیزی gb",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن جنرال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آنتن رومیزی جنرال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آنتن رومیزی فروزش",
+   "phase": 2,
+   "page_id": 4492,
+   "url": "/desktop-antenna/foroozesh-antenna/",
+   "status": "proposed",
+   "note": "",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "آنتن رومیزی فروزش",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "آنتن فروزش",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آنتن فروزش",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    }
+   ]
+  },
+  {
+   "group": "آنتن هوایی تلویزیون",
+   "phase": 2,
+   "page_id": 7114,
+   "url": "/tv-outdoor-antenna/",
+   "status": "proposed",
+   "note": "No impressions at all yet.",
+   "dealer_word_allowed": false,
+   "keywords": [
+    {
+     "kw": "آنتن هوایی",
+     "imp": null,
+     "pos": null,
+     "role": "main"
+    },
+    {
+     "kw": "آنتن هوایی تلویزیون",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن هوایی دیجیتال",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "خرید آنتن هوایی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "قیمت آنتن هوایی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
+    },
+    {
+     "kw": "آنتن پشت بامی",
+     "imp": null,
+     "pos": null,
+     "role": "sub"
     }
    ]
   }

@@ -106,6 +106,7 @@ Category text (ls-seo block / description) is NOT rewritten or extended for keyw
 - `keyword-pass` priority items: pages already done before the map; update ONLY Rank Math title/description/focus per the rules
   above (no description/text change). Up to 2 per day, after the day's category, JBL/Infinity first; they do not reduce the
   product/out-of-stock quota.
+- Groups with `status: "proposed"` (phase 2) are NOT applied until Mohammad approves them (then status → new/queue).
 - Next phases (lists built with Mohammad first, then added here): phase 2 Part Electric, power protectors, Bluetooth speakers,
   desktop antenna, outdoor antenna; phase 3 every other category.
 
