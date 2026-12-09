@@ -35,3 +35,5 @@ body{{width:1200px;height:720px;background:#fff}}
 <div class="w">{cards}</div><div class="foot">LALEHSTORE.COM</div></body></html>"""
 jobs["infinity-alpha-primus-reference-subwoofer"]=(1200,720,html)
 render(jobs,OUT)
+# 2026-12-09 fix: site photos of Reference 123WSL and Club WS1200 have stair-stepped alpha edges;
+# cutouts ref123wsl/clubws1200 rebuilt with a smooth elliptical mask (bbox of the alpha, inset 4 px, 4x supersampled).
