@@ -238,12 +238,13 @@
     56617
    ],
    "images": {
-    "jbl-stage-vs-club-subwoofer-cover": 58820,
-    "jbl-stage-122-vs-club-ws1200-specs": 58821,
-    "club-ws1200-a704-bridge-system": 58822,
-    "infinity-alpha-primus-reference-subwoofer": 58823
+    "jbl-stage-vs-club-subwoofer-cover-v2": 58826,
+    "jbl-stage-122-vs-club-ws1200-specs-v2": 58827,
+    "club-ws1200-a704-bridge-system-v2": 58828,
+    "infinity-alpha-primus-reference-subwoofer-v2": 58829
    },
-   "note": "calendar date 1405-09-17 (Tue run fired a day late). WordPress logged in. Container could not reach lalehstore.com; product photos fetched via the desktop VM into shop-mcp/_blog08_tmp (temp copies left there, deletion not allowed), images/content fetched in-page from repo commit 9906212. Link added to pillar «مقالات مرتبط». Stage 102 and Alpha 121W named without link (link cap)."
+   "note": "calendar date 1405-09-17 (Tue run fired a day late). WordPress logged in. Container could not reach lalehstore.com; product photos fetched via the desktop VM into shop-mcp/_blog08_tmp (temp copies left there, deletion not allowed), images/content fetched in-page from repo commit 9906212. Link added to pillar «مقالات مرتبط». Stage 102 and Alpha 121W named without link (link cap).",
+   "revised": "2026-12-09 (Mohammad): Reference 123WSL and Club WS1200 cutouts had jagged edges from the site photos' stair-stepped alpha; rebuilt with a smooth elliptical mask, 4 images re-uploaded as -v2 and swapped in. Unused media 58820-58823 left in library."
   }
  ]
 }
