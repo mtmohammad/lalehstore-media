@@ -15,7 +15,7 @@ Spec JSON:
  "style": "poster" | "versus" | "night" | "cover" | "spot",
  # cover (APPROVED 2026-12-03 «پکیج امنه»): reel cover; headline, headline2 (yellow box), badge, big {v,k},
  #        brandline; 1 product, or 2 products for a comparison (VS badge, big hidden)
- # spot  (APPROVED 2026-12-03): story; headline, sub, big {v,k}, 3 specs, slot (question-sticker hint), cta, warranty
+ # spot  (APPROVED 2026-12-03): story; headline, sub, big {v,k}, 3 specs, cta, warranty (no slot box since 2026-12-09)
  "tag": "",               # optional small pill; leave empty (Mohammad 2026-11-15: no «از ریل امشب»)
  "headline": "بلندتر با وات کمتر",          # short, Persian, max ~4 words
  "sub": "باند بیضی 6 در 9 سه راهه",
@@ -280,7 +280,7 @@ def cover(sp, P):
 # ---------------------------------------------------------------- spot (story, 2026-12-03)
 def spot(sp, P):
     """Sales story: big product on a bright stage (top), ink panel (bottom) with Lalezar headline,
-    3 spec chips, an EMPTY slot for Instagram's question/poll sticker, and the DM-keyword CTA."""
+    3 spec chips and the DM-keyword CTA. No question-sticker box (removed by Mohammad 2026-12-09)."""
     p = P[0]
     big = sp["big"]
     chips = "".join(
@@ -296,7 +296,7 @@ def spot(sp, P):
 <img src="{p}" class="abs" style="left:190px;top:270px;width:700px;height:700px;object-fit:contain;filter:drop-shadow(0 40px 40px rgba(20,18,43,.35))">
 <div class="abs" style="right:50px;top:300px;transform:rotate(8deg);background:var(--grad);border-radius:50%;width:250px;height:250px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 20px 40px rgba(155,111,224,.5);border:6px solid #fff">
-  <div style="font-family:M;font-size:{44 if len(big["v"]) > 4 else (54 if len(big["v"]) == 4 else 72)}px;line-height:1;direction:ltr">{html.escape(big["v"])}</div>
+  <div style="font-family:M;font-size:{36 if len(big["v"]) > 5 else (44 if len(big["v"]) > 4 else (54 if len(big["v"]) == 4 else 72))}px;line-height:1;direction:ltr">{html.escape(big["v"])}</div>
   <div style="font-weight:900;font-size:26px;margin-top:8px">{t(big["k"])}</div></div>
 <div class="abs" style="left:0;right:0;top:980px;bottom:0;background:var(--navy);border-radius:70px 70px 0 0;box-shadow:0 -20px 50px rgba(20,18,43,.25)"></div>
 <div class="abs" style="top:1020px;left:50px;right:50px;text-align:center;color:#fff">
@@ -304,10 +304,8 @@ def spot(sp, P):
   <div style="font-family:L;font-size:104px;line-height:1.1">{t(sp["headline"])}</div>
   <div style="font-weight:500;font-size:32px;color:#b9bfe0;margin-top:2px">{t(sp["sub"])}</div></div>
 <div class="abs" style="top:1330px;left:50px;right:50px;display:flex;gap:16px;direction:rtl">{chips}</div>
-<div class="abs" style="top:1490px;left:120px;right:120px;height:170px;border:3px dashed rgba(255,255,255,.35);border-radius:34px;
-  display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.55);font-weight:700;font-size:28px">{t(sp.get("slot", "جای استیکر سؤال"))}</div>
-<div class="abs" style="top:1700px;left:0;right:0;display:flex;justify-content:center"><span class="cta" style="font-size:34px;padding:18px 44px"><b>{t(sp["cta"])}</b></span></div>
-<div class="abs" style="top:1790px;left:0;right:0;text-align:center;color:#b9bfe0;font-weight:700;font-size:26px">✅ {t(sp["warranty"])}</div>
+<div class="abs" style="top:1540px;left:0;right:0;display:flex;justify-content:center"><span class="cta" style="font-size:38px;padding:20px 50px"><b>{t(sp["cta"])}</b></span></div>
+<div class="abs" style="top:1650px;left:0;right:0;text-align:center;color:#b9bfe0;font-weight:700;font-size:28px">✅ {t(sp["warranty"])}</div>
 """
 
 
