@@ -40,19 +40,32 @@ Mark each `status: done <date>` (or why it was skipped) and mention it in the lo
 - Clarion: dealer for Android monitors, dash cams and rear-view cameras only (still drafts on 1405-09-14). The scheduled
   task's prompt does not list Clarion among the «نمایندگی» brands yet: write no «نمایندگی» for Clarion until it does.
 
-## Daily quota (Mohammad 2026-12-09: 2 category texts a day, and everything else must still get done)
-Work in THIS order so nothing starves; if time runs short, stop at the end of a step and leave the rest pending (never rush):
-1. Priority items dated today or earlier (not `extra`), JBL/Infinity first.
-2. **Category text #1** (pillar or complete, «Category content (pillar)»), with its keyword-map meta.
-3. **4 in-stock brand products** from `queue.products`.
-4. **25 out-of-stock products** from `queue.out_of_stock`.
-5. **Category text #2.**
-6. Up to 2 `keyword-pass` items (meta only) whose category text is not scheduled in the next 7 days; otherwise they are merged
+## Daily quota (Mohammad 2026-12-10: QUALITY FIRST — less per day, done right; the plan may take longer)
+Work in THIS order. Every page passes the «Quality gate» below before it counts as done; if time runs short, stop at the end of
+a step and leave the rest pending (never rush, never skip the gate):
+1. Priority items dated today or earlier (not `extra`): **at most 2**, JBL/Infinity first.
+2. **1 category text** (pillar or complete, «Category content (pillar)»), with its keyword-map meta.
+3. **2 in-stock brand products** from `queue.products`.
+4. **10 out-of-stock products** from `queue.out_of_stock`.
+5. Up to 2 `keyword-pass` items (meta only) whose category text is not scheduled in the next 7 days; otherwise they are merged
    into that category's text day (one write, one backup).
-7. `extra` priority items, then the recurring ones (blog-sync, clarion-watch).
+6. Only if steps 1–5 are done AND passed the gate: `extra` priority items, then the recurring ones (blog-sync, clarion-watch).
 D. Pending one-off items in `seo/2026-11-16/` (12 titles) on the first run that finds WordPress logged in.
 Category texts come from the order in «Category content (pillar)»; `queue.categories` items (old template) are done as text
 days in that order too. Content placement below the products is fine (Mohammad 2026-12-09).
+
+### Quality gate (Mohammad 2026-12-10 — every touched page, binding)
+After writing, re-read the SAVED page (live HTML + the stored description) from top to bottom, as a reader would, and fix
+before moving on:
+- **No duplicated sections**: one intro, one model list/table, one buying guide, one FAQ (no question asked twice, also not in
+  other words), one related-links list. Count headings and questions; any repeat = merge.
+- Every number matches the product's own attributes / manufacturer page; models listed are published and in stock; warranty text
+  exactly as on the product pages; no typed prices; dealer word rule respected.
+- Every link opens (200, not a redirect to an unrelated page, not noindex, not an out-of-stock product); anchors not repeated.
+- Keywords natural (each form at most twice); Persian spacing/typos clean; the text reads as one piece, not two texts glued.
+- Mobile 390 px: no page overflow; lists/tables readable.
+Log the gate result per page («Quality gate: OK» or what was fixed). A page that cannot pass is restored from its backup and left
+for the next run with the reason in the log.
 
 ### A. Category template (product_cat)
 - Rank Math title ≤ 60: `خرید {نوع} {برند} اصل | نمایندگی {برند} در لاله استور` (shorten if needed; keep
@@ -80,7 +93,9 @@ days in that order too. Content placement below the products is fine (Mohammad 2
   impressions for that page in Search Console, else «{نوع} {برند} {مدل}».
 - Description (PUT `/wp-json/wc/v3/products/<id>` `{description}`): add the ls-seo block at the TOP: a spec table
   from the product attributes (only attributes that exist), one «مناسب برای» sentence derived from the specs, and
-  links: its category (anchor = category keyword), the blog pillar, 1–2 in-stock siblings. Keep the rest as is.
+  links: its category (anchor = category keyword), the blog pillar, 1–2 in-stock siblings. Keep the rest as is, BUT do not
+  repeat what the old text already has (Mohammad 2026-12-10): if the old content already has a spec table, FAQ or links section,
+  leave that part out of the block (or add only the missing rows/questions to the existing one with a minimal in-place edit).
 - Every image `alt` = product name (POST `/wp-json/wp/v2/media/<id>` `{alt_text}`), only if empty.
 - JBL/Infinity products (1405-09-14): the ls-seo block also gets 2–3 FAQ (<h3> question + <p> answer) built from that
   page's real GSC queries (≥ 5 impressions / 90 days), answered only from attributes or the manufacturer page.
@@ -124,7 +139,7 @@ Audit: `seo/category_audit.json` (141 categories, 2026-12-09): `none` < 20 words
 links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the live description before writing (it may have changed).
 - `none` / `short` / `weak` → write a strong pillar text for that category. `review` → read it fully, keep what is correct, and
   COMPLETE what is missing (keywords of the map, in-stock table, links, FAQ, outdated/out-of-stock models removed from lists).
-- Content quota: **2 category texts per day** (steps 2 and 5 of «Daily quota»). Order: phase-1 groups of `seo/keywords.json`
+- Content quota: **1 category text per day** (step 2 of «Daily quota»). Order: phase-1 groups of `seo/keywords.json`
   (JBL/Infinity → Kenwood/Carozeria → generic main categories 3077, 3110, 3059, 3127, 3134, 3098 → the rest of phase 1), then
   phase 2 once approved, then phase 3 (all other categories, by 90-day GSC impressions, highest first). Empty categories
   (0 published products) are skipped.
@@ -132,10 +147,13 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
   results with WebFetch: note their length, headings and the questions they answer. Our text covers at least the same
   topics and is not shorter than their median (cap 1,500 words). If search/fetch is unavailable, use the length targets below.
 - Length: brand categories 500–900 words; main/generic categories (3077, 3110, 3059, 3127, 3134, 3098, 4958, 6895, 4491) 900–1,500.
-- Structure (inside `<!-- ls-seo:start -->…<!-- ls-seo:end -->`, the rest of the description kept byte-for-byte; when the old
-  text is boilerplate or wrong, it is NOT deleted: Mohammad decides; mention it in the report):
-  0. Old text outside the block: fix it per «Page health checklist» item 4 (typos, wrong/generic claims, typed prices);
-     only a full rewrite or deletion of the old text is still Mohammad's call.
+- **ONE merged text (Mohammad 2026-12-10, replaces the old «append the block, keep the old text byte-for-byte» rule):** when the
+  category already has text (old text and/or an earlier ls-seo block), back up the FULL description, then write ONE text that
+  keeps every correct fact, link and question of the old text, drops what is duplicated, wrong or outdated, and follows the
+  structure below. The whole description becomes `<!-- ls-seo:start -->…<!-- ls-seo:end -->`. Images, embeds or scripts in the old
+  text are kept (moved into the merged text). Log what was kept, merged and dropped from the old text.
+  Done on 2026-12-10 for 3130 (JBL component) and 3113 (Infinity sub), which had two intros/lists/FAQs after the morning run.
+- Structure:
   1. H2 = `main`; 60–90 word intro using the «خرید …» and «قیمت …» variants once each (no prices typed).
   2. «راهنمای خرید {دسته}»: H3 sections on what matters for this type (size, RMS/peak, impedance, sensitivity, channels, mounting,
      compatibility — only facts from attributes, manufacturer pages opened that day, or the blog pillar). Speaker categories:
@@ -198,8 +216,8 @@ everything else goes to the log section «نیاز به تصمیم محمد» wi
      or specs that disagree with the product attributes/manufacturer page): correct from verified facts, else remove the sentence;
    - typed prices or price ranges («از … تا … تومان») and outdated years → replace with «قیمت روز» wording;
    - contradictions with live data (models listed as available that are out of stock, discontinued models presented as new).
-   Fix these in place with minimal edits (backup the full old text first; never rewrite or delete the old text wholesale — that
-   stays Mohammad's decision). Log every change as «قبل → بعد». Category descriptions: compare after save against the
+   Fix these in place with minimal edits (backup the full old text first). Product and tag texts are never rewritten wholesale;
+   CATEGORY texts on their text day are merged into one text per «Category content (pillar)». Log every change as «قبل → بعد». Category descriptions: compare after save against the
    corrected old text + block (same restore rule as «Write paths»).
 5. **Similar checks:** missing/duplicate H1, empty image alt texts, broken internal links (404) in the text (point them to a live
    equivalent or unlink), links to out-of-stock products inside text blocks (swap for an in-stock sibling), noindex pages linked
