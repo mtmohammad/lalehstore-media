@@ -138,7 +138,7 @@ c3130 = "\n".join([
     "<li>کامپوننت 6.5 اینچ (16.5 سانت): " + a("/jbl-stage1-62cf/", "Stage1 62CF") + "، " + a("/jbl-club-64c/", "Club 64C") + "، " + a("/jbl-club-64csq/", "Club 64CSQ") + " و "
     + a("/jbl-stadium-62cf/", "Stadium 62CF") + "؛ قطر برش ووفر Stadium 62CF در صفحه محصول 130 میلی متر و عمق نصب آن 52.9 میلی متر است.</li>"
     "</ul>",
-    P + "قطر برش و عمق جای باند درب ماشین خود را با این اعداد مقایسه کنید؛ اگر جای باند بزرگ تر است، حلقه تبدیل (رینگ) لازم می‌شود.</p>",
+    P + "قطر برش و عمق جای باند درب ماشین خود را با این اعداد مقایسه کنید؛ اگر اندازه‌ها یکی نیست، ممکن است حلقه تبدیل (رینگ) لازم شود.</p>",
     "<h3>بدون آمپ: حساسیت و مقاومت مهم تر از توان است</h3>",
     P + "خروجی رادیو پخش محدود است، پس برای کامپوننت بدون آمپ حساسیت بالا و مقاومت 3 اهم مهم تر از عدد RMS است. هر 3 دسی بل حساسیت بیشتر تقریباً یعنی برای همان بلندی صدا نصف توان لازم است "
     "و باند 3 اهم با همان ولتاژ پخش، توان بیشتری از باند 4 اهم می‌گیرد. در فهرست زیر Club 64CSQ و Stadium 62CF با 93 دسی بل و Stage3 607CF، Club 64C و GTO609C با 92 دسی بل همه 3 اهم هستند؛ "
@@ -338,6 +338,36 @@ for pid, imp, stem, reps in oos_plan:
     oos.append({"id": pid, "imp12": imp, "title": t, "reps": reps, "noindex": imp == 0,
                 "block": oos_block(reps) if reps and pid != 41718 else None})
 skipped = {"41718": "Elementor page (_elementor_edit_mode=builder): post_content not rendered -> no block possible; 1 impression"}
+
+# ======================= REST-safe versions (term saves strip h2/h3/p/ul/table today) =======================
+def rest_safe(html):
+    """Headings -> <strong> lines, paragraphs separated by blank lines (wpautop), lists -> lines, tables -> linked lines."""
+    h = html.replace("<!-- ls-seo:start -->\n", "").replace("\n<!-- ls-seo:end -->\n", "")
+    def tbl(m):
+        t = m.group(0)
+        heads = [re.sub(r"<[^>]+>", "", x) for x in re.findall(r"<th[^>]*>(.*?)</th>", t)]
+        lines = []
+        for row in re.findall(r"<tr>(.*?)</tr>", t):
+            cells = re.findall(r"<td[^>]*>(.*?)</td>", row)
+            if not cells:
+                continue
+            name = re.sub(r"(<a [^>]+>)(.*?)</a><br><bdi[^>]*>(.*?)</bdi>", r"\1\2 \3</a>", cells[0])
+            parts = [f"{heads[i]}: {re.sub(r'<[^>]+>', '', c)}" for i, c in enumerate(cells[1:], 1)]
+            lines.append("• " + name + " — " + "، ".join(parts))
+        return "\n\n" + "\n".join(lines) + "\n\n"
+    h = re.sub(r'<div class="ls-table-scroll".*?</table></div>', tbl, h, flags=re.S)
+    h = re.sub(r"<h[23]>(.*?)</h[23]>", r"\n\n<strong>\1</strong>\n\n", h)
+    h = re.sub(r"<p[^>]*>(.*?)</p>", r"\n\n\1\n\n", h, flags=re.S)
+    h = re.sub(r"<ul>(.*?)</ul>", lambda m: "\n\n" + "\n".join("• " + x for x in re.findall(r"<li>(.*?)</li>", m.group(1))) + "\n\n", h, flags=re.S)
+    h = h.replace("اعداد جدول از", "اعداد فهرست زیر از")
+    h = re.sub(r"\n{3,}", "\n\n", h).strip()
+    assert not re.search(r"<(?!/?(a|strong)\b)[^>]+>", h), re.findall(r"<(?!/?(?:a|strong)\b)[^>]+>", h)[:5]
+    return "<!-- ls-seo:start -->\n" + h + "\n<!-- ls-seo:end -->\n"
+
+
+for o in (cat3113, cat3130, hub):
+    o["block_safe"] = rest_safe(o["block"])
+
 
 for o in [cat3113, cat3130] + products:
     assert len(o["title"]) <= 60 and len(o["description"]) <= 160, (o["id"], len(o["title"]), len(o["description"]))
