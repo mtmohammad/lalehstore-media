@@ -7942,7 +7942,8 @@
     3130,
     3113
    ],
-   "note": "Rewrite 3130 (کامپوننت جی بی ال) and 3113 (ساب ووفر اینفینیتی) merged texts with real HTML via the term form + unquoted attributes: <strong> heading lines → H2/H3, bullet model lists → table (wrapper div style=overflow:auto), same wording, links and FAQs (FAQ questions as H3). Back up, re-read, Quality gate. Counts as the day's category text #1? NO: it is a priority item; still at most 2 priority items per day. Tag 3036 later (its own text day)."
+   "note": "Rewrite 3130 (کامپوننت جی بی ال) and 3113 (ساب ووفر اینفینیتی) merged texts with real HTML via the term form + unquoted attributes: <strong> heading lines → H2/H3, bullet model lists → table (wrapper div style=overflow:auto), same wording, links and FAQs (FAQ questions as H3). Back up, re-read, Quality gate. Counts as the day's category text #1? NO: it is a priority item; still at most 2 priority items per day. Tag 3036 later (its own text day).",
+   "status": "done 2026-12-10 (evening, live session): 3130 and 3113 rewritten as real HTML (H2/H3, table in overflow:auto, ul, FAQ H3) via term form + unquoted attributes, read-back byte-exact; tag 3036 ls-seo block also upgraded (H2 + ul, old text unchanged). Unlinked empty noindex cat 3126 in both."
   },
   {
    "date": "2026-12-04",
@@ -8326,8 +8327,8 @@
    "date": "2026-12-06",
    "task": "blog-sync",
    "recurring": true,
-   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active.",
-   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML"
+   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-10: #7, #8",
+   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013."
   },
   {
    "date": "2026-12-06",
