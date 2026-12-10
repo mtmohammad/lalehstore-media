@@ -1513,6 +1513,18 @@
    "interaction_question": "صندوقت جا داره؟",
    "note": "no question-sticker box on image (Mohammad 2026-12-09)",
    "stock_checked": "repo 2026-12-09"
+  },
+  {
+   "date": "2026-12-10",
+   "product": "Infinity Primus 1270",
+   "url": "https://lalehstore.com/infinity-primus-1270/",
+   "folder": "stories/2026-12-10",
+   "style": "spot",
+   "big": "91dB حساسیت",
+   "cta": "کلمه «ساب» رو دایرکت کن",
+   "interaction_question": "آمپت چند واته؟",
+   "stock_checked": "repo 2026-12-09 (seo/blocks/2026-12-09.json; site unreachable from cloud, curl 000)",
+   "note": "Thursday, no reel; product from Dec 9 published auto reel (123WSL story used Dec 9); previous 1270 story 2026-11-16 used 300W key number"
   }
  ],
  "articles_used": [
@@ -1834,6 +1846,11 @@
    "date": "2026-12-09",
    "finding": "Reels Dec 2-7: views 1149-1419, view rate 55-62%, avg watch 5-6.7s. Dec 7 (search-intent 6975) got the most comments (4) but lowest view rate 55.5%; Dec 4 comparison got most saves (9); Dec 6 audience call-out best view rate 62.1%. Account reach Dec 8 = 291 (-69% vs 7-day avg 926) because no reel was posted Dec 8 (run missed).",
    "apply": "quiz hook with both products in frame 0 + comment question in outro/first comment; keep rule frame for saves; never skip a post day"
+  },
+  {
+   "date": "2026-12-10",
+   "finding": "Last complete day Dec 8 (no reel): reach 199, -72% vs 7-day avg ~712 (Dec 2-8); Dec 9 incomplete (199/243). Reel Dec 9 (quiz hook, slim vs 1270) after ~14h: 196 views, view rate 52.1% (lowest), 5.7s avg watch, 1 comment, 0 saves. Best recent: Dec 6 audience call-out 1288 views/62.2%; Dec 4 comparison 9 saves; Dec 7 search-intent 1159 views, 5 comments, 6 saves.",
+   "apply": "quiz hook underperformed on view rate — next reel (Fri Dec 11) back to audience call-out / search-intent hook with one product big in frame 0; keep rule frame. Story today Primus 1270 with 91dB key number to push the Dec 9 reel."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2257,14 +2274,25 @@
   },
   {
    "date": "2026-12-08",
-   "account_reach": 291,
-   "views": 309,
-   "accounts_engaged": 6,
+   "account_reach": 199,
+   "views": 339,
+   "accounts_engaged": 7,
+   "followers_gained": 0,
+   "followers_lost": 2,
+   "followers": 11387,
+   "note": "followers missing; no reel on Dec 8 (run missed)",
+   "revised": "2026-12-10"
+  },
+  {
+   "date": "2026-12-09",
+   "account_reach": 199,
+   "views": 243,
+   "accounts_engaged": 5,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "followers missing; no reel on Dec 8 (run missed)"
+   "note": "followers missing; reel published 20:30"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
