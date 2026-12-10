@@ -1,0 +1,20 @@
+{
+ "id": 56554,
+ "rank_math_title": "خرید باند اینفینیتی Alpha 603 | مشخصات بلندگو 16 سانت نسل جدید",
+ "rank_math_description": "باند اینفینیتی Alpha 603؛ نسل جدید سری Alpha، بلندگو 16 سانت 2Way با 60 وات RMS، 480 وات پیک و ووفر Plus One. اصل با گارانتی صوت ایران کیش.",
+ "rank_math_focus_keyword": "باند اینفینیتی Alpha 603,بلندگو اینفینیتی مدل Alpha 603,باند اینفینیتی آلفا 603",
+ "rank_math_robots": null,
+ "description_len": 3320,
+ "description_sha256_16": "57bf7d406f3a3c1a",
+ "text_fixes": [
+  [
+   "2Way (2Way) است",
+   "دو راهه (2Way) است"
+  ],
+  [
+   "</span> و <span style=\"color: #0000ff;\"><a style=\"color: #0000ff;\" href=\"https://lalehstore.com/jbl-stage3-627/\">باند جی بی ال 627</a></span> هم سایز و هم رده این مدل هستند.",
+   "</span> هم سایز و هم رده این مدل است."
+  ]
+ ],
+ "note": "pre-change values 2026-12-10; rollback = remove the ls-seo block (and revert text_fixes)"
+}

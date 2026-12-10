@@ -818,9 +818,12 @@
    "words": 243,
    "links": 10,
    "headings": 0,
-   "ls_seo": false,
-   "class": "short",
-   "phase": 1
+   "ls_seo": true,
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-10",
+   "words_after": 1081,
+   "version": "REST-safe (no table/h2/p)"
   },
   {
    "id": 3116,
@@ -1093,9 +1096,12 @@
    "words": 308,
    "links": 11,
    "headings": 0,
-   "ls_seo": false,
-   "class": "weak",
-   "phase": 1
+   "ls_seo": true,
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-10",
+   "words_after": 1139,
+   "version": "REST-safe (no table/h2/p)"
   },
   {
    "id": 3131,

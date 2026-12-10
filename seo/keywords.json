@@ -227,8 +227,8 @@
    "phase": 1,
    "page_id": 3130,
    "url": "/component/jbl-component/",
-   "status": "queue",
-   "note": "",
+   "status": "done",
+   "note": "Text + meta 2026-12-10 (REST-safe).",
    "dealer_word_allowed": true,
    "keywords": [
     {
@@ -363,8 +363,8 @@
    "phase": 1,
    "page_id": 3113,
    "url": "/car-subwoofer/sub-woofer-infinity/",
-   "status": "partial",
-   "note": "Meta done 12-09; page block pending.",
+   "status": "done",
+   "note": "Meta done 12-09; page block pending. Text + meta 2026-12-10 (REST-safe).",
    "dealer_word_allowed": true,
    "keywords": [
     {

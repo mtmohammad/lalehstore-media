@@ -1,0 +1,12 @@
+{
+ "id": 11765,
+ "rank_math_title": "ضبط پایونیر 1053 مشخصات و قیمت خرید| Lalehstore - لاله استور",
+ "rank_math_description": "Pioneer DEH-S1053UB رادیو پخش پایونیر مدل 1053 محصول سال 2018 شرکت پایونیر میباشد. مشخصات و قیمت خرید ضبط پایونیر 1053 ...",
+ "rank_math_robots": [
+  "index"
+ ],
+ "description_len": 5328,
+ "description_sha256_16": "57aae151ab4e44fa",
+ "text_fixes": [],
+ "note": "pioneer-crosslink insert inside ls-seo block; pre-change values 2026-12-10; rollback = remove the ls-seo block (and revert text_fixes)"
+}
