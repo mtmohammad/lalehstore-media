@@ -7932,7 +7932,17 @@
   {
    "date": "2026-12-11",
    "task": "term-html-test",
-   "note": "(Mohammad 2026-12-10) HTML stripping on category saves started 2026-12-09, the day an «Anthropic» plugin was installed (now removed; TablePress was also updated that day). FIRST, before any category write: test on empty category 7240 (ساب ووفر ناکامیچی, 0 words): back up its description, save a small test via REST wp/v2/product_cat/7240 {description: \"<h2>تست</h2><p>متن</p><table><tr><td>1</td></tr></table>\"}, read back, then restore the original description and verify. If h2/p/table survive → term saves are fixed: write today's category text with real HTML (H2/H3, table in overflow:auto wrapper) and add priority items to upgrade the REST-safe texts 3130, 3113 and tag 3036 to real headings/tables (merged text kept). If stripped → keep the REST-safe format and report it. Never test on a category that has real HTML (e.g. 3118, 3082, 3080, 3086, 3087)."
+   "note": "(Mohammad 2026-12-10) HTML stripping on category saves started 2026-12-09, the day an «Anthropic» plugin was installed (now removed; TablePress was also updated that day). FIRST, before any category write: test on empty category 7240 (ساب ووفر ناکامیچی, 0 words): back up its description, save a small test via REST wp/v2/product_cat/7240 {description: \"<h2>تست</h2><p>متن</p><table><tr><td>1</td></tr></table>\"}, read back, then restore the original description and verify. If h2/p/table survive → term saves are fixed: write today's category text with real HTML (H2/H3, table in overflow:auto wrapper) and add priority items to upgrade the REST-safe texts 3130, 3113 and tag 3036 to real headings/tables (merged text kept). If stripped → keep the REST-safe format and report it. Never test on a category that has real HTML (e.g. 3118, 3082, 3080, 3086, 3087).",
+   "status": "done 2026-12-10 (live session): REST strips to a/strong; term form keeps h2/p/table but breaks quoted attributes → unquoted-attribute workaround works (see DAILY «Write paths»)."
+  },
+  {
+   "date": "2026-12-11",
+   "task": "term-html-upgrade",
+   "ids": [
+    3130,
+    3113
+   ],
+   "note": "Rewrite 3130 (کامپوننت جی بی ال) and 3113 (ساب ووفر اینفینیتی) merged texts with real HTML via the term form + unquoted attributes: <strong> heading lines → H2/H3, bullet model lists → table (wrapper div style=overflow:auto), same wording, links and FAQs (FAQ questions as H3). Back up, re-read, Quality gate. Counts as the day's category text #1? NO: it is a priority item; still at most 2 priority items per day. Tag 3036 later (its own text day)."
   },
   {
    "date": "2026-12-04",

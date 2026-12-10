@@ -174,6 +174,16 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
 - Backup the full old description to `seo/backup/<date>/term-<id>.json` before writing. Log words before → after.
 
 ## Write paths (learned 2026-12-03 — binding)
+- (2026-12-10, TESTED on empty cat 7240, restored) Term saves: REST `wp/v2/product_cat` keeps only a/strong (core `wp_filter_kses`).
+  The wp-admin term form keeps h2/h3/p/table/div, BUT every QUOTED attribute value is broken (`href="x"` → `href="//x&quot;"`, style
+  removed): the form data is slashed one time too many before kses. WORKAROUND (binding until Mohammad fixes the cause): write the
+  term-form description with UNQUOTED attribute values and no spaces inside a value — `<a href=https://lalehstore.com/x/>`,
+  `<a href=https://www.jbl.com/X.html rel=noopener target=_blank>`, `<div style=overflow:auto>`; kses re-quotes them correctly.
+  Use only attributes whose value has no space/quote/`>`; table styling without spaces in values (or none). Always re-read and
+  compare with the expected normalised HTML (attribute values quoted); restore at once on any difference.
+  Category texts saved REST-safe on 2026-12-10 (3130, 3113, tag 3036) get upgraded to real H2/H3 + table with this method.
+  WARNING for Mohammad: until the cause is fixed, clicking «به‌روزرسانی» on a category/tag edit screen in wp-admin breaks every link
+  in its description.
 - Product description: POST `/wp-json/wp/v2/product/<id>` `{content}` (keeps HTML byte-exact). Do NOT use PUT
   `/wc/v3/products/<id>` for descriptions: it runs kses and strips <script>/iframe embeds (e.g. Aparat videos).
 - Category description: the wp-admin term form (GET `term.php?taxonomy=product_cat&tag_ID=<id>`, take `#edittag` FormData,
