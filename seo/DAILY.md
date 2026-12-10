@@ -91,13 +91,14 @@ for the next run with the reason in the log.
 - Title ≤ 60: `{نام فارسی} {کد مدل} | مشخصات و قیمت روز` (+ « - نمایندگی {برند}» only if it fits).
   Description ≤ 160 with the main spec (RMS/size/ohm) and warranty. Focus keyword = the query with the most
   impressions for that page in Search Console, else «{نوع} {برند} {مدل}».
-- Description (PUT `/wp-json/wc/v3/products/<id>` `{description}`): add the ls-seo block at the TOP: a spec table
-  from the product attributes (only attributes that exist), one «مناسب برای» sentence derived from the specs, and
-  links: its category (anchor = category keyword), the blog pillar, 1–2 in-stock siblings. Keep the rest as is, BUT do not
-  repeat what the old text already has (Mohammad 2026-12-10): if the old content already has a spec table, FAQ or links section,
-  leave that part out of the block (or add only the missing rows/questions to the existing one with a minimal in-place edit).
+- Description (POST `/wp-json/wp/v2/product/<id>` `{content}`): add the ls-seo block at the END of the description
+  (Mohammad 2026-12-10: NO spec table in product text — the specs live in the WooCommerce «مشخصات» tab and he does not want
+  tables in car-audio product content). The block has: one «مناسب برای» paragraph derived from the attributes, and links: its
+  category (anchor = category keyword), the blog pillar, 1–2 in-stock siblings. Keep the rest as is, and do not repeat what the
+  old text already has (if it already has links or FAQ, add only what is missing, in place, minimally).
 - Every image `alt` = product name (POST `/wp-json/wp/v2/media/<id>` `{alt_text}`), only if empty.
-- JBL/Infinity products (1405-09-14): the ls-seo block also gets 2–3 FAQ (<h3> question + <p> answer) built from that
+- JBL/Infinity products (1405-09-14): the ls-seo block also gets 2–3 FAQ (<h3> question + <p> answer; skip any question the
+  old text already answers) built from that
   page's real GSC queries (≥ 5 impressions / 90 days), answered only from attributes or the manufacturer page.
 
 ### C. Out-of-stock policy
