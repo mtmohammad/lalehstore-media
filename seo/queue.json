@@ -7930,6 +7930,11 @@
  "drafts_note": "2026-11-16: 31 old out-of-stock drafts already 301-redirect (one 410) to successors -> left as drafts on purpose. 5 new in-stock drafts (57403-57412, created 15-16 Nov) left for Mohammad's review; 57411 has no image.",
  "priority": [
   {
+   "date": "2026-12-10",
+   "task": "product-spectable-cleanup",
+   "note": "(Mohammad 2026-12-10, approved live) Remove the spec tables our in-stock ls-seo blocks put at the TOP of product descriptions, and every FAQ question / link in those blocks that the old text already has; move what remains of the block (مناسب برای, links, non-duplicate FAQ) to the END; old text byte-for-byte; out-of-stock replacement blocks untouched. 27 ORIGINAL contents are backed up in seo/backup/2026-12-10/product-<id>-spectable.json (commit bac861b) — never overwrite them. A first attempt was stopped midway: STEP 0 compare each live raw content with its backup; if it differs and is not exactly the correct result, restore the backup and redo. Also scan all products for other in-stock ls-seo blocks with <table>. Save via POST wp/v2/product/<id> {content}, byte-exact read-back, Quality gate (no table, no repeated question/links, links 200 to in-stock pages). Counts as ONE priority item (do all 27, it is quick); log a line per product. Do it FIRST in the run."
+  },
+  {
    "date": "2026-12-11",
    "task": "term-html-test",
    "note": "(Mohammad 2026-12-10) HTML stripping on category saves started 2026-12-09, the day an «Anthropic» plugin was installed (now removed; TablePress was also updated that day). FIRST, before any category write: test on empty category 7240 (ساب ووفر ناکامیچی, 0 words): back up its description, save a small test via REST wp/v2/product_cat/7240 {description: \"<h2>تست</h2><p>متن</p><table><tr><td>1</td></tr></table>\"}, read back, then restore the original description and verify. If h2/p/table survive → term saves are fixed: write today's category text with real HTML (H2/H3, table in overflow:auto wrapper) and add priority items to upgrade the REST-safe texts 3130, 3113 and tag 3036 to real headings/tables (merged text kept). If stripped → keep the REST-safe format and report it. Never test on a category that has real HTML (e.g. 3118, 3082, 3080, 3086, 3087).",
