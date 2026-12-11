@@ -1237,7 +1237,57 @@
    "metricool_uuid": "8442745768762820887",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=8442745768762820887",
    "stock_checked": "repo 2026-12-09 (seo/blocks/2026-12-09.json in-stock Infinity subs; site unreachable from cloud)",
-   "note": "new angle vs 2026-11-10 (123WSL vs WS1200) and 2026-11-16 (1270 vs GX1200): same-brand slim vs regular"
+   "note": "new angle vs 2026-11-10 (123WSL vs WS1200) and 2026-11-16 (1270 vs GX1200): same-brand slim vs regular",
+   "metric_snapshots": [
+    {
+     "observed_at": "2026-12-11T10:50+03:30",
+     "reach": 1088,
+     "views": 1229,
+     "likes": 14,
+     "comments": 1,
+     "saved": 6,
+     "shares": 0,
+     "avg_watch_s": 6.674,
+     "view_rate": 63.6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio/speakers 16cm",
+   "topic": "باند ۱۶ سانت درب: کنوود KFC-S1666 (90dB، 30W RMS، 2Way، از 40Hz) در برابر کاروزریا CRX-616 (70W RMS، 89dB، 3Way)؛ قانون: بدون آمپ = حساسیت بالاتر، با آمپ = RMS بالاتر",
+   "hook": "همه میگن باند پرواته بگیر / ولی ماشینت آمپ داره؟",
+   "hook_type": "contrarian",
+   "products": [
+    "Kenwood KFC-S1666",
+    "Carozzeria CRX-616"
+   ],
+   "sources": [
+    "https://lalehstore.com/باند-کنوود-1666/",
+    "https://lalehstore.com/carozeria-crx-616/",
+    "seo/blocks/2026-12-05.json",
+    "seo/blocks/2026-12-09.json"
+   ],
+   "facts_from": "repo SEO blocks built from product pages (Dec 5 / Dec 9); lalehstore.com unreachable from cloud (curl 000 twice, WebFetch permission withdrawn, no browser tools)",
+   "style": "studio-modern",
+   "cover": "creative-cover (single-speaker cut-outs a1/b1.png)",
+   "music": "Motive (Instrumental) — Giulio Cercato (IG audio 1579921342191993); video bed internal house seed1211",
+   "folder": "posts/2026-12-11-kenwood1666-vs-crx616",
+   "video": "reel.mp4",
+   "goal": "views+saves+comments+sales",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "comment_q": "ماشینت آمپ داره؟ کامنت کن: آره یا نه",
+   "time": "20:30",
+   "status": "scheduled",
+   "metricool_id": 463525791,
+   "metricool_uuid": "-7379134411767463847",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-7379134411767463847",
+   "stock_checked": "repo 2026-12-09/2026-12-10 (SEO blocks list both as in-stock)",
+   "stock_note": "site unreachable 2026-12-11; Mohammad asked to double-check stock of both",
+   "warranty": "کنوود: 18 ماه ضمانت نت الکترونیک | کاروزریا: 12 ماه گارانتی",
+   "note": "1666 last used 2026-11-07 (size angle), CRX-616 2026-11-08 edu carousel — both >30 days, new angle (amp vs no amp)"
   }
  ],
  "stories": [
@@ -1525,6 +1575,18 @@
    "interaction_question": "آمپت چند واته؟",
    "stock_checked": "repo 2026-12-09 (seo/blocks/2026-12-09.json; site unreachable from cloud, curl 000)",
    "note": "Thursday, no reel; product from Dec 9 published auto reel (123WSL story used Dec 9); previous 1270 story 2026-11-16 used 300W key number"
+  },
+  {
+   "date": "2026-12-11",
+   "product": "Kenwood KFC-S1666",
+   "url": "https://lalehstore.com/باند-کنوود-1666/",
+   "folder": "stories/2026-12-11",
+   "style": "spot",
+   "big": "90dB حساسیت",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "interaction_question": "پخشت آمپ داره؟",
+   "stock_checked": "repo 2026-12-10",
+   "note": "product of today's reel; rule frame 'بدون آمپ = حساسیت بالاتر'"
   }
  ],
  "articles_used": [
@@ -1662,6 +1724,18 @@
   {
    "idea": "کوییز: کدوم باند حساسیت بیشتری داره؟ دو باند ۱۶ سانت موجود، جواب در step اول (hook quiz)",
    "note": "added 2026-12-09"
+  },
+  {
+   "idea": "باند ۱۳ سانت برای جای کوچک درب: کنوود 1366 (89dB) یا یک ۱۳ سانت موجود دیگر؛ قانون: سایز جای نصب + بدون آمپ = حساسیت",
+   "note": "added 2026-12-11"
+  },
+  {
+   "idea": "باند ۱۶ با آمپ: کاروزریا CRX-616 (70W RMS) یا کنوود 1676EX (60W RMS)؟ فقط بعد از 2027-01-10 و تأیید موجودی",
+   "products": [
+    "Carozzeria CRX-616",
+    "Kenwood KFC-S1676EX"
+   ],
+   "note": "added 2026-12-11"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1851,6 +1925,11 @@
    "date": "2026-12-10",
    "finding": "Last complete day Dec 8 (no reel): reach 199, -72% vs 7-day avg ~712 (Dec 2-8); Dec 9 incomplete (199/243). Reel Dec 9 (quiz hook, slim vs 1270) after ~14h: 196 views, view rate 52.1% (lowest), 5.7s avg watch, 1 comment, 0 saves. Best recent: Dec 6 audience call-out 1288 views/62.2%; Dec 4 comparison 9 saves; Dec 7 search-intent 1159 views, 5 comments, 6 saves.",
    "apply": "quiz hook underperformed on view rate — next reel (Fri Dec 11) back to audience call-out / search-intent hook with one product big in frame 0; keep rule frame. Story today Primus 1270 with 91dB key number to push the Dec 9 reel."
+  },
+  {
+   "date": "2026-12-11",
+   "finding": "Last complete day Dec 9 (reel day): reach 746 (≈+3% vs 7-day avg 728 Dec 2-8), views 518, engaged 12, +2/-3, 11384 followers. Dec 10 (Thursday, no reel) 429 reach, incomplete. Dec 9 quiz reel recovered after ~38h: 1229 views, 63.6% view rate (best of recent), 6.7s avg watch, 6 saves, 1 comment — earlier 'quiz underperformed' judgement was premature (14h data). Last 4 reels all 1165-1313 views; comments still ≤1 except Dec 7 search-intent (5).",
+   "apply": "judge reels only after ≥36h; today contrarian hook + both products in frame 0 + rule frame; comment question yes/no ('آره یا نه') in outro, caption and first comment; tip: answer comments in first hour and pin the question comment."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2274,25 +2353,36 @@
   },
   {
    "date": "2026-12-08",
-   "account_reach": 199,
+   "account_reach": 312,
    "views": 339,
    "accounts_engaged": 7,
    "followers_gained": 0,
    "followers_lost": 2,
    "followers": 11387,
    "note": "followers missing; no reel on Dec 8 (run missed)",
-   "revised": "2026-12-10"
+   "revised": "2026-12-11"
   },
   {
    "date": "2026-12-09",
-   "account_reach": 199,
-   "views": 243,
-   "accounts_engaged": 5,
+   "account_reach": 746,
+   "views": 518,
+   "accounts_engaged": 12,
+   "followers_gained": 2,
+   "followers_lost": 3,
+   "followers": 11384,
+   "note": "followers missing; reel published 20:30",
+   "revised": "2026-12-11"
+  },
+  {
+   "date": "2026-12-10",
+   "account_reach": 429,
+   "views": 518,
+   "accounts_engaged": 12,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "followers missing; reel published 20:30"
+   "note": "views/engaged identical to Dec 9, followers missing; Thursday, no reel"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2503,6 +2593,24 @@
    "type": "quiz / guess-the-spec",
    "template": "کدوم X فقط/بیشتر Y داره؟ حدس بزن، بعد ببین",
    "example": "کدوم ساب ۱۲ اینچ کم‌عمقه؟"
+  },
+  {
+   "type": "contrarian",
+   "template": "«همه میگن [باور رایج]؛ ولی [شرط خریدار]؟»",
+   "example": "همه میگن باند پرواته بگیر / ولی ماشینت آمپ داره؟",
+   "note": "added 2026-12-11 (opus.pro hook formulas)"
+  },
+  {
+   "type": "curiosity gap",
+   "template": "«چیزی که کسی درباره [X] نمیگه» + جواب در step آخر",
+   "example": "چیزی که روی جعبه باند نمی‌بینی",
+   "note": "added 2026-12-11"
+  },
+  {
+   "type": "cold open (result first)",
+   "template": "نتیجه/عدد اصلی در فریم 0، بعد توضیح",
+   "example": "90dB بدون آمپ؛ این یعنی چی؟",
+   "note": "added 2026-12-11"
   }
  ],
  "hook_bank_sources": [
@@ -2531,7 +2639,8 @@
   "https://www.opus.pro/blog/instagram-reels-hook-formulas",
   "https://www.upgrow.com/blog/reels-hook-formulas-stop-scroll (read 2026-12-07: must-watch-for, stop-if, right-way)",
   "https://tlinky.com/3-second-hook/ (2026-12-07)",
-  "https://typito.com/blog/quiz-reels-trend-report-boost-engagement/"
+  "https://typito.com/blog/quiz-reels-trend-report-boost-engagement/",
+  "https://www.opus.pro/blog/instagram-reels-hook-formulas"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
  "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories. | 2026-12-09 Mohammad: «باکس استوری برای سوال هم حذف کن»: spot style has NO question-sticker box any more (slot key ignored); give the question text only in the message caption.",
