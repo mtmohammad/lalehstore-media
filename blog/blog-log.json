@@ -245,6 +245,33 @@
    },
    "note": "calendar date 1405-09-17 (Tue run fired a day late). WordPress logged in. Container could not reach lalehstore.com; product photos fetched via the desktop VM into shop-mcp/_blog08_tmp (temp copies left there, deletion not allowed), images/content fetched in-page from repo commit 9906212. Link added to pillar «مقالات مرتبط». Stage 102 and Alpha 121W named without link (link cap).",
    "revised": "2026-12-09 (Mohammad): Reference 123WSL and Club WS1200 cutouts had jagged edges from the site photos' stair-stepped alpha; rebuilt with a smooth elliptical mask, 4 images re-uploaded as -v2 and swapped in. Unused media 58820-58823 left in library."
+  },
+  {
+   "number": 9,
+   "title": "تفاوت سری Club و Stage جی بی ال و Alpha و Reference اینفینیتی",
+   "type": "cluster",
+   "pillar": "باند",
+   "pillar_post_id": 58360,
+   "post_id": 58894,
+   "url": "https://lalehstore.com/jbl-club-vs-stage-speaker/",
+   "date": "2026-12-12",
+   "jalali": "1405-09-21",
+   "focus_keyword": "تفاوت club و stage جی بی ال",
+   "words": 1849,
+   "products_linked": [
+    57452,
+    56485,
+    56345,
+    56553,
+    57458
+   ],
+   "images": {
+    "jbl-club-vs-stage-speaker-cover": 58890,
+    "jbl-infinity-speaker-series-club-stage-alpha-reference": 58891,
+    "jbl-club-64sq-vs-stage2-634-specs": 58892,
+    "club-64sq-ref-9633ix-a704-system": 58893
+   },
+   "note": "run fired by hand on schedule day; WordPress was logged out at start, Mohammad logged in during the run. Search Console MCP timed out. Container could not reach lalehstore.com; photos fetched via desktop VM into shop-mcp/_blog09_tmp (temp copies left, deletion not allowed). harmanaudio support HTML pages return 403 from Iran, so linked only official PDFs. Link added to pillar «مقالات مرتبط»."
   }
  ]
 }
