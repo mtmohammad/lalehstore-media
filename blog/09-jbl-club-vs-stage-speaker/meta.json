@@ -1,0 +1,34 @@
+{
+ "number": 9,
+ "status": "ready",
+ "type": "cluster",
+ "pillar": "باند",
+ "pillar_post_id": 58360,
+ "title": "تفاوت سری Club و Stage جی بی ال و Alpha و Reference اینفینیتی",
+ "slug": "jbl-club-vs-stage-speaker",
+ "focus_keyword": "تفاوت club و stage جی بی ال",
+ "rank_math_title": "تفاوت Club و Stage جی بی ال؛ مقایسه با Alpha و Reference",
+ "rank_math_description": "تفاوت club و stage جی بی ال در مقاومت، تیوتر و ووفر، به همراه سری Alpha و Reference اینفینیتی؛ جدول مشخصات رسمی و انتخاب برای پخش یا آمپ.",
+ "excerpt": "Stage1 و Stage2 جی بی ال باند ۴ اهم برای تعویض ساده باند فابریک هستند و Club و Stage3 باند ۳ اهم با مخروط Plus One. مقایسه با Alpha و Reference اینفینیتی بر اساس برگه‌های رسمی.",
+ "categories": [1543],
+ "featured": "jbl-club-vs-stage-speaker-cover.webp",
+ "images": {
+  "jbl-club-vs-stage-speaker-cover": "تفاوت سری Club و Stage باند جی بی ال؛ باند Club 64SQ، Stage2 634 و اینفینیتی Reference 9633ix",
+  "jbl-infinity-speaker-series-club-stage-alpha-reference": "مقایسه چهار سری باند ماشین جی بی ال Stage2 و Club با اینفینیتی Alpha و Reference؛ مقاومت، تیوتر و ووفر",
+  "jbl-club-64sq-vs-stage2-634-specs": "مقایسه مشخصات باند جی بی ال Club 64SQ و Stage2 634؛ توان RMS، مقاومت، حساسیت و پاسخ فرکانسی",
+  "club-64sq-ref-9633ix-a704-system": "چیدمان باند جی بی ال Club 64SQ در درب جلو و اینفینیتی REF 9633ix در طاقچه عقب با آمپ چهار کانال Concert A704"
+ },
+ "products_linked": [57452, 56485, 56345, 56553, 57458],
+ "named_not_linked": ["Stage3 9637 56347 (in stock)", "Stage1 9631 57457 (in stock)", "Concert A704 56617 (in stock)"],
+ "sources": [
+  "https://kh.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8bcd3937/pdfs/JBL_Club_Speaker_SpecSheet_English.pdf",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa8e23422/pdfs/JBL Club Speakers Gen 3_(SQ Models)_Specsheet_EN.pdf",
+  "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe9aac96d/pdfs/JBL_Stage1_Speakers_Spec_Sheet_English.pdf",
+  "https://vn.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5b656167/pdfs/CA_JBL_Stage 2_OM_Global_online_V2_EN.pdf",
+  "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw614e083c/pdfs/JBL_Stage3_Speakers_Spec_Sheet_English_GLOBAL(NO USA).pdf",
+  "https://ru.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1b32683b/pdfs/Infinity_Alpha_Speakers_Spec_Sheet_English.pdf",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb7a37e60/pdfs/Infinity Reference Speakers Gen4_Specsheet_EN.pdf",
+  "https://support.harmanaudio.com/gb/en/car-marine/car-speakers/car-speakers-multi-element/REFERENCE+9633IX.html",
+  "Store API / wc v3 products 57452 56485 56345 56553 57458 56347 57457 56617"
+ ]
+}
