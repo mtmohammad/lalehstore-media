@@ -424,7 +424,7 @@
    "url": "https://lalehstore.com/infinity-reference-6530cx/",
    "name": "کامپوننت اینفینیتی 6530CX سری Reference",
    "imp60": 20,
-   "status": "todo"
+   "status": "done 2026-12-13"
   },
   {
    "id": 23673,
@@ -481,6 +481,14 @@
    "name": "باند جی بی ال GX9638 بیضی 6 در 9 3Way",
    "imp60": 9,
    "status": "todo"
+  },
+  {
+   "id": 57448,
+   "url": "https://lalehstore.com/jbl-stage1-42f/",
+   "name": "باند گرد جی بی ال Stage1 42F | بلندگو گرد ۴ اینچ ۴۰ وات",
+   "imp60": null,
+   "note": "added 2026-12-13 from priority products 2026-12-09 (GSC 90 days: 25 imp)",
+   "status": "done 2026-12-13"
   }
  ],
  "out_of_stock": [
@@ -2502,7 +2510,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (26 imp/12m: replacement block; royal link → Hani 2018)"
   },
   {
    "id": 39964,
@@ -2514,7 +2522,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (21 imp/12m: no in-stock android box → nothing changed)"
   },
   {
    "id": 39926,
@@ -2526,7 +2534,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (5 imp/12m: no in-stock keyboard → nothing changed)"
   },
   {
    "id": 39848,
@@ -2538,7 +2546,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (53 imp/12m: specs title, no in-stock keyboard → no block; h5 link to OOS 39926 removed)"
   },
   {
    "id": 39746,
@@ -2551,7 +2559,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (23 imp/12m: no in-stock keyboard → nothing changed)"
   },
   {
    "id": 39726,
@@ -2564,7 +2572,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (9 imp/12m: replacement block)"
   },
   {
    "id": 39684,
@@ -2577,7 +2585,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (5 imp/12m: no in-stock keyboard → nothing changed)"
   },
   {
    "id": 39674,
@@ -2590,7 +2598,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (46 imp/12m: specs title, no in-stock keyboard → no block; iranporodo link unlinked)"
   },
   {
    "id": 39492,
@@ -2603,7 +2611,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (25 imp/12m: replacement block; Simple Translate junk + iranporodo link removed)"
   },
   {
    "id": 39424,
@@ -2616,7 +2624,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-13 (6 imp/12m: replacement block; iranporodo link unlinked)"
   },
   {
    "id": 39402,
@@ -8057,7 +8065,8 @@
    "date": "2026-12-09",
    "task": "category",
    "id": 3128,
-   "note": "Infinity component category moved up (19 impressions, position 11.4; GSC 3 months to 2026-12-02 (export 2026-12-04))."
+   "note": "Infinity component category moved up (19 impressions, position 11.4; GSC 3 months to 2026-12-02 (export 2026-12-04)).",
+   "status": "done 2026-12-13 (merged pillar text, real H2/H3 + table; Rank Math meta per keyword map)"
   },
   {
    "date": "2026-12-14",
@@ -8123,7 +8132,8 @@
    ],
    "urls": [
     "https://lalehstore.com/jbl-stage1-42f/"
-   ]
+   ],
+   "progress": "2026-12-13: /jbl-stage1-42f/ (57448) and /infinity-reference-6530cx/ (56557) done; /باند-کاروزریا-6970/ (21346) and /carozeria-crx-6986/ (56739) pending"
   },
   {
    "date": "2026-12-10",
@@ -8333,8 +8343,8 @@
    "date": "2026-12-06",
    "task": "blog-sync",
    "recurring": true,
-   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-10: #7, #8",
-   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013."
+   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-13: #7, #8, #9",
+   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround)."
   },
   {
    "date": "2026-12-06",
@@ -8411,25 +8421,29 @@
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3080,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (566 words, 22 links): meta now; text: review + complete as a «content» day item."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (566 words, 22 links): meta now; text: review + complete as a «content» day item.",
+   "status_note": "2026-12-13: not done separately — its category text comes within 7 days (order after 3128: 3072, 3062, 3067, 3118, 3082, 3080) → merged into that text day"
   },
   {
    "date": "2026-12-11",
    "task": "keyword-pass",
    "id": 3113,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: apply the map to Rank Math meta only. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: short (243 words, 10 links): meta now; the text is completed as a «content» day item (Category content section)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Infinity sub: apply the map to Rank Math meta only. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: short (243 words, 10 links): meta now; the text is completed as a «content» day item (Category content section).",
+   "status": "done 2026-12-10 (covered by the 3113 category text: meta set per keyword map)"
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3087,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (525 words, 10 links): meta now; text: review + complete as a «content» day item."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Kenwood speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (525 words, 10 links): meta now; text: review + complete as a «content» day item.",
+   "status": "done 2026-12-13"
   },
   {
    "date": "2026-12-12",
    "task": "keyword-pass",
    "id": 3086,
-   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: weak (673 words, 25 links): meta now; the text is completed as a «content» day item (Category content section)."
+   "note": "Keyword map pass (Mohammad 2026-12-09): Carozeria speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: weak (673 words, 25 links): meta now; the text is completed as a «content» day item (Category content section).",
+   "status": "done 2026-12-13 (title kept: already starts with main + «قیمت», CTR 3.8 %; description + focus updated)"
   }
  ],
  "content_order_note": "Category text order: DAILY.md «Category content (pillar)». Done categories needing text (from audit): 3086 weak, 3113 short; review+complete: 3118, 3082, 3080, 3087."

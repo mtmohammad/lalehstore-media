@@ -1,0 +1,17 @@
+{
+ "id": 39848,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "قیمت و خرید کیبورد بی سیم پرودو همراه با تاچ پد مدل PD-WKBTP | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 7136,
+ "content_sha256": "79f5f3944b7f551a81ee974116db95b4bd7455f4a86a8438bf766a108d1a2f97",
+ "changes": [
+  "Rank Math title → «مشخصات کیبورد تاچ پد پرودو PD-WKBTP (مدل قدیمی) | لاله استور» (53 imp / 12 months, no in-stock keyboard)",
+  "removed h5 «برای خرید کیبورد و ماوس بی سیم پرودو مدل PD-BTKBMCO-GY به این لینک مراجعه نمایید» + the <hr /> after it (link to out-of-stock 39926; no in-stock keyboard to swap)"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title",
+ "removed_fragment": "<h5 style=\"text-align: center;\" data-sourcepos=\"5:1-5:509\"><span style=\"color: #000000;\">برای خرید <a href=\"https://lalehstore.com/%da%a9%db%8c%d8%a8%d9%88%d8%b1%d8%af-%d9%88-%d9%85%d8%a7%d9%88%d8%b3-%d8%a8%db%8c-%d8%b3%db%8c%d9%85-%d9%be%d8%b1%d9%88%d8%af%d9%88-%d9%85%d8%af%d9%84-pd-btkbmco-gy/\" target=\"_blank\" rel=\"noopener\"><span style=\"text-decoration: underline; color: #ff0000;\"><strong>کیبورد و ماوس بی سیم پرودو مدل PD-BTKBMCO-GY</strong></span></a> به این لینک مراجعه نمایید</span></h5>\r\n\r\n<hr />\r\n\r\n",
+ "removed_fragment_note": "was directly after the banner <img …height=\"655\" />\\r\\n\\r\\n<hr />\\r\\n\\r\\n"
+}

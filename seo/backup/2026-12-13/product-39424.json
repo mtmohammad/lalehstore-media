@@ -1,0 +1,15 @@
+{
+ "id": 39424,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "مشخصات، قیمت و خرید چراغ فانوسی شارژی پرودو مدل PD-LSTRILMP | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 4139,
+ "content_sha256": "680090d7a2e4241eccdc4cfeabd5da3cd5aa3ce98fc49d7e15baba8fd346eda6",
+ "changes": [
+  "replacement block on top (39507, 54557)",
+  "unlinked «porodo» (iranporodo.com, unreachable) — word kept"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title"
+}

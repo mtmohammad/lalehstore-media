@@ -1,0 +1,22 @@
+{
+ "id": 56557,
+ "url": "https://lalehstore.com/infinity-reference-6530cx/",
+ "taken": "2026-12-13 before change",
+ "rank_math_title": "خرید کامپوننت اینفینیتی 6530CX | مشخصات Infinity Reference 6530cx",
+ "rank_math_description": "کامپوننت اینفینیتی 6530CX سری Reference؛ ست 16 سانت 2Way با 90 وات RMS، حساسیت 93dB و تیوتر قابل تنظیم. اصل با گارانتی صوت ایران کیش.",
+ "rank_math_focus_keyword": "کامپوننت اینفینیتی 6530CX,کامپوننت اینفینیتی REF-6530CX,کامپوننت اینفینیتی رفرنس 6530",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 4772,
+ "content_sha256": "45035e56160b302899c0e8227fa10ff4249d819517744da3513743eebc0a0ff8",
+ "excerpt_sha256": "c82905074c7e19595a8569d811d02674e51a016b4c923bf515fb570d1c02553d",
+ "text_fixes": [
+  "«ویژگی‌ های» → «ویژگی‌های»",
+  "banner img alt=\"\" → alt=\"کامپوننت اینفینیتی 6530CX\"",
+  "«توکار و رو کار» → «توکار و روکار»",
+  "removed the pasted «Simple Translate» browser-extension markup at the end (668 chars from \\r\\n\\r\\n<div id=\"simple-translate\" class=\"simple-translate-light-theme\"> … to the end; empty panel, moz-extension icon, blank gap)",
+  "excerpt: «یکی از پرفروش ترین کامپوننت‌های اینفینیتی در بازار ایران است؛ ست» → «از سری Reference اینفینیتی است؛ ست» (unverified sales claim)"
+ ],
+ "rollback": "remove the ls-seo block and revert text_fixes; restore Rank Math fields above"
+}

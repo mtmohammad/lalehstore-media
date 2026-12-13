@@ -1,0 +1,16 @@
+{
+ "id": 39492,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "قیمت و خرید چراغ رومیزی شارژی 2 کاره پرودو مدل PD-LS2IN1DLT | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 5681,
+ "content_sha256": "3026dcbedf5cddf5266181e91293232102d6d8c09ff3cf4584e1841740abdb27",
+ "changes": [
+  "replacement block on top (39507, 54557)",
+  "removed pasted «Simple Translate» browser-extension markup at the end (670 chars from <div id=\"simple-translate\" to the end)",
+  "unlinked «porodo» (iranporodo.com, unreachable from browser and cloud) — word kept"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title"
+}

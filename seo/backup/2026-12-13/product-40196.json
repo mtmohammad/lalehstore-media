@@ -1,0 +1,15 @@
+{
+ "id": 40196,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "خرید و قیمت آنتن روزمیزی برقی جی بی مدل plus4m طول کابل 4 متر | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 5721,
+ "content_sha256": "13c9153cbb7d54010681ba93987d43a82ec077c2b4f866a22276d263dcaaa7bc",
+ "changes": [
+  "replacement block on top (55288, 55274, 55191)",
+  "link «آنتن جی بی مدل رویال» (/آنتن-جی-بی-مدل-رویال/, 20217, out of stock) → «آنتن رومیزی هانی مدل 2018» (/hani-2018-desktop-digital-antenna/, 55214, in stock), same sentence «برای خرید … به این لینک مراجعه نمایید»"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title"
+}

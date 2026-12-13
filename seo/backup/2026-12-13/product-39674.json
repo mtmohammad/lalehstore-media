@@ -1,0 +1,15 @@
+{
+ "id": 39674,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "خرید و قیمت کیبورد سیمی گیمینگ پرودو مدل PDX216-TP | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 6303,
+ "content_sha256": "c66217457ede039a1a32e2cedc328a3e3da906d364a7e1749cb71d2baaf55cd5",
+ "changes": [
+  "Rank Math title → «مشخصات کیبورد سیمی پرودو PDX216-TP (مدل قدیمی) | لاله استور» (46 imp / 12 months, no in-stock keyboard)",
+  "unlinked «porodo» (iranporodo.com, unreachable) — word kept"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title"
+}

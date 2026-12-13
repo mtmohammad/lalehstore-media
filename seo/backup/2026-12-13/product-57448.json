@@ -1,0 +1,22 @@
+{
+ "id": 57448,
+ "url": "https://lalehstore.com/jbl-stage1-42f/",
+ "taken": "2026-12-13 before change",
+ "rank_math_title": "باند گرد جی بی ال Stage1 42F | قیمت و مشخصات ۴ اینچ",
+ "rank_math_description": "باند گرد جی بی ال Stage1 42F چهار اینچ با توان ۴۰ وات RMS، امپدانس ۴ اهم و تیوتر PEI؛ مشخصات کامل، راهنمای نصب و مقایسه برای خرید آگاهانه از لاله‌استور.",
+ "rank_math_focus_keyword": "باند گرد جی بی ال Stage1 42F,باند جی بی ال Stage1 42F,JBL Stage1 42F,باند گرد جی بی ال ۴ اینچ,بلندگو جی بی ال ۱۰ سانتی,خرید باند Stage1 42F",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 6232,
+ "content_sha256": "555062845dd944bc9a28c09a6f7265a3db3a35b7b49b476c08fdd31f6b76d945",
+ "excerpt_sha256": "a6d0dde60a35e73821b3ec5b45851d353bb32d8d0c49021a0fc7c23776fd17c1",
+ "text_fixes": [
+  "10× ZWNJ+space → ZWNJ in content (e.g. «سانتی‌ متری», «اعلام‌ شدهٔ», «می‌ توانید», «سیم‌ کشی», «به‌ تنهایی» ×2), 1× in excerpt",
+  "«بلندگو های کوچک» → «بلندگوهای کوچک»",
+  "«…، بنابراین خرید باند Stage1 42F» → «…، خرید باند Stage1 42F»",
+  "«صدا های زیر» → «صداهای زیر»",
+  "«گزینهٔ قدرتمند تری از سری Stage3 با امپدانس ۳ اهم است» → «گزینه‌ای از سری Stage3 با امپدانس ۳ اهم و حساسیت ۹۰ دسی‌بل است» (427F = 30 W RMS < 40 W: not more powerful)"
+ ],
+ "rollback": "remove the ls-seo block and revert text_fixes; restore Rank Math fields above"
+}

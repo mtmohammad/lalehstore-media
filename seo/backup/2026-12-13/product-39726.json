@@ -1,0 +1,14 @@
+{
+ "id": 39726,
+ "taken": "2026-12-13 before change (out-of-stock policy)",
+ "rank_math_title": "خرید و قیمت چراغ قوه گردنی پرودو مدل PD-LSNCKFL | لاله استور",
+ "rank_math_robots": {
+  "index": true
+ },
+ "content_len": 4406,
+ "content_sha256": "bb8c0ab6d708e641a190b328610c219838966e26a2d634826ada1e72c86e92a1",
+ "changes": [
+  "replacement block on top (39507, 54557)"
+ ],
+ "rollback": "remove the ls-seo block, revert the listed text changes, restore the Rank Math title"
+}
