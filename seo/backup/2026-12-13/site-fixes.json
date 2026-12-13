@@ -1,0 +1,53 @@
+{
+ "taken": "2026-12-13 afternoon, before Mohammad-requested site fixes (live chat: «صفحات دسته H1 ندارند / ویجت پربازدید … 0 تومان — حل کن»)",
+ "woodmart_theme_option": {
+  "option": "xts-woodmart-options",
+  "key": "shop_title",
+  "old": "0",
+  "new": "1",
+  "label": "عنوان فروشگاه — نمایش عنوان برای برگه فروشگاه، دسته بندی های محصولات یا برچسب ها",
+  "related_unchanged": {
+   "page-title-design": "default",
+   "page-title-size": "large",
+   "page_title_tag": "h1",
+   "page-title-color": "light",
+   "title-background id": 50990
+  }
+ },
+ "widget_old": {
+  "id": "woocommerce_top_rated_products-10",
+  "sidebar": "sidebar-shop",
+  "instance": {
+   "number": 3,
+   "title": "پر بازدید ترین ها"
+  }
+ },
+ "rollback": "Theme settings: عنوان فروشگاه خاموش + empty Custom CSS; Widgets: put woocommerce_top_rated_products-10 back in sidebar-shop last position, move woocommerce_products-14 to inactive",
+ "woodmart_theme_option_custom_css": {
+  "key": "custom_css",
+  "old": "",
+  "new": "/* lalehstore 2026-12-13: readable H1 title on shop, product category and tag pages (shop_title on) */ .woodmart-archive-shop .wd-page-title .wd-page-title-bg{display:none} .woodmart-archive-shop .wd-page-title{background:#f5f5f5;padding-top:18px;padding-bottom:18px} .woodmart-archive-shop .wd-page-title .title{color:#222;font-size:26px;line-height:1.5} .woodmart-archive-shop .wd-page-title .wd-back-btn>a{color:#222} @media(max-width:768px){.woodmart-archive-shop .wd-page-title .title{font-size:20px}}"
+ },
+ "sidebar_shop_order_before": [
+  "woocommerce_product_categories-6",
+  "woocommerce_price_filter-5",
+  "woodmart-woocommerce-layered-nav-13",
+  "woodmart-woocommerce-layered-nav-6",
+  "woodmart-woocommerce-layered-nav-8",
+  "woocommerce_top_rated_products-10"
+ ],
+ "widget_new": {
+  "id": "woocommerce_products-14",
+  "sidebar": "sidebar-shop (same position)",
+  "instance": {
+   "title": "پیشنهادهای ویژه",
+   "number": 3,
+   "show": "onsale",
+   "orderby": "rand",
+   "order": "desc",
+   "hide_free": 1,
+   "show_hidden": 0
+  }
+ },
+ "widget_old_now": "woocommerce_top_rated_products-10 moved to wp_inactive_widgets (not deleted)"
+}

@@ -218,7 +218,7 @@ everything else goes to the log section «نیاز به تصمیم محمد» wi
    Attribute terms are shared by variations: the job does NOT rename, merge or delete terms. Write one mapping table per attribute
    (old term → proposed Persian standard value, products/variations using it) to `seo/attribute_cleanup.json` (append, keep
    existing entries) and report it once per attribute.
-3. **Related / most-viewed / sidebar widgets.** If a «پربازدید», «محصولات مرتبط» or similar block shows products unrelated to the
+3. **Related / most-viewed / sidebar widgets.** (2026-12-13, Mohammad: shop sidebar «پر بازدید ترین ها» replaced by «پیشنهادهای ویژه» = on-sale, hide free; category/tag/shop pages now have an H1 via WoodMart «عنوان فروشگاه» + scoped Custom CSS — see seo/log/2026-12-13.md; do not report «no H1» for these pages any more.) If a «پربازدید», «محصولات مرتبط» or similar block shows products unrelated to the
    page (other type or brand), out-of-stock or 0-price items: theme/widget settings are not changed by the job — log it with the
    widget name and what it shows.
 4. **Existing text quality (description, short description, H1, Rank Math title/description).** Outside the ls-seo block too:
