@@ -1288,6 +1288,45 @@
    "stock_note": "site unreachable 2026-12-11; Mohammad asked to double-check stock of both",
    "warranty": "کنوود: 18 ماه ضمانت نت الکترونیک | کاروزریا: 12 ماه گارانتی",
    "note": "1666 last used 2026-11-07 (size angle), CRX-616 2026-11-08 edu carousel — both >30 days, new angle (amp vs no amp)"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio/speakers 16cm (coaxial vs component)",
+   "topic": "باند کواکسیال جی‌بی‌ال Club 6520 (92dB، 50W RMS، 3ohm، 2Way) در برابر کامپوننت جی‌بی‌ال GTO609C (92dB، 90W RMS، 3ohm، ووفر/تیوتر/کراس‌اوور جدا)؛ قانون: بدون آمپ = Club 6520، با آمپ = GTO609C",
+   "hook": "هر دو 92dB / پس فرقشون چیه؟",
+   "hook_type": "cold open (result first)",
+   "products": [
+    "JBL Club 6520",
+    "JBL GTO609C"
+   ],
+   "sources": [
+    "https://lalehstore.com/jbl-club-6520/",
+    "https://lalehstore.com/jbl-gto609c/",
+    "posts/2026-11-03-amp/caption.txt",
+    "posts/2026-11-11-component-609-170c/caption.txt",
+    "seo/blocks/2026-12-09.json",
+    "seo/blocks/2026-12-12-spectable.json"
+   ],
+   "facts_from": "repo (Nov 3 / Nov 11 captions from product pages; SEO blocks Dec 9/12 written from the live product pages) — lalehstore.com unreachable from cloud (curl 000, WebFetch permission withdrawn, no browser tools)",
+   "style": "studio-modern",
+   "cover": "creative-cover",
+   "music": "Club Seoul — Sugartapes (IG audio 513299068230948, search 'upbeat electronic instrumental'); video bed internal pop seed1213",
+   "folder": "posts/2026-12-13-jbl-club6520-vs-gto609c",
+   "video": "reel.mp4",
+   "goal": "views+saves+comments+sales",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "comment_q": "تو کدومی؟ کامنت کن: ۱ یا ۲",
+   "time": "20:30",
+   "status": "scheduled",
+   "metricool_id": 465968579,
+   "metricool_uuid": "-6049066482593935641",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-6049066482593935641",
+   "stock_checked": "repo 2026-12-12 (both product pages edited live in SEO session 2026-12-12; 609C listed in-stock tables Dec 10)",
+   "stock_note": "site unreachable 2026-12-13; Mohammad asked to double-check stock of both",
+   "warranty": "12 ماه ضمانت صوت ایران کیش",
+   "note": "Club 6520 last reel 2026-11-03, GTO609C 2026-11-11 — both >30 days; new angle: same 92dB, coaxial vs component by amp"
   }
  ],
  "stories": [
@@ -1587,6 +1626,18 @@
    "interaction_question": "پخشت آمپ داره؟",
    "stock_checked": "repo 2026-12-10",
    "note": "product of today's reel; rule frame 'بدون آمپ = حساسیت بالاتر'"
+  },
+  {
+   "date": "2026-12-13",
+   "product": "JBL Club 6520",
+   "url": "https://lalehstore.com/jbl-club-6520/",
+   "folder": "stories/2026-12-13",
+   "style": "spot",
+   "big": "92dB حساسیت",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "interaction_question": "پخشت آمپ داره؟",
+   "stock_checked": "repo 2026-12-12",
+   "note": "product of today's reel (rule line 'بدون آمپ')"
   }
  ],
  "articles_used": [
@@ -1736,6 +1787,21 @@
     "Kenwood KFC-S1676EX"
    ],
    "note": "added 2026-12-11"
+  },
+  {
+   "idea": "کامپوننت جی‌بی‌ال GTO609C: تیوتر رو کجا نصب کنم؟ (بالای درب، رکاب آینه، داشبورد) — هوک pattern interrupt با زوم روی تیوتر؛ فقط بعد از 2027-01-13",
+   "products": [
+    "JBL GTO609C"
+   ],
+   "note": "added 2026-12-13"
+  },
+  {
+   "idea": "باند بیضی عقب برای همون ماشین بدون آمپ: جی‌بی‌ال GX9638 (94dB) یا اینفینیتی Kappa 693M (94dB) — نیاز به عکس محصول از سایت (وقتی سایت در دسترس شد)",
+   "products": [
+    "JBL GX9638",
+    "Infinity Kappa 693M"
+   ],
+   "note": "added 2026-12-13; site down — no images in repo yet"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -1930,6 +1996,11 @@
    "date": "2026-12-11",
    "finding": "Last complete day Dec 9 (reel day): reach 746 (≈+3% vs 7-day avg 728 Dec 2-8), views 518, engaged 12, +2/-3, 11384 followers. Dec 10 (Thursday, no reel) 429 reach, incomplete. Dec 9 quiz reel recovered after ~38h: 1229 views, 63.6% view rate (best of recent), 6.7s avg watch, 6 saves, 1 comment — earlier 'quiz underperformed' judgement was premature (14h data). Last 4 reels all 1165-1313 views; comments still ≤1 except Dec 7 search-intent (5).",
    "apply": "judge reels only after ≥36h; today contrarian hook + both products in frame 0 + rule frame; comment question yes/no ('آره یا نه') in outro, caption and first comment; tip: answer comments in first hour and pin the question comment."
+  },
+  {
+   "date": "2026-12-13",
+   "finding": "Last complete day Dec 11 (reel day): reach 942 (+43% vs 6-day avg 660, Dec 5-10), views 1095, engaged 17, +2/-2, 11381 followers. Dec 12 (Saturday) 226 reach = incomplete. Reel Dec 11 (contrarian, 1666 vs CRX-616) after ~38h: 1189 views, 57.5% view rate, 7 saves (best of last 4), 1 comment, 3 shares. Dec 9 quiz 1255 views/63.6%/6 saves; Dec 6 audience call-out 1303 views/62%; Dec 7 search-intent still top comments (5). Comments stay at 1 on yes/no questions.",
+   "apply": "today cold-open hook with the shared number (92dB) + both products in frame 0, rule frame for saves; comment question ۱ یا ۲ with explained options in first comment; tip: reply to every comment in the first hour and pin the first comment"
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2375,14 +2446,34 @@
   },
   {
    "date": "2026-12-10",
-   "account_reach": 429,
-   "views": 518,
+   "account_reach": 445,
+   "views": 540,
    "accounts_engaged": 12,
+   "followers_gained": 0,
+   "followers_lost": 4,
+   "followers": 11381,
+   "revised": "2026-12-13"
+  },
+  {
+   "date": "2026-12-11",
+   "account_reach": 942,
+   "views": 1095,
+   "accounts_engaged": 17,
+   "followers_gained": 2,
+   "followers_lost": 2,
+   "followers": 11381,
+   "revised": "2026-12-13"
+  },
+  {
+   "date": "2026-12-12",
+   "account_reach": 226,
+   "views": 249,
+   "accounts_engaged": 2,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "views/engaged identical to Dec 9, followers missing; Thursday, no reel"
+   "note": "Saturday, no reel; followers missing; run of Dec 12 not logged (no story)"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2611,6 +2702,18 @@
    "template": "نتیجه/عدد اصلی در فریم 0، بعد توضیح",
    "example": "90dB بدون آمپ؛ این یعنی چی؟",
    "note": "added 2026-12-11"
+  },
+  {
+   "type": "relatable pain point",
+   "template": "«[دردسر رایج خریدار]؟» در 1 ثانیه + راه‌حل با محصول",
+   "example": "صدای باند درب با ولوم بالا خش داره؟ (فقط اگر ادعا از صفحه محصول قابل اثبات باشد)",
+   "note": "added 2026-12-13 (dev.to hook engineering 2026: curiosity gap, pattern interrupt, bold claim, relatable pain point, visual shock)"
+  },
+  {
+   "type": "pattern interrupt",
+   "template": "زوم/صدای ناگهانی در فریم 0 روی محصول + یک جمله کوتاه",
+   "example": "(زوم روی تیوتر) این تیوتر جداست؛ یعنی چی؟",
+   "note": "added 2026-12-13"
   }
  ],
  "hook_bank_sources": [
@@ -2640,7 +2743,8 @@
   "https://www.upgrow.com/blog/reels-hook-formulas-stop-scroll (read 2026-12-07: must-watch-for, stop-if, right-way)",
   "https://tlinky.com/3-second-hook/ (2026-12-07)",
   "https://typito.com/blog/quiz-reels-trend-report-boost-engagement/",
-  "https://www.opus.pro/blog/instagram-reels-hook-formulas"
+  "https://www.opus.pro/blog/instagram-reels-hook-formulas",
+  "https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
  "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories. | 2026-12-09 Mohammad: «باکس استوری برای سوال هم حذف کن»: spot style has NO question-sticker box any more (slot key ignored); give the question text only in the message caption.",
