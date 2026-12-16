@@ -1743,6 +1743,26 @@
  ],
  "planned_next": [
   {
+   "idea": "پخش فابریک داری؟ برای ساب لازم نیست عوضش کنی — ساب اکتیو با ورودی سطح بلندگو (یک مدل موجود)",
+   "pillar": "myth"
+  },
+  {
+   "idea": "صدای باندت توی ولوم بالا خش داره؟ — چرا (توان RMS پایین/پخش) و راه‌حل: یک باند یا آمپ موجود",
+   "pillar": "problem"
+  },
+  {
+   "idea": "آمپ بستی ولی صدا کم شد؟ گین ولوم نیست — تنظیم درست گین با یک آمپ موجود",
+   "pillar": "problem"
+  },
+  {
+   "idea": "پکیج آماده: ارتقای صدای ماشین با پخش فابریک — باند جلو + ساب اکتیو زیر صندلی (فقط ترکیب سازگار طبق صفحات محصول، با قیمت امروز)",
+   "pillar": "package"
+  },
+  {
+   "idea": "اصل یا تقلبی؟ گارانتی و اصالت کالای جی‌بی‌ال/اینفینیتی در لاله استور (اعتماد؛ با کلیپ واقعی از بسته‌بندی اگر محمد بفرستد)",
+   "pillar": "trust"
+  },
+  {
    "idea": "پخش ساده داری و صدای جلو کمه؟ یک باند ۱۶ سانت پرحساسیت (فقط یک مدل موجود؛ حساسیت از صفحه) — ریل تک‌محصولی",
    "note": "added 2026-12-16, no comparison"
   },
@@ -1751,55 +1771,7 @@
    "note": "added 2026-12-16, no comparison"
   },
   {
-   "idea": "باند بیضی 6x9 با بیشترین توان: جی‌بی‌ال GX9638 (100W RMS، 2.3ohm، 94dB) در برابر اینفینیتی Kappa 693M (120W RMS، 3ohm، 94dB) — فقط برای ماشینی که آمپ دارد",
-   "products": [
-    "JBL GX9638",
-    "Infinity Kappa 693M"
-   ],
-   "note": "added 2026-12-07; ادامه موضوع 6975 با دو مدل پرتوان‌تر"
-  },
-  {
-   "idea": "طاقچه عقب یا درب جلو؟ باند بیضی در برابر باند گرد ۱۶ سانت برای همان پخش (یک مدل بیضی و یک مدل گرد موجود؛ قانون انتخاب: جای نصب)",
-   "note": "added 2026-12-07"
-  },
-  {
-   "idea": "جی‌بی‌ال Stage3 607CF یا Club 64SQ برای ارتقای صدای جلو، فقط پس از تأیید مشخصات و موجودی"
-  },
-  {
-   "idea": "بلندگوی ۴ اینچ جی‌بی‌ال Stage3 427F یا اینفینیتی 4032CFX، انتخاب بر اساس ابعاد نصب تأییدشده"
-  },
-  {
-   "idea": "باکس بسته یا دریچه دار؟ ساب 12 اینچ توی کدوم باکس (از متن صفحات GX1200 و Primus 1270؛ هوک obscured/label reveal)"
-  },
-  {
-   "idea": "آمپ داری ولی ساب نداری؟ ساب ۱۰ اینچ جی‌بی‌ال یا اینفینیتی (دو مدل موجود، RMS و امپدانس از صفحه)"
-  },
-  {
    "idea": "پاسخ به سؤال خرید باند اینفینیتی Alpha 603 با زاویه تازه و تأیید موجودی"
-  },
-  {
-   "idea": "دو باند 16 سانت با یه پخش: اینفینیتی Alpha 603 یا کنوود 1666؟ (مقایسه حساسیت و توان)",
-   "products": [
-    "Infinity Alpha 603",
-    "Kenwood KFC-S1666"
-   ]
-  },
-  {
-   "idea": "پخشت ساده‌ست، آمپ نداری؟ باند ۱۶ سانت درب جلو: کاروزریا CRX-616 یا اینفینیتی Alpha 6530 (حساسیت و RMS از صفحه؛ قانون انتخاب بدون آمپ/با آمپ؛ استوری versus)",
-   "products": [
-    "Carozzeria CRX-616",
-    "Infinity Alpha 6530"
-   ]
-  },
-  {
-   "idea": "باند 16 سانت درب جلو روی پخش ساده: کاروزریا CRX-616 یا اینفینیتی Alpha 6530؟ (3Way در هر دو؛ حساسیت و RMS از صفحه)",
-   "products": [
-    "Carozzeria CRX-616",
-    "Infinity Alpha 6530"
-   ]
-  },
-  {
-   "idea": "ماشینت پخش فابریکه؟ باند عقب ۶x9 یا ۱۶ سانت؛ مقایسه دو مدل موجود با حساسیت از صفحه (قانون انتخاب: جای نصب)"
   },
   {
    "idea": "برای ساب Stage 102، انتخاب آمپ بر پایه225وات در4اهم؛ پس از30روز"
@@ -1808,56 +1780,16 @@
    "idea": "صندوق کوچک، ساب Stage 102؛ آمپ مناسبش کدومه؟ (بعد از 2026-12-31، فقط آمپ موجود)"
   },
   {
-   "idea": "ساب ووفر 10 یا 12 اینچ؟ (از زاویه جدید، نه تکرار ریل راهنما)"
-  },
-  {
-   "idea": "آنتن یا بلوتوث پخش ضعیفه؟ پخش ساده رو با ساب اکتیو زیر صندلی کامل کن (Nakamichi NBF8.1A + پخش با خروجی ساب)"
-  },
-  {
-   "idea": "اسپیکر خونه: قابل حمل یا خانگی؟ (Harman Kardon Aura Studio در برابر یک اسپیکر قابل حمل موجود)"
-  },
-  {
-   "idea": "تیوتر جدا یا باند کواکسیال؟ کی تیوتر لازمه (فقط مدل های موجود)"
-  },
-  {
-   "idea": "باند جلو یا عقب؛ اول کدوم رو عوض کنم؟ (Kenwood 1676EX جلو + 1666/1366 عقب طبق صفحه محصول)",
-   "products": [
-    "Kenwood KFC-S1676EX",
-    "Kenwood KFC-S1666"
-   ]
-  },
-  {
    "idea": "سیم پک آمپ: چرا ضخامت سیم و فیوز نزدیک باتری مهمه؟ (از صفحات محصول سیم پک موجود)"
   },
   {
-   "idea": "کامپوننت داری؟ تیوتر رو کجا نصب کنم: بالای درب، رکاب آینه یا داشبورد (از صفحه 170C/609؛ زاویه آموزشی در ریل)"
-  },
-  {
-   "idea": "پخش کنوود 5200 یا پایونیر 720؟ پخش تک دین برای سیستمی که بعدا آمپ و ساب میگیره (3 خروجی RCA هر دو؛ بعد از 2026-12-06 برای 720)",
-   "products": [
-    "Kenwood KDC-X5200BT",
-    "Pioneer DEH-S720DAB"
-   ]
-  },
-  {
    "idea": "گین آمپ ولوم نیست: تنظیم درست گین و فیلتر HPF/LPF (ریل آموزشی با آمپ موجود)"
-  },
-  {
-   "idea": "آمپ مونو برای ساب چند وات بگیرم؟ (هماهنگ با RMS ساب و 2 یا 4 اهم)",
-   "note": "2026-11-13: no mono amps in stock (JBL/Kenwood/Pioneer/Infinity) — skip until restocked"
   },
   {
    "idea": "آمپ دو کانال برای باند عقب، فقط مدل موجود و تکرارنشده"
   },
   {
    "idea": "برای باند روی پخش ساده، مدل موجود با توان و حساسیت مستند؛ تکرارنشده در30روز"
-  },
-  {
-   "idea": "پخش ماشینت رو عوض می‌کنی؟ صفحه ۹ اینچ یا خروجی RCA؟ جی‌بی‌ال Origin A9 یا کنوود KDC-X5200BT (قانون: نقشه و گوشی/بعدا آمپ و ساب؛ فقط پس از تأیید موجودی روی سایت)",
-   "products": [
-    "JBL Origin A9",
-    "Kenwood KDC-X5200BT"
-   ]
   },
   {
    "idea": "آمپ چهار کانال اینفینیتی Alpha 2804A برای ساب + باند جلو (حالت bridge اگر در صفحه آمده) — فقط با تأیید مشخصات از صفحه، بعد از 2027-01-01",
@@ -1874,46 +1806,11 @@
    "note": "added 2026-12-09"
   },
   {
-   "idea": "باند ۱۳ سانت برای جای کوچک درب: کنوود 1366 (89dB) یا یک ۱۳ سانت موجود دیگر؛ قانون: سایز جای نصب + بدون آمپ = حساسیت",
-   "note": "added 2026-12-11"
-  },
-  {
-   "idea": "باند ۱۶ با آمپ: کاروزریا CRX-616 (70W RMS) یا کنوود 1676EX (60W RMS)؟ فقط بعد از 2027-01-10 و تأیید موجودی",
-   "products": [
-    "Carozzeria CRX-616",
-    "Kenwood KFC-S1676EX"
-   ],
-   "note": "added 2026-12-11"
-  },
-  {
    "idea": "کامپوننت جی‌بی‌ال GTO609C: تیوتر رو کجا نصب کنم؟ (بالای درب، رکاب آینه، داشبورد) — هوک pattern interrupt با زوم روی تیوتر؛ فقط بعد از 2027-01-13",
    "products": [
     "JBL GTO609C"
    ],
    "note": "added 2026-12-13"
-  },
-  {
-   "idea": "باند بیضی عقب برای همون ماشین بدون آمپ: جی‌بی‌ال GX9638 (94dB) یا اینفینیتی Kappa 693M (94dB) — نیاز به عکس محصول از سایت (وقتی سایت در دسترس شد)",
-   "products": [
-    "JBL GX9638",
-    "Infinity Kappa 693M"
-   ],
-   "note": "added 2026-12-13; site down — no images in repo yet"
-  },
-  {
-   "idea": "آمپ ۲ کانال برای فقط باند جلو یا ساب: کنوود KAC-PS802EX (60W RMS ×2، بریج 150W) — هوک narrow address؛ بعد از 2027-01-05 و تأیید موجودی",
-   "products": [
-    "Kenwood KAC-PS802EX"
-   ],
-   "note": "added 2026-12-14"
-  },
-  {
-   "idea": "ساب + آمپ ست: Primus 1270 (300W RMS، 4ohm) با بریج A704 (180W) یا 804 (170W)؛ قانون: RMS آمپ نزدیک RMS ساب، گین رو زیاد نکن — بعد از 2027-01-13",
-   "products": [
-    "Infinity Primus 1270",
-    "JBL Concert A704"
-   ],
-   "note": "added 2026-12-14 (facts in seo/blocks/2026-12-10.json)"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2928,5 +2825,38 @@
  "hook_rule_spoken": {
   "date": "2026-12-16",
   "rule": "Mohammad: «هوک خوب نیست هوک های بهتر استفاده کن مثلا درب کم عمقه به جاش در ماشینت کم عمقه» — hooks in natural everyday spoken Persian as a buyer would say it (در ماشین not درب، ماشینت/پخشت), address the viewer with «ـت», no formal/shop words; read the hook aloud before using it"
- }
+ },
+ "sales_plan_2026_12_16": {
+  "asked": "Mohammad 2026-12-16: «یک تحلیل کن پیج رو چون نتایج خوب نیست - برنامه ریزی مجدد کن تا در پیج نهایتا به فروش محصولات برسیم»; «با قیمت موافقم»; baseline «فروش در دایرکت ۰ و خرید از طریق اینستا در سایت ۰»; «مقایسه ای نذار»",
+  "analysis": "Dec spec comparisons ~1,343 views / 6.7 saves / 1.3 comments per reel (9 reels Dec 1-14); Nov 12-19 problem/myth reels ~2,237 views / 25 saves (best: 'دو خروجی، یک ساب؛ چطوری وصل میشه؟' 2,768/46; 'برای آمپ لازم نیست پخش فابریک رو عوض کنی' 2,862/30). Followers 11,370 (Nov 1) -> 11,382 (Dec 14). No-reel days reach 50-250. Sales from Instagram = 0 (DM and site).",
+  "weekly_mix": {
+   "problem_or_myth": 3,
+   "package": 1,
+   "trust": 1
+  },
+  "rules": [
+   "no two-product comparisons, no VS covers, no spec tables; max one key number per step",
+   "show today's price read from the product page in the same run (caption «💰 قیمت امروز: ... تومان», story sub); never from memory/repo; no price if site unreachable",
+   "CTA: «مدل ماشینت رو دایرکت کن تا ست مناسب و قیمت روز رو برات بفرستیم» + product link",
+   "story Link sticker URL with ?utm_source=instagram&utm_medium=story&utm_campaign=<date>",
+   "Thursday story = trust story",
+   "Saturday: weekly KPI summary + ask Mohammad for the week's DMs and Instagram sales -> sales_log"
+  ],
+  "kpis": {
+   "avg_reel_views": 2000,
+   "avg_saves": 15,
+   "followers_gained_per_week": 20,
+   "dms_and_sales": "reported by Mohammad weekly"
+  },
+  "status": "agreed in chat 2026-12-16; routine prompt update was blocked by auto mode, waiting for Mohammad's approval"
+ },
+ "sales_log": [
+  {
+   "date": "2026-12-16",
+   "period": "up to 2026-12-16",
+   "dm_sales": 0,
+   "site_sales_from_instagram": 0,
+   "source": "Mohammad in chat"
+  }
+ ]
 }
