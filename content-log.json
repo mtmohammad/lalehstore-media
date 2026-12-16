@@ -1392,12 +1392,13 @@
    "comment_q": "ماشینت چیه؟ کامنت کن",
    "time": "20:30",
    "status": "scheduled",
-   "metricool_id": 471588050,
+   "metricool_id": 471589232,
    "metricool_uuid": "-3553461920754086069",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-3553461920754086069",
    "stock_checked": "repo 2026-12-10 (REST stock_status instock)",
    "warranty": "18 ماه ضمانت نت الکترونیک",
-   "note": "no comparison per Mohammad 2026-12-16 «مقایسه ای نذار»; 170C last used 2026-11-11 (>30 days), new angle; run started 21:26 Tehran so scheduled for next post day Fri Dec 18"
+   "note": "no comparison per Mohammad 2026-12-16 «مقایسه ای نذار»; 170C last used 2026-11-11 (>30 days), new angle; run started 21:26 Tehran so scheduled for next post day Fri Dec 18",
+   "cover_note": "cover re-rendered 2026-12-16 after Mohammad: «کاور خوب نیست عکس محصول بزرگتر و کامل معلوم باشه» — product full width (img_w 1060, rot 0), number card moved below the product (big_top 1300)"
   }
  ],
  "stories": [
@@ -2915,5 +2916,11 @@
   "sample": "posts/sample-modern/spec.json (layout test only, not real product facts)"
  },
  "cover_rule": "APPROVED 2026-12-03 (Mohammad: «کاره پکیج امنه سبکش هم برای کاور خوبه هم استوری»): every reel cover = creative.py style \"cover\" (headline + yellow headline2, huge tilted product or 2 products with VS, key-number card, badge, brandline; key content in y 285..1635). Samples: posts/2026-12-03-package-protector/cover.json, posts/sample-modern/cover-compare-sample.json. Every story = creative.py style \"spot\" (sample stories/2026-12-03/spec.json). | 2026-12-09 Mohammad: «عکس محصول در کاور ها خیلی کوچکه عکس های بزرگتر استفاده کن به برش دور محصول ها دقت کن»: creative.py cover now draws products bigger (compare 580x660 default, tune with cmp_w/cmp_h/cmp_top; single 760x860). Cut-outs must be exact: round products via ellipse mask (round_cut), check on a coloured background before use.",
- "content_focus_note_2026_12_16": "Mohammad 2026-12-16: «مقایسه ای نذار» — no two-product comparison reels; single-product buyer-situation reels (applied from 2026-12-16; ask whether permanent)"
+ "content_focus_note_2026_12_16": "Mohammad 2026-12-16: «مقایسه ای نذار» — no two-product comparison reels; single-product buyer-situation reels (applied from 2026-12-16; ask whether permanent)",
+ "cover_rule_updates": [
+  {
+   "date": "2026-12-16",
+   "rule": "Mohammad: «کاور خوب نیست عکس محصول بزرگتر و کامل معلوم باشه» — on single-product covers make the product large and fully visible: no rotation, nothing (number card, badge) covering it; for wide images use img_left 10, img_top 760, img_w 1060, img_h 520, img_rot 0, big_top 1300"
+  }
+ ]
 }
