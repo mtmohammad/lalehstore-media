@@ -1,4 +1,25 @@
-{"style":"cover","headline":"درب کم‌عمقه؟","headline2":"کامپوننت ۱۷ سانت جا میشه",
- "products":[{"img":"kenwood170c.png","brand":"کنوود","model":"KFC-PS170C"}],
- "big":{"v":"56mm","k":"عمق نصب"},"badge":"۱۵ ثانیه",
- "brandline":"کامپوننت کنوود 170C"}
+{
+ "style": "cover",
+ "headline": "درب کم‌عمقه؟",
+ "headline2": "کامپوننت ۱۷ سانت جا میشه",
+ "products": [
+  {
+   "img": "kenwood170c.png",
+   "brand": "کنوود",
+   "model": "KFC-PS170C"
+  }
+ ],
+ "big": {
+  "v": "56mm",
+  "k": "عمق نصب"
+ },
+ "badge": "۱۵ ثانیه",
+ "brandline": "کامپوننت کنوود 170C",
+ "img_left": 10,
+ "img_top": 760,
+ "img_w": 1060,
+ "img_h": 520,
+ "img_rot": 0,
+ "big_left": 60,
+ "big_top": 1300
+}

@@ -254,7 +254,7 @@ def cover(sp, P):
     big = sp.get("big") if len(P) < 2 else None
     big_html = ""
     if big:
-        big_html = (f'<div class="abs" style="left:56px;top:1170px;transform:rotate(-6deg);background:#fff;border-radius:36px;'
+        big_html = (f'<div class="abs" style="left:{sp.get("big_left", 56)}px;top:{sp.get("big_top", 1170)}px;transform:rotate(-6deg);background:#fff;border-radius:36px;'
                     f'padding:18px 34px;box-shadow:0 24px 50px rgba(20,18,43,.35);text-align:center">'
                     f'<div style="font-family:M;font-size:92px;line-height:1;direction:ltr" class="gt">{html.escape(big["v"])}</div>'
                     f'<div style="font-weight:900;font-size:30px;margin-top:6px">{t(big["k"])}</div></div>')
