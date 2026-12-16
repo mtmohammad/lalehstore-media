@@ -2848,7 +2848,8 @@
    "followers_gained_per_week": 20,
    "dms_and_sales": "reported by Mohammad weekly"
   },
-  "status": "agreed in chat 2026-12-16; routine prompt update was blocked by auto mode, waiting for Mohammad's approval"
+  "status": "agreed in chat 2026-12-16; routine prompt update was blocked by auto mode, waiting for Mohammad's approval",
+  "price_source": "Mohammad 2026-12-16: «قیمت ها رو مستقیم از لینک بردار همیشه lalehstore.com» — price ALWAYS read live from the product's lalehstore.com page in the same run (curl, WebFetch, or the browser); 2026-12-16 test from cloud: curl blocked by session network allowlist (403 lalehstore.com), WebFetch ROBOTS_UNREACHABLE on product pages (homepage only a stored copy) -> needs lalehstore.com allowed in claude.ai network settings or the task run on his computer"
  },
  "sales_log": [
   {
