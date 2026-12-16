@@ -272,6 +272,32 @@
     "club-64sq-ref-9633ix-a704-system": 58893
    },
    "note": "run fired by hand on schedule day; WordPress was logged out at start, Mohammad logged in during the run. Search Console MCP timed out. Container could not reach lalehstore.com; photos fetched via desktop VM into shop-mcp/_blog09_tmp (temp copies left, deletion not allowed). harmanaudio support HTML pages return 403 from Iran, so linked only official PDFs. Link added to pillar «مقالات مرتبط»."
+  },
+  {
+   "number": 10,
+   "title": "ساب اینفینیتی Primus 1270 یا Reference 123WSL؟ مقایسه دو ساب ۱۲ اینچ اینفینیتی",
+   "type": "cluster",
+   "pillar": "ساب",
+   "pillar_post_id": 57141,
+   "post_id": 59078,
+   "url": "https://lalehstore.com/infinity-primus-1270-vs-reference-123wsl/",
+   "date": "2026-12-16",
+   "jalali": "1405-09-25",
+   "focus_keyword": "ساب اینفینیتی رفرنس",
+   "words": 1826,
+   "products_linked": [
+    56611,
+    56610,
+    56617,
+    57031
+   ],
+   "images": {
+    "infinity-primus-1270-vs-reference-123wsl-cover": 59074,
+    "infinity-primus-1270-vs-reference-123wsl-specs": 59075,
+    "primus-1270-vs-reference-123wsl-mounting-depth": 59076,
+    "reference-123wsl-a704-bridge-system": 59077
+   },
+   "note": "calendar date 1405-09-24 (Tue run fired by hand a day late). WordPress was logged out at start, logged in during the run. Container could not reach lalehstore.com; photos fetched via desktop VM into shop-mcp/_blog10_tmp (temp copies left, deletion not allowed); images/content fetched in-page from repo commits 12ea780/6dd165d. 123WSL site photos are 535 px (no larger on site) -> shown at or below native size. Link added to pillar «مقالات مرتبط»."
   }
  ]
 }
