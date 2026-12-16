@@ -1365,7 +1365,7 @@
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=8676659846626823252"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-16",
    "created": "2026-12-16",
    "slot": "evening",
    "type": "reel",
@@ -1390,16 +1390,17 @@
    "goal": "views+saves+comments+sales",
    "cta": "کلمه «کامپوننت» رو دایرکت کن",
    "comment_q": "ماشینت چیه؟ کامنت کن",
-   "time": "20:30",
+   "time": "21:50",
    "status": "scheduled",
-   "metricool_id": 471593163,
+   "metricool_id": 471599876,
    "metricool_uuid": "-3553461920754086069",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-3553461920754086069",
    "stock_checked": "repo 2026-12-10 (REST stock_status instock)",
    "warranty": "18 ماه ضمانت نت الکترونیک",
    "note": "no comparison per Mohammad 2026-12-16 «مقایسه ای نذار»; 170C last used 2026-11-11 (>30 days), new angle; run started 21:26 Tehran so scheduled for next post day Fri Dec 18",
    "cover_note": "cover re-rendered 2026-12-16 after Mohammad: «کاور خوب نیست عکس محصول بزرگتر و کامل معلوم باشه» — product full width (img_w 1060, rot 0), number card moved below the product (big_top 1300)",
-   "hook_note": "re-worded 2026-12-16 after Mohammad: «هوک خوب نیست … درب کم عمقه به جاش در ماشینت کم عمقه»"
+   "hook_note": "re-worded 2026-12-16 after Mohammad: «هوک خوب نیست … درب کم عمقه به جاش در ماشینت کم عمقه»",
+   "move_note": "moved from Fri 2026-12-18 20:30 to tonight 21:50 at Mohammad's request («این ریل رو برای امشب بزار»)"
   }
  ],
  "stories": [
