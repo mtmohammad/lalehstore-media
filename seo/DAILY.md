@@ -118,6 +118,11 @@ Never delete or redirect a product. Never change stock status, price or the prod
 `seo/keywords.json` (built by `seo/build_keywords.py`) lists, per category page, the approved keywords: `main` (one per page),
 `sub` (خرید/قیمت/English-brand variants), `post`/`hub`/`product` (belong to an article, the dealer tag page or a product: link to it, do not target; `skip` = never use),
 and for speaker AND component categories (component sizes added 2026-12-09) `size_keywords` (round sizes 4″/10 cm, 5″/13 cm, 6″/16 cm, 6.5″/16.5 cm in inch/اینچی/سانت/سانتی/سانتیمتر forms).
+Blog keywords (Mohammad, 1405-09-25): `seo/blog_keywords.json` lists the keywords owned by each published article (`owned`) and
+planned per blog calendar row (`upcoming`). The blog job reads it before writing and updates it after publishing. This job never
+targets an `owned` keyword on a category or product page: it links to the owning article instead (blog-sync). New article-type
+queries found in Search Console (بهترین / تفاوت / مشخصات / اصلی و تقلبی / بدون آمپلی …) are added to the matching `upcoming`
+row (or `owned` post) with imp and pos, not used on categories. `build_keywords.py` does not touch this file.
 Keywords go into Rank Math meta of categories (title, description, focus keywords). Category TEXT is handled by the
 «Category content (pillar)» section below, only where the audit says it is missing, short, weak or incomplete.
 - Rank Math title ≤ 60 starts with `main` and contains «خرید» (or «قیمت»); description ≤ 160 uses one «خرید …» and one «قیمت …» sub

@@ -4,7 +4,7 @@ Sources: `seo/keywords.json` (approved keyword map: `post` keywords + category `
 (MCP, property https://lalehstore.com/, per page 2026-10-27..2026-12-16, plus site queries containing «بهترین»، «بدون»، «کانال» 2026-09-17..2026-12-16).
 Stock: all 33 products linked from the 10 posts are in stock (Store API, same day).
 
-STATUS: PREPARED, NOT APPLIED — WordPress in the built-in browser was logged out (rest-nonce = 0). Apply with apply.js once logged in.
+STATUS: CANCELLED by Mohammad (2026-12-16: «الان نیازی به بروز رسانی مقالات نیست»). Nothing was changed on the site. Keywords moved to seo/blog_keywords.json for new articles.
 
 ## Search Console keywords used (impressions, avg position)
 | Post | Query | Imp | Pos |

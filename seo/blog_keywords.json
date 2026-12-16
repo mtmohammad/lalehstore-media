@@ -1,0 +1,439 @@
+{
+ "note": "Blog keyword map, kept in sync with the SEO task (seo/keywords.json + seo/DAILY.md). Read by the blog job before writing (blog/README.md step 2) and by the daily SEO job (blog-sync). Search Console 2026-09-17..2026-12-16 unless noted. Use a keyword only where the article really answers it; never stuff. Not built by build_keywords.py (that script overwrites keywords.json only).",
+ "updated": "2026-12-16",
+ "rules": [
+  "Focus keyword = the calendar row's main keyword. Up to 4 secondary keywords (Rank Math focus field, comma separated) from this file, only those the article answers.",
+  "Use the exact query wording of `secondary` in an H2/H3 or an FAQ question when the article answers it (patterns that work here: «مشخصات …»، «… اصلی / اصلی و تقلبی»، «… چند RMS است»، «قدیمی»، «تفاوت …»، «بدون آمپلی»).",
+  "Category links: anchor = the category `main` keyword of seo/keywords.json (e.g. «ساب ووفر جی بی ال»، «باند جی بی ال»، «کامپوننت جی بی ال»، «آمپ جی بی ال»، «آمپ اینفینیتی»، «ساب ووفر اینفینیتی»، «باند اینفینیتی»، «کامپوننت اینفینیتی»، «آمپ کنوود»، «باند کنوود»), never a `sub` (خرید/قیمت) or `skip` keyword.",
+  "`post` keywords of seo/keywords.json belong to articles: target them only in the article listed in `owner` below; category pages link to that article.",
+  "If a product or category page already ranks 4-15 for a query, the article links to that page with the query as anchor and does not target the same transactional intent (README «Search Console drives the angle»).",
+  "Do not target: «خرید X», «قیمت X», price-band queries, head-unit panel/parts queries, 6-channel amplifier queries while no 6-channel amp is in stock."
+ ],
+ "owned": [
+  {
+   "owner": "/best-car-subwoofer/ (post 57141, row 1)",
+   "main": "بهترین ساب ووفر ماشین",
+   "secondary": [
+    {
+     "q": "بهترین ساب",
+     "imp": 177,
+     "pos": 4.7
+    },
+    {
+     "q": "بهترین ساب برای ماشین",
+     "imp": 101,
+     "pos": 5.1
+    },
+    {
+     "q": "بهترین ساب ووفر",
+     "imp": 79,
+     "pos": 5.1
+    },
+    {
+     "q": "بهترین ساب جی بی ال",
+     "imp": 42,
+     "pos": 7.2
+    },
+    {
+     "q": "ساب قوی",
+     "imp": 34,
+     "pos": 8.3
+    },
+    {
+     "q": "قوی ترین ساب",
+     "imp": 15,
+     "pos": 8.5
+    },
+    {
+     "q": "بهترین برند ساب ووفر",
+     "imp": 12,
+     "pos": 6.0
+    }
+   ],
+   "note": "«بهترین ساب زیر صندلی» (33, 6.8) ranks here today but belongs to row 25."
+  },
+  {
+   "owner": "/jbl-1000-subwoofer-rms/ (post 57204, row 2)",
+   "main": "ساب جی بی ال ۱۰۰۰",
+   "secondary": [
+    {
+     "q": "ساب جی بی ال ۱۰۰۰",
+     "imp": 353,
+     "pos": 6.0
+    },
+    {
+     "q": "ساب jbl 1000",
+     "imp": 126,
+     "pos": 7.9
+    },
+    {
+     "q": "ساب جی بی ال ۱۰۰۰ اصلی",
+     "imp": 122,
+     "pos": 5.9
+    },
+    {
+     "q": "ساب جی بی ال ۱۰۰۰ چند ارامس دارد",
+     "imp": 100,
+     "pos": 3.7
+    },
+    {
+     "q": "مشخصات ساب جی بی ال ۱۰۰۰",
+     "imp": 65,
+     "pos": 5.1
+    },
+    {
+     "q": "ساب باکس جی بی ال ۱۰۰۰",
+     "imp": 20,
+     "pos": 6.8
+    },
+    {
+     "q": "ساب جی بی ال ۱۰۰۰ قدیمی",
+     "imp": 19,
+     "pos": 5.3
+    }
+   ]
+  },
+  {
+   "owner": "/best-car-amplifier/ (post 57254, row 3)",
+   "main": "بهترین آمپلی فایر ماشین",
+   "secondary": [
+    {
+     "q": "بهترین آمپلی فایر ۴ کانال",
+     "imp": 19,
+     "pos": 7.2
+    },
+    {
+     "q": "بهترین آمپلی فایر مونو",
+     "imp": 16,
+     "pos": 6.4
+    },
+    {
+     "q": "بهترین آمپلی فایر خودرو",
+     "imp": 9,
+     "pos": 9.8
+    },
+    {
+     "q": "قوی ترین امپلی مونو",
+     "imp": 8,
+     "pos": 9.5
+    },
+    {
+     "q": "بهترین آمپلی فایر 6 کانال",
+     "imp": 12,
+     "pos": 8.4
+    }
+   ],
+   "note": "6-channel: no 6-channel amp in stock, do not target."
+  },
+  {
+   "owner": "/premier-vs-kenwood-jbl-amplifier/ (post 57303, row 4)",
+   "main": "مقایسه آمپلی پریمیر",
+   "secondary": [
+    {
+     "q": "مشخصات آمپلی پریمیر 11000",
+     "imp": 24,
+     "pos": 8.5
+    },
+    {
+     "q": "آمپلی پریمیر 11000",
+     "imp": 12,
+     "pos": 8.6
+    },
+    {
+     "q": "آمپلی فایر پریمیر قدیمی",
+     "imp": 6,
+     "pos": 9.5
+    }
+   ]
+  },
+  {
+   "owner": "/best-car-component/ (post 57368, row 5)",
+   "main": "بهترین کامپوننت ماشین",
+   "secondary": [
+    {
+     "q": "بهترین کامپوننت",
+     "imp": 13,
+     "pos": 7.2
+    },
+    {
+     "q": "بهترین کامپوننت های بازار",
+     "imp": 10,
+     "pos": 7.4
+    },
+    {
+     "q": "نصب کامپوننت بدون آمپلی فایر",
+     "imp": 7,
+     "pos": 8.9
+    },
+    {
+     "q": "کامپوننت",
+     "imp": 19,
+     "pos": 11.4
+    }
+   ],
+   "note": "«بهترین کامپوننت برای ۲۰۶» (6) belongs to row 32."
+  },
+  {
+   "owner": "/jbl-club-64c-vs-64csq/ (post 58202, row 6)",
+   "main": "تفاوت club 64c و 64csq",
+   "secondary": [
+    {
+     "q": "64c",
+     "imp": 14,
+     "pos": 6.4
+    },
+    {
+     "q": "jbl club 64csq",
+     "imp": 3,
+     "pos": 5.7
+    },
+    {
+     "q": "club 64csq",
+     "imp": 3,
+     "pos": 5.3
+    }
+   ]
+  },
+  {
+   "owner": "/best-car-speaker/ (post 58360, row 7)",
+   "main": "بهترین باند ماشین",
+   "secondary": [
+    {
+     "q": "بهترین باند ماشین بدون آمپلی",
+     "imp": 35,
+     "pos": 6.4
+    },
+    {
+     "q": "بهترین باند ماشین",
+     "imp": 13,
+     "pos": 10.5
+    },
+    {
+     "q": "بهترین باند ماشین با آمپلی",
+     "imp": 5,
+     "pos": 6.4
+    }
+   ],
+   "note": "«بهترین باند ماشین بدون آمپلی» ranks on this pillar: row 14 must take a narrower angle and link back."
+  },
+  {
+   "owner": "/jbl-stage-vs-club-subwoofer/ (post 58824, row 8)",
+   "main": "تفاوت ساب stage و club",
+   "secondary": [
+    {
+     "q": "ساب جی بی ال استیج",
+     "imp": 2,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "owner": "/jbl-club-vs-stage-speaker/ (post 58894, row 9)",
+   "main": "تفاوت club و stage جی بی ال",
+   "secondary": []
+  },
+  {
+   "owner": "/infinity-primus-1270-vs-reference-123wsl/ (post 59078, row 10)",
+   "main": "ساب اینفینیتی رفرنس",
+   "secondary": [
+    {
+     "q": "ساب اینفینیتی 1270",
+     "imp": 66,
+     "pos": 8.4,
+     "page": "/infinity-primus-1270/"
+    },
+    {
+     "q": "ساب اینفینیتی رفرنس",
+     "imp": 14,
+     "pos": 7.7,
+     "page": "/infinity-reference-123wsl/"
+    },
+    {
+     "q": "اینفینیتی پریموس",
+     "imp": 14,
+     "pos": 8.6,
+     "page": "/infinity-primus-1270/"
+    },
+    {
+     "q": "ساب اینفینیتی قدیمی",
+     "imp": 7,
+     "pos": 5.6
+    },
+    {
+     "q": "ساب اینفینیتی 1270 رفرنس",
+     "imp": 5,
+     "pos": 12
+    }
+   ]
+  }
+ ],
+ "upcoming": [
+  {
+   "row": 11,
+   "main": "بهترین باند بیضی",
+   "secondary": [
+    {
+     "q": "بهترین باند بیضی",
+     "imp": 6,
+     "pos": 6.7,
+     "page": "/best-car-speaker/"
+    },
+    {
+     "q": "بهترین باند بیضی ماشین",
+     "imp": 3,
+     "pos": 7.3
+    },
+    {
+     "q": "باند بیضی کاروزریا",
+     "imp": 13,
+     "pos": 6.8
+    },
+    {
+     "q": "رینگ باند بیضی",
+     "imp": 15,
+     "pos": 7.5
+    },
+    {
+     "q": "باند بیضی مارشال",
+     "imp": 66,
+     "pos": 7.0
+    }
+   ],
+   "note": "«باند بیضی مارشال» = brand not sold as car audio here, do not target; «رینگ باند بیضی» only if the article covers mounting rings with facts."
+  },
+  {
+   "row": 12,
+   "main": "جی بی ال یا اینفینیتی",
+   "secondary": [],
+   "note": "no query data yet; use «جی بی ال بهتر است یا اینفینیتی» wording in an H2."
+  },
+  {
+   "row": 13,
+   "main": "باند جی بی ال اصل",
+   "secondary": [
+    {
+     "q": "تفاوت باند ۶۹۷۵ اصلی و تقلبی",
+     "imp": 371,
+     "pos": 6.2
+    },
+    {
+     "q": "تشخیص اصل بودن باند 6975 v2",
+     "imp": 108,
+     "pos": 5.8
+    }
+   ],
+   "note": "strong «اصلی و تقلبی» pattern (Pioneer 6975, post 12597 owns those queries). Use the wording «اصلی و تقلبی» / «تشخیص اصل بودن» for JBL/Infinity; link to post 12597 only if it is still indexed."
+  },
+  {
+   "row": 14,
+   "main": "باند بدون آمپلی",
+   "secondary": [
+    {
+     "q": "بهترین باند ماشین بدون آمپلی",
+     "imp": 35,
+     "pos": 6.4,
+     "page": "/best-car-speaker/"
+    },
+    {
+     "q": "بهترین باند پایونیر بدون آمپلی",
+     "imp": 5,
+     "pos": 10.8,
+     "page": "/best-car-speaker/"
+    }
+   ],
+   "note": "pillar already ranks: angle = which speaker works with the factory head unit (sensitivity / impedance), link pillar with «بهترین باند ماشین»."
+  },
+  {
+   "row": 15,
+   "main": "کامپوننت با آمپلی",
+   "secondary": [
+    {
+     "q": "نصب کامپوننت بدون آمپلی فایر",
+     "imp": 7,
+     "pos": 8.9,
+     "page": "/best-car-component/"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "main": "آمپ مناسب ساب",
+   "secondary": [
+    {
+     "q": "برای ساب چه امپلی مناسب است",
+     "imp": 1,
+     "pos": 6,
+     "page": "/best-car-amplifier/"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "main": "تشخیص کامپوننت جی بی ال اصل",
+   "secondary": [],
+   "note": "same «اصلی و تقلبی» pattern as row 13."
+  },
+  {
+   "row": 25,
+   "main": "ساب اکتیو زیر صندلی",
+   "secondary": [
+    {
+     "q": "بهترین ساب زیر صندلی",
+     "imp": 33,
+     "pos": 6.8,
+     "page": "/best-car-subwoofer/"
+    },
+    {
+     "q": "ساب زیر صندلی جی بی ال",
+     "imp": 5,
+     "pos": 9.4
+    },
+    {
+     "q": "ساب زیر صندلی ناکامیچی",
+     "imp": 4,
+     "pos": 9.0
+    },
+    {
+     "q": "قوی ترین ساب اکتیو",
+     "imp": 17,
+     "pos": 6.9,
+     "page": "/best-car-subwoofer/"
+    }
+   ],
+   "note": "in stock: Nakamichi NBF8.1A, JBL BassPro Nano (re-check stock)."
+  },
+  {
+   "row": 30,
+   "main": "ساب کم عمق",
+   "secondary": [
+    {
+     "q": "ساب شلو اینفینیتی",
+     "imp": 3,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "main": "پخش ماشین",
+   "secondary": [
+    {
+     "q": "پخش ۴۲۵۰",
+     "imp": 103,
+     "pos": 6.2
+    },
+    {
+     "q": "پخش پایونیر 1950",
+     "imp": 77,
+     "pos": 4.9
+    },
+    {
+     "q": "پخش پایونیر ۱۰۵۳",
+     "imp": 70,
+     "pos": 8.7
+    }
+   ],
+   "note": "model queries belong to the product pages: link them with these anchors, do not target."
+  }
+ ]
+}

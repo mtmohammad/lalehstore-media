@@ -54,6 +54,20 @@ Before writing, pull the row's keyword family from Search Console (MCP `Google_S
 - record in review.md: top 5 queries (impressions, position) for the family, and which page currently gets them.
 - SEO plan + quick wins: `seo/2026-11-16/` and the doc «برنامه سئو لاله استور بر اساس سرچ کنسول».
 
+## Keyword map shared with the SEO task (Mohammad, 1405-09-25) — required every run
+Mohammad: keywords must be in the task, used in new articles when needed, and consistent with the daily SEO task.
+- Before writing, read `seo/blog_keywords.json` (blog keywords: `owned` = keywords that belong to published posts,
+  `upcoming` = keywords per calendar row) and `seo/keywords.json` (the SEO task's approved category keywords).
+- Use the row's `upcoming` entry: focus keyword = calendar main keyword, up to 4 secondary keywords in Rank Math
+  (comma separated) and their exact wording in an H2/H3 or FAQ, only where the article really answers them.
+- Never target a keyword listed under another post in `owned` (cannibalization): link to that post instead.
+  Never target `sub` (خرید/قیمت) or `skip` keywords of `seo/keywords.json`, nor a query whose `page` is a product page.
+- Category link anchors = the category `main` keyword from `seo/keywords.json` (e.g. «ساب ووفر جی بی ال»، «باند جی بی ال»،
+  «کامپوننت جی بی ال»، «آمپ جی بی ال»، «آمپ اینفینیتی»، «آمپ کنوود»).
+- After publishing: move the row from `upcoming` to `owned` in `seo/blog_keywords.json` (owner URL, post id, main, secondary
+  used) and commit. Add new Search Console queries you found for the family (imp, pos). Existing posts are NOT edited for
+  keywords unless Mohammad asks.
+
 ## One run = ONE article (never two)
 1. Pick the lowest-numbered row whose status is «در صف» or «عقب افتاد» (skip a row only if its rule says so,
    e.g. #31/#32 need verified car-size data — then take the next row and say so in the report).
