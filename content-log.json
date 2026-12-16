@@ -1363,6 +1363,41 @@
    "metricool_id": 467207010,
    "metricool_uuid": "8676659846626823252",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=8676659846626823252"
+  },
+  {
+   "date": "2026-12-18",
+   "created": "2026-12-16",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio/component 17cm",
+   "topic": "کامپوننت کنوود KFC-PS170C برای درب کم‌عمق: عمق نصب 56mm، 80W RMS، 86dB، 2Way تیوتر و کراس‌اوور جدا؛ قانون انتخاب آمپ: فقط جلو = آمپ ۲ کانال، جلو و عقب = آمپ ۴ کانال (از متن صفحه)",
+   "hook": "درب ماشینت کم‌عمقه؟ / کامپوننت ۱۷ سانت هم جا میشه",
+   "hook_type": "relatable scene (fit problem)",
+   "products": [
+    "Kenwood KFC-PS170C"
+   ],
+   "sources": [
+    "https://lalehstore.com/کامپوننت-کنوود-170c/",
+    "seo/backup/2026-12-10/product-11904-spectable.json",
+    "seo/blocks/2026-12-12-spectable.json"
+   ],
+   "facts_from": "repo: product page content + stock_status instock fetched via WP REST 2026-12-10; lalehstore.com unreachable from cloud (curl 000)",
+   "style": "studio-modern",
+   "cover": "creative-cover",
+   "music": "Ivory Boogie — Charlie Peacock (IG audio 470661337844190, search 'energetic funk instrumental'); video bed internal pop seed1218",
+   "folder": "posts/2026-12-18-kenwood-170c-shallow-door",
+   "video": "reel.mp4",
+   "goal": "views+saves+comments+sales",
+   "cta": "کلمه «کامپوننت» رو دایرکت کن",
+   "comment_q": "ماشینت چیه؟ کامنت کن",
+   "time": "20:30",
+   "status": "scheduled",
+   "metricool_id": 471588050,
+   "metricool_uuid": "-3553461920754086069",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-3553461920754086069",
+   "stock_checked": "repo 2026-12-10 (REST stock_status instock)",
+   "warranty": "18 ماه ضمانت نت الکترونیک",
+   "note": "no comparison per Mohammad 2026-12-16 «مقایسه ای نذار»; 170C last used 2026-11-11 (>30 days), new angle; run started 21:26 Tehran so scheduled for next post day Fri Dec 18"
   }
  ],
  "stories": [
@@ -1686,12 +1721,32 @@
    "interaction_question": "ساب داری؟",
    "stock_checked": "repo 2026-12-10",
    "note": "product of today's reel (rule line 'باند + ساب = توان بریج بالاتر'); previous A704 story 2026-11-03"
+  },
+  {
+   "date": "2026-12-16",
+   "product": "Kenwood KFC-PS170C",
+   "url": "https://lalehstore.com/کامپوننت-کنوود-170c/",
+   "folder": "stories/2026-12-16",
+   "style": "spot",
+   "big": "80W توان RMS",
+   "cta": "کلمه «کامپوننت» رو دایرکت کن",
+   "interaction_question": "ماشینت چیه؟",
+   "stock_checked": "repo 2026-12-10",
+   "note": "product of the reel scheduled Fri Dec 18; Friday story should use another key number (e.g. 56mm)"
   }
  ],
  "articles_used": [
   "https://lalehstore.com/aura-studio-5-vs-4/"
  ],
  "planned_next": [
+  {
+   "idea": "پخش ساده داری و صدای جلو کمه؟ یک باند ۱۶ سانت پرحساسیت (فقط یک مدل موجود؛ حساسیت از صفحه) — ریل تک‌محصولی",
+   "note": "added 2026-12-16, no comparison"
+  },
+  {
+   "idea": "آمپ داری ولی بیس نداری؟ یک ساب ۱۲ اینچ موجود (RMS و امپدانس از صفحه) — ریل تک‌محصولی با قانون انتخاب باکس",
+   "note": "added 2026-12-16, no comparison"
+  },
   {
    "idea": "باند بیضی 6x9 با بیشترین توان: جی‌بی‌ال GX9638 (100W RMS، 2.3ohm، 94dB) در برابر اینفینیتی Kappa 693M (120W RMS، 3ohm، 94dB) — فقط برای ماشینی که آمپ دارد",
    "products": [
@@ -2060,6 +2115,11 @@
    "date": "2026-12-14",
    "finding": "Last complete day Dec 12 (Saturday, no reel): reach 152 (-78% vs 7-day avg 700, Dec 5-11), +1/-1, 11380 followers; Dec 13 incomplete (152). Reel Dec 13 (cold open 92dB, Club 6520 vs GTO609C) after ~14h: 109 views, 49.5% view rate, 4.1s avg watch, 1 comment — weakest early start (Dec 9 had 196 at same age); judge again after 36h. Dec 11 contrarian: 1204 views, 7 saves, 3 shares. Dec 9 quiz still best view rate 63.4%. No-reel days (Thu/Sat) drop reach to ~150-450.",
    "apply": "today rotate to amplifiers (first since Dec 2) with a narrow-address hook that gates the viewer (ساب داری یا نه) + both products in frame 0 + rule frame; comment question ۱/۲ with explained options in first comment; tip: re-share the reel to story at 20:30 and pin the first comment"
+  },
+  {
+   "date": "2026-12-16",
+   "finding": "Last complete day Dec 14 (reel day): reach 397 (-25% vs 6-day avg 528, Dec 8-13), engaged 26 (best of the week), +5/-2, 11382 followers. Dec 15 identical = incomplete; no reel on Tue Dec 15. Reel Dec 14 (narrow address, amp 4ch 804 vs A704) after ~48h: 1222 views, 60.4% view rate, 7.6s avg watch (best), 14 saves (best ever), 2 comments, 2 shares. Dec 13 cold open weakest: 1149 views, 47.2%, 4.6s. Mohammad 2026-12-16: «مقایسه ای نذار».",
+   "apply": "no comparison reel: single-product buyer-situation reel (Kenwood 170C, shallow door 56mm) with an amp-choice rule frame for saves; run was late (21:26) so reel scheduled Fri Dec 18 20:30; tip: pin the first comment and answer car-model comments in the first hour"
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2525,7 +2585,7 @@
   },
   {
    "date": "2026-12-12",
-   "account_reach": 152,
+   "account_reach": 245,
    "views": 276,
    "accounts_engaged": 3,
    "followers_gained": 1,
@@ -2533,18 +2593,40 @@
    "followers": 11380,
    "likely_incomplete": false,
    "note": "Saturday, no reel",
-   "revised": "2026-12-14"
+   "revised": "2026-12-16"
   },
   {
    "date": "2026-12-13",
-   "account_reach": 152,
-   "views": 176,
-   "accounts_engaged": 4,
+   "account_reach": 479,
+   "views": 578,
+   "accounts_engaged": 12,
+   "followers_gained": 1,
+   "followers_lost": 3,
+   "followers": 11382,
+   "likely_incomplete": false,
+   "note": "reel day; same reach as Dec 12 = incomplete",
+   "revised": "2026-12-16"
+  },
+  {
+   "date": "2026-12-14",
+   "account_reach": 397,
+   "views": 461,
+   "accounts_engaged": 26,
+   "followers_gained": 5,
+   "followers_lost": 2,
+   "followers": 11382,
+   "note": "reel day (amp 4ch)"
+  },
+  {
+   "date": "2026-12-15",
+   "account_reach": 397,
+   "views": 461,
+   "accounts_engaged": 7,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "reel day; same reach as Dec 12 = incomplete"
+   "note": "Tuesday — no reel was made (no run); same reach as Dec 14 = incomplete"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -2832,5 +2914,6 @@
   "rule": "studio.py spec must have \"look\": \"modern\" (progress bar, zoom-punch, per-step count-up stat, rule frame with [condition,result] pairs and save pill, outro comment pill, optional hook badge). No arrow glyphs.",
   "sample": "posts/sample-modern/spec.json (layout test only, not real product facts)"
  },
- "cover_rule": "APPROVED 2026-12-03 (Mohammad: «کاره پکیج امنه سبکش هم برای کاور خوبه هم استوری»): every reel cover = creative.py style \"cover\" (headline + yellow headline2, huge tilted product or 2 products with VS, key-number card, badge, brandline; key content in y 285..1635). Samples: posts/2026-12-03-package-protector/cover.json, posts/sample-modern/cover-compare-sample.json. Every story = creative.py style \"spot\" (sample stories/2026-12-03/spec.json). | 2026-12-09 Mohammad: «عکس محصول در کاور ها خیلی کوچکه عکس های بزرگتر استفاده کن به برش دور محصول ها دقت کن»: creative.py cover now draws products bigger (compare 580x660 default, tune with cmp_w/cmp_h/cmp_top; single 760x860). Cut-outs must be exact: round products via ellipse mask (round_cut), check on a coloured background before use."
+ "cover_rule": "APPROVED 2026-12-03 (Mohammad: «کاره پکیج امنه سبکش هم برای کاور خوبه هم استوری»): every reel cover = creative.py style \"cover\" (headline + yellow headline2, huge tilted product or 2 products with VS, key-number card, badge, brandline; key content in y 285..1635). Samples: posts/2026-12-03-package-protector/cover.json, posts/sample-modern/cover-compare-sample.json. Every story = creative.py style \"spot\" (sample stories/2026-12-03/spec.json). | 2026-12-09 Mohammad: «عکس محصول در کاور ها خیلی کوچکه عکس های بزرگتر استفاده کن به برش دور محصول ها دقت کن»: creative.py cover now draws products bigger (compare 580x660 default, tune with cmp_w/cmp_h/cmp_top; single 760x860). Cut-outs must be exact: round products via ellipse mask (round_cut), check on a coloured background before use.",
+ "content_focus_note_2026_12_16": "Mohammad 2026-12-16: «مقایسه ای نذار» — no two-product comparison reels; single-product buyer-situation reels (applied from 2026-12-16; ask whether permanent)"
 }
