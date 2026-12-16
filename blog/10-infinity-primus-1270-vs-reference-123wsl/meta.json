@@ -1,0 +1,46 @@
+{
+ "number": 10,
+ "status": "publishing 2026-12-16",
+ "type": "cluster",
+ "pillar": "ساب",
+ "pillar_post_id": 57141,
+ "title": "ساب اینفینیتی Primus 1270 یا Reference 123WSL؟ مقایسه دو ساب ۱۲ اینچ اینفینیتی",
+ "slug": "infinity-primus-1270-vs-reference-123wsl",
+ "focus_keyword": "ساب اینفینیتی رفرنس",
+ "rank_math_title": "ساب اینفینیتی رفرنس 123WSL یا Primus 1270؟ مقایسه",
+ "rank_math_description": "ساب اینفینیتی رفرنس 123WSL کم عمق و ۴۰۰ وات RMS یا Primus 1270 با ۳۰۰ وات و حساسیت بالاتر؟ مقایسه عمق نصب، آمپ و باکس با مشخصات رسمی.",
+ "excerpt": "Reference 123WSL ساب کم عمق ۸۲٫۵ میلی متری با ۴۰۰ وات RMS و کلید ۲ یا ۴ اهم است و Primus 1270 ساب ۴ اهم ۳۰۰ واتی با حساسیت بالاتر. مقایسه با مشخصات رسمی اینفینیتی.",
+ "categories": [
+  1543
+ ],
+ "featured_media": 59074,
+ "images": {
+  "infinity-primus-1270-vs-reference-123wsl-cover": 59074,
+  "infinity-primus-1270-vs-reference-123wsl-specs": 59075,
+  "primus-1270-vs-reference-123wsl-mounting-depth": 59076,
+  "reference-123wsl-a704-bridge-system": 59077
+ },
+ "alts": {
+  "infinity-primus-1270-vs-reference-123wsl-cover": "ساب اینفینیتی Primus 1270 یا Reference 123WSL؛ مقایسه دو ساب ۱۲ اینچ اینفینیتی",
+  "infinity-primus-1270-vs-reference-123wsl-specs": "مقایسه مشخصات رسمی ساب اینفینیتی Primus 1270 و Reference 123WSL؛ توان RMS، مقاومت، حساسیت، عمق نصب و جنس مخروط",
+  "primus-1270-vs-reference-123wsl-mounting-depth": "مقایسه عمق نصب ساب اینفینیتی Primus 1270 با ۱۴۹٫۵ میلی متر و ساب کم عمق Reference 123WSL با ۸۲٫۵ میلی متر",
+  "reference-123wsl-a704-bridge-system": "چیدمان ساب کم عمق اینفینیتی Reference 123WSL با آمپ ۴ کانال جی بی ال Concert A704 در حالت بریج"
+ },
+ "products_linked": [
+  56611,
+  56610,
+  56617,
+  57031
+ ],
+ "sources": [
+  "https://support.harmanaudio.com/in/en/car-marine/car-speakers/car-speakers-subwoofers/INFINITY+PRIMUS+1270.html",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwadda624b/pdfs/Infinity_Primus_1270_Subwoofer_Spec_Sheet_English.pdf",
+  "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw30ccfcbb/pdfs/Infinity_Primus_1270_Subwoofer_Owners_Manual_Multilingual.pdf",
+  "https://shop.infinityspeakers.com/REFERENCE123WSL.html",
+  "https://shop.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw21f3498a/pdfs/Infinity Reference Series Subwoofers_Shallow Version_Specsheet_EN.pdf",
+  "https://shop.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5e2412cd/pdfs/CA_Infinity_refer 103WSL 123WSL subwoofer_OM_Global_CR_V6_online.pdf",
+  "https://ru.harmanaudio.com/%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D1%8B/infinity/Infinity+Reference+Subwoofers+1270.html",
+  "https://fi.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe1e9bd26/pdfs/Infinity Reference Subwoofers Shallow Mount.pdf",
+  "Store API 56610 56611 56617 57031"
+ ]
+}
