@@ -21,7 +21,7 @@ def banner(slug, img, alt, title, note):
     u = S + slug
     return (f'<div dir="rtl" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:18px;margin-top:24px;margin-bottom:24px;border-radius:18px;background:linear-gradient(110deg,#102537,#234864);color:#fff">'
             f'<a href="{u}" style="display:block;flex-basis:160px;flex-grow:0;flex-shrink:0;background:#fff;border-radius:12px;padding:8px">'
-            f'<img src="{img}" width="160" height="160" loading="lazy" alt="{alt}" style="display:block;width:100%;height:auto;border-radius:8px"></a>'
+            f'<img alt="{alt}" height="160" loading="lazy" src="{img}" style="display:block;width:100%;height:auto;border-radius:8px" width="160"></a>'
             f'<div style="flex-basis:220px;flex-grow:1;flex-shrink:1"><strong style="display:block;font-size:22px;line-height:1.6;color:#fff">{title}</strong>'
             f'<span style="display:block;margin-top:8px;margin-bottom:14px;color:#e9f3fa">{note}</span>'
             f'<a href="{u}" style="display:inline-block;padding-top:9px;padding-bottom:9px;padding-left:18px;padding-right:18px;border-radius:999px;background:#fff;color:#12334b;text-decoration:none;font-weight:700">بررسی مدل</a></div></div>')
