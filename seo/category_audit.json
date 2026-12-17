@@ -16,9 +16,11 @@
    "links": 0,
    "headings": 0,
    "ls_seo": false,
-   "class": "short",
+   "class": "done",
    "phase": 1,
-   "note_2026-12-17": "pillar restored (duplicate with WoodMart extra description, 598 words); meta done; needs Mohammad decision"
+   "done": "2026-12-17",
+   "words_after": 1028,
+   "version": "term form, unquoted attributes; description + WoodMart category_extra_description_text merged (Mohammad), extra emptied; byte-exact read-back"
   },
   {
    "id": 3065,
@@ -50,8 +52,11 @@
    "links": 0,
    "headings": 0,
    "ls_seo": false,
-   "class": "short",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-17",
+   "words_after": 714,
+   "version": "term form, unquoted attributes; description + WoodMart category_extra_description_text merged (Mohammad), extra emptied; byte-exact read-back"
   },
   {
    "id": 3068,
@@ -72,8 +77,11 @@
    "links": 2,
    "headings": 0,
    "ls_seo": false,
-   "class": "short",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-17",
+   "words_after": 1169,
+   "version": "term form, unquoted attributes; description + WoodMart category_extra_description_text merged (Mohammad), extra emptied; byte-exact read-back"
   },
   {
    "id": 4052,
@@ -94,8 +102,11 @@
    "links": 0,
    "headings": 0,
    "ls_seo": false,
-   "class": "short",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-17",
+   "words_after": 691,
+   "version": "term form, unquoted attributes; description + WoodMart category_extra_description_text merged (Mohammad), extra emptied; byte-exact read-back"
   },
   {
    "id": 4493,

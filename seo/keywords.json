@@ -310,8 +310,8 @@
    "phase": 1,
    "page_id": 3067,
    "url": "/amplifier/amplifier-jbl/",
-   "status": "queue",
-   "note": "",
+   "status": "done",
+   "note": "Text + meta 2026-12-17: description and WoodMart extra text merged into one (Mohammad), extra field emptied.",
    "dealer_word_allowed": true,
    "keywords": [
     {
@@ -594,8 +594,8 @@
    "phase": 1,
    "page_id": 3062,
    "url": "/amplifier/amplifier-infinity/",
-   "status": "queue",
-   "note": "",
+   "status": "done",
+   "note": "Text + meta 2026-12-17: description and WoodMart extra text merged into one (Mohammad), extra field emptied.",
    "dealer_word_allowed": true,
    "keywords": [
     {
@@ -842,8 +842,8 @@
    "phase": 1,
    "page_id": 3072,
    "url": "/amplifier/kenwood-amplifier/",
-   "status": "queue",
-   "note": "",
+   "status": "done",
+   "note": "Text + meta 2026-12-17: description and WoodMart extra text merged into one (Mohammad), extra field emptied.",
    "dealer_word_allowed": true,
    "keywords": [
     {
@@ -1019,8 +1019,8 @@
    "phase": 1,
    "page_id": 3059,
    "url": "/amplifier/",
-   "status": "new",
-   "note": "",
+   "status": "done",
+   "note": "Text + meta 2026-12-17: description and WoodMart extra text merged into one (Mohammad), extra field emptied.",
    "dealer_word_allowed": false,
    "keywords": [
     {

@@ -205,7 +205,16 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
   and list them in the report (found 2026-12-05: 12597 post 6975, 36106 Flip 6, 23738).
 - Long browser loops: run them in the background and store results on `window`, then poll (tool timeout 45 s).
 
+- (2026-12-17) WoodMart term meta `category_extra_description_text` («توضیحات اضافه دسته», printed as `.wd-term-desc` under the products) counts as
+  part of the category text: check it before writing (term form field). The amplifier categories 3059/3062/3067/3072 had one; Mohammad approved merging
+  it into the description and emptying the field (done 2026-12-17, one term-form save). `<img>` attributes come back in kses (alphabetical) order:
+  write them in that order. Attribute values with spaces (alt, style) are impossible with the unquoted workaround: alt = model code, styles split
+  into single-value properties (padding-top…, flex-basis/grow/shrink).
+- (2026-12-17) GSC page impressions for Persian URLs: filter `page contains` with the percent-encoded slug or a Latin part (model code);
+  Persian text in the filter and `get_search_by_page_query` return «no data».
+
 ## Page health checklist (Mohammad 2026-12-09 — EVERY page the job touches, binding)
+(Mohammad 2026-12-17: «ضمانت و ویژگی رو کار نداشته باش» — do not check or report warranty texts or product attribute values any more.)
 Mohammad: «هر صفحه رو که بررسی می‌کنه و می‌خواد موارد دیگه رو انجام بده، این موارد و موارد مشابه رو در اون صفحه بررسی و رفع کنه».
 Trigger: an outside SEO audit of `/speaker/jbl-speaker/` (2026-12-09) found these; check them, and anything similar, on every
 category, tag and product page before finishing it.

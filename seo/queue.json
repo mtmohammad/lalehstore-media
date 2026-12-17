@@ -8246,7 +8246,8 @@
    "task": "category",
    "url": "https://lalehstore.com/amplifier/kenwood-amplifier/",
    "note": "Kenwood amplifier category, not in queue.categories (23 imp, pos 14.4; GSC 3 months to 2026-12-02). Look up the id by slug, add it to queue.categories, apply the category template (amp → /best-car-amplifier/). Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3072 found 2026-12-09; use seo/keywords.json.)",
-   "id": 3072
+   "id": 3072,
+   "status": "done 2026-12-17 (Mohammad: description + WoodMart extra text merged into one text, extra field emptied; keyword-map meta)"
   },
   {
    "date": "2026-12-10",
@@ -8261,13 +8262,15 @@
    "url": "https://lalehstore.com/amplifier/amplifier-infinity/",
    "note": "Infinity amplifier category, not in queue.categories (2 imp, pos 20; GSC 3 months to 2026-12-02). Same as Kenwood amp category. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3062 found 2026-12-09; use seo/keywords.json.)",
    "id": 3062,
-   "status_note": "2026-12-17: pillar written then RESTORED by the quality gate — the category already shows a WoodMart «category_extra_description_text» (598 words, own H2s/table/FAQ) under the products, so the page had two texts. Same on 3059, 3067, 3072. Waiting for Mohammad: merge into the description (and empty the extra field) or keep the extra text. Rank Math meta per keyword map applied (kept). Old <h1> in the description → <h2> (duplicate H1)."
+   "status_note": "2026-12-17: pillar written then RESTORED by the quality gate — the category already shows a WoodMart «category_extra_description_text» (598 words, own H2s/table/FAQ) under the products, so the page had two texts. Same on 3059, 3067, 3072. Waiting for Mohammad: merge into the description (and empty the extra field) or keep the extra text. Rank Math meta per keyword map applied (kept). Old <h1> in the description → <h2> (duplicate H1).",
+   "status": "done 2026-12-17 (Mohammad: description + WoodMart extra text merged into one text, extra field emptied; keyword-map meta)"
   },
   {
    "date": "2026-12-12",
    "task": "category",
    "note": "JBL amplifier category (look it up under /amplifier/ by name/slug; not in GSC export, not in queue.categories). Same as Kenwood amp category. Skip and say so if it has no in-stock product. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3067 found 2026-12-09; use seo/keywords.json.)",
-   "id": 3067
+   "id": 3067,
+   "status": "done 2026-12-17 (Mohammad: description + WoodMart extra text merged into one text, extra field emptied; keyword-map meta)"
   },
   {
    "date": "2026-12-14",
