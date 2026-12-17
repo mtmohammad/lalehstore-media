@@ -30,8 +30,11 @@
    "links": 0,
    "headings": 0,
    "ls_seo": false,
-   "class": "weak",
-   "phase": 3
+   "class": "done",
+   "phase": 3,
+   "done": "2026-12-17",
+   "words_after": 747,
+   "version": "term form, unquoted attributes; merged + corrected (Mohammad request); byte-exact read-back"
   },
   {
    "id": 3066,
