@@ -1,0 +1,84 @@
+{
+ "taken": "2026-12-17 Tehran, before out-of-stock writes",
+ "note": "Old content = new content with the ls-seo block (first <!-- ls-seo:start -->…<!-- ls-seo:end -->\\n) removed and every edit reversed (new → old). old_sha256 = sha256 of the old content (verify after rollback).",
+ "items": {
+  "39402": {
+   "old_title_live": "مشخصات، خرید و قیمت چراغ قوه اضطراری شارژی پرودو مدل PD-LS2IN1TSL | لاله استور",
+   "old_sha256": "27f2873a1ed4992c1398e0ef706f501469e1786adbc5128c0886869581416a80",
+   "old_len": 4914,
+   "edits": [],
+   "robots": "index"
+  },
+  "39344": {
+   "old_title_live": "مشخصات، قیمت و خرید ضبط کاروزریا مدل 5004 | بلوتوث دار- پنل جدا | لاله استور",
+   "old_sha256": "d81de6434841bb6d5edb4f1a051eb757df784a47fe4a1f65328bdac553b6fcf0",
+   "old_len": 4630,
+   "edits": [
+    [
+     " را یر طرف می کند",
+     " را برطرف می کند"
+    ]
+   ],
+   "robots": "index"
+  },
+  "39185": {
+   "old_title_live": "مشخصات، قیمت و خرید چراغ قوه پلیسی پرودو مدل PD-LS18WFL | فروشگاه لاله استور",
+   "old_sha256": "96fef2f7f83e198924eb343400950621dbdd9845cc32ec35db23ac2991fddca3",
+   "old_len": 6007,
+   "edits": [
+    [
+     "<a style=\"color: #ff6600;\" href=\"https://iranporodo.com/%DA%86%D8%B1%D8%A7%D8%BA-%D9%82%D9%88%D9%87-%D9%BE%D9%84%DB%8C%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%D9%BE%D8%B1%D9%88%D8%AF%D9%88-%D9%85%D8%AF%D9%84-pd-ls18wfl/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ایران پرودو</a>",
+     "ایران پرودو"
+    ]
+   ],
+   "robots": "index"
+  },
+  "35732": {
+   "old_title_live": "خرید و قیمت ساندبار جی بی ال مدل Bar 2.1 Deep Bass MK2 ا JBL 2.1 Deep Bass MK2 | لاله استور",
+   "old_sha256": "68ed0f4dbb2d76ab1228371c615af57e76e9dcd8785aac793ed908bd1f5e4615",
+   "old_len": 6625,
+   "edits": [
+    [
+     "<h1 style=\"text-align: justify;\"><span style=\"font-size: 14pt; color: #000000;\">ویژگی های کلیدی JBL 2.1 Deep Bass MK2</span></h1>",
+     "<h2 style=\"text-align: justify;\"><span style=\"font-size: 14pt; color: #000000;\">ویژگی های کلیدی JBL 2.1 Deep Bass MK2</span></h2>"
+    ],
+    [
+     "<a style=\"color: #0000ff; text-decoration: underline;\" href=\"https://lalehstore.com/%d8%b3%d8%a7%d9%86%d8%af%d8%a8%d8%a7%d8%b1-%d8%a8%db%8c-%d8%b3%db%8c%d9%85-%d8%ac%db%8c-%d8%a8%db%8c-%d8%a7%d9%84-%d9%85%d8%af%d9%84-sb170/\" target=\"_blank\" rel=\"noopener\">ساندبار بی سیم جی بی ال مدل SB170 ا JBL Cinema SB170</a>",
+     "ساندبار بی سیم جی بی ال مدل SB170 ا JBL Cinema SB170"
+    ]
+   ],
+   "robots": "index"
+  },
+  "38067": {
+   "old_title_live": "قیمت و خرید اسپیکر بلوتوثی قابل حمل ساندتک مدل Trill ا Porodo TRILL Soundtec Portable speaker with RGB",
+   "old_sha256": "56a36c40a55a755f1563b4af00d40f60f0b9bb850292ef30ec6f8fa5da61b308",
+   "old_len": 6896,
+   "edits": [],
+   "robots": "index"
+  },
+  "37926": {
+   "old_title_live": "مشخصات، خرید و قیمت اسپیکر بلوتوثی قابل حمل پرودو مدل CAPSULE Soundtec porodo | لاله استور",
+   "old_sha256": "60d1474448711d7c027f1f6a046f3ff520062fc619b9c5e62b4b85fc8059431b",
+   "old_len": 4945,
+   "edits": [
+    [
+     "<a style=\"color: #ff6600; text-decoration: underline;\" href=\"https://iranporodo.com/\" target=\"_blank\" rel=\"noopener\">porodo</a>",
+     "porodo"
+    ]
+   ],
+   "robots": "index"
+  },
+  "37989": {
+   "old_title_live": "خرید و قیمت هدفون مخصوص بازی پرودو مدل PDX414 ا Porodo Gaming Headphone HD Sound With RGB",
+   "old_sha256": "a348e9e78a21d0862b9d48e3ef7c78efe4149c25725d6d2f2acf83d114771600",
+   "old_len": 4464,
+   "edits": [
+    [
+     "<a href=\"https://iranporodo.com/gaming/gaming-headset/\" target=\"_blank\" rel=\"noopener\">porodo</a>",
+     "porodo"
+    ]
+   ],
+   "robots": "index (rank_math_robots before: index)"
+  }
+ }
+}

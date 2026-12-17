@@ -445,7 +445,7 @@
    "url": "https://lalehstore.com/jbl-stage3-9637/",
    "name": "باند جی بی ال 9637",
    "imp60": 18,
-   "status": "todo"
+   "status": "skipped 2026-12-17 (out of stock, published 2026-10-17 < 6 months → no block; recheck later)"
   },
   {
    "id": 56618,
@@ -459,7 +459,7 @@
    "url": "https://lalehstore.com/jbl-stage2-634/",
    "name": "باند جی بی ال 634 سری Stage2",
    "imp60": 16,
-   "status": "todo"
+   "status": "done 2026-12-17"
   },
   {
    "id": 21346,
@@ -489,6 +489,14 @@
    "imp60": null,
    "note": "added 2026-12-13 from priority products 2026-12-09 (GSC 90 days: 25 imp)",
    "status": "done 2026-12-13"
+  },
+  {
+   "id": 57449,
+   "url": "https://lalehstore.com/jbl-stage3-427f/",
+   "name": "باند گرد جی بی ال Stage3 427F | بلندگو گرد ۴ اینچ ۳۰ وات",
+   "imp60": null,
+   "note": "added 2026-12-17 from priority products 2026-12-10 (GSC 90 days: 4 imp)",
+   "status": "done 2026-12-17"
   }
  ],
  "out_of_stock": [
@@ -2637,7 +2645,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (50 imp/12m: specs title + replacement block)"
   },
   {
    "id": 39344,
@@ -2650,7 +2658,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (58 imp/12m: specs title + replacement block Pioneer 325/720; typo fix)"
   },
   {
    "id": 39309,
@@ -2663,7 +2671,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (11 imp/12m: no same-type in stock → unchanged)"
   },
   {
    "id": 39185,
@@ -2676,7 +2684,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (35 imp/12m: specs title; no same-type flashlight in stock → no block; iranporodo link removed)"
   },
   {
    "id": 39097,
@@ -2689,7 +2697,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (8 imp/12m: no headlamp in stock → unchanged)"
   },
   {
    "id": 38067,
@@ -2702,7 +2710,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (16 imp/12m: replacement block)"
   },
   {
    "id": 38025,
@@ -2715,7 +2723,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (2 imp/12m on a variation URL: no gaming headset in stock → unchanged)"
   },
   {
    "id": 37989,
@@ -2728,7 +2736,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (0 imp/12m: noindex,follow; iranporodo link removed)"
   },
   {
    "id": 37926,
@@ -2741,7 +2749,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (8 imp/12m: replacement block; iranporodo link removed)"
   },
   {
    "id": 35732,
@@ -2754,7 +2762,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-17 (30 imp/12m: specs title; no soundbar in stock → no block; content H1→H2, SB170 link removed)"
   },
   {
    "id": 35634,
@@ -8146,7 +8154,8 @@
    ],
    "urls": [
     "https://lalehstore.com/jbl-stage3-427f/"
-   ]
+   ],
+   "progress": "2026-12-17: /jbl-stage3-427f/ (57449) and /jbl-stage2-634/ (56345) done; /jbl-stage3-9637/ (56347) out of stock + published < 6 months → no block; /آمپلی-فایر-کنوود-8400/ (11859) pending"
   },
   {
    "date": "2026-12-11",
@@ -8251,7 +8260,8 @@
    "task": "category",
    "url": "https://lalehstore.com/amplifier/amplifier-infinity/",
    "note": "Infinity amplifier category, not in queue.categories (2 imp, pos 20; GSC 3 months to 2026-12-02). Same as Kenwood amp category. Mohammad 2026-12-04 (chat): add every remaining GSC opportunity for the brands he sells now (mainly JBL + Infinity; also Kenwood, Carozeria, modems, Part Electric). (id 3062 found 2026-12-09; use seo/keywords.json.)",
-   "id": 3062
+   "id": 3062,
+   "status_note": "2026-12-17: pillar written then RESTORED by the quality gate — the category already shows a WoodMart «category_extra_description_text» (598 words, own H2s/table/FAQ) under the products, so the page had two texts. Same on 3059, 3067, 3072. Waiting for Mohammad: merge into the description (and empty the extra field) or keep the extra text. Rank Math meta per keyword map applied (kept). Old <h1> in the description → <h2> (duplicate H1)."
   },
   {
    "date": "2026-12-12",
