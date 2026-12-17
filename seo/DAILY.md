@@ -207,7 +207,9 @@ links or < 2 headings, `review` ≥ 300 with links + headings. Re-measure the li
 
 - (2026-12-17) WoodMart term meta `category_extra_description_text` («توضیحات اضافه دسته», printed as `.wd-term-desc` under the products) counts as
   part of the category text: check it before writing (term form field). The amplifier categories 3059/3062/3067/3072 had one; Mohammad approved merging
-  it into the description and emptying the field (done 2026-12-17, one term-form save). `<img>` attributes come back in kses (alphabetical) order:
+  it into the description and emptying the field (done 2026-12-17, one term-form save). STANDING RULE (Mohammad 2026-12-17): on the text day of
+  ANY category or tag that has this extra text, merge it into the ONE description text (keep every correct fact, link, question and image; drop
+  duplicates) and empty `category_extra_description_text` in the same term-form save; back up both fields first and compare both after the save. `<img>` attributes come back in kses (alphabetical) order:
   write them in that order. Attribute values with spaces (alt, style) are impossible with the unquoted workaround: alt = model code, styles split
   into single-value properties (padding-top…, flex-basis/grow/shrink).
 - (2026-12-17) GSC page impressions for Persian URLs: filter `page contains` with the percent-encoded slug or a Latin part (model code);
