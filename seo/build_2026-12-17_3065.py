@@ -39,7 +39,7 @@ html = f'''<!-- ls-seo:start -->
 <ul>
 <li>{a('best-car-amplifier/', 'بهترین آمپلی فایر ماشین')}: آمپ ۲ کانال، ۴ کانال و مونو برای هر سیستم</li>
 <li>همه مدل‌ها در دسته {a('amplifier/', 'آمپلی فایر ماشین')}؛ برندهای دیگر: {a('amplifier/amplifier-jbl/', 'آمپ جی بی ال')}، {a('amplifier/kenwood-amplifier/', 'آمپ کنوود')} و {a('amplifier/amplifier-infinity/', 'آمپ اینفینیتی')}</li>
-<li>برای تکمیل سیستم: {a('car-speaker/', 'بلندگو ماشین')}، {a('car-subwoofer/', 'ساب ووفر ماشین')} و {a('car-cd-player/pioneer-car-cd-player/', 'رادیو پخش پایونیر')}</li>
+<li>برای تکمیل سیستم: {a('car-speaker/', 'بلندگو ماشین')}، {a('car-subwoofer/', 'ساب ووفر ماشین')} و {a('car-cd-player/', 'رادیو پخش ماشین')}</li>
 </ul>
 <h2>پرسش‌های رایج آمپلی فایر پایونیر</h2>
 <h3>آمپلی فایر پایونیر 6704 چند وات است؟</h3>
