@@ -1,0 +1,26 @@
+{
+ "style": "cover",
+ "headline": "آمپ داری؟",
+ "headline2": "بیس نداری؟ ساب ۱۲ اینچ",
+ "products": [
+  {
+   "img": "alpha121w.png",
+   "brand": "اینفینیتی",
+   "model": "Alpha 121W"
+  }
+ ],
+ "big": {
+  "v": "250W",
+  "k": "توان RMS"
+ },
+ "badge": "۲۰ ثانیه",
+ "brandline": "ساب اینفینیتی Alpha 121W",
+ "hl_px": 120,
+ "img_left": 250,
+ "img_top": 700,
+ "img_w": 580,
+ "img_h": 580,
+ "img_rot": 0,
+ "big_left": 270,
+ "big_top": 1300
+}
