@@ -20,6 +20,9 @@ images. Read it first; append after publishing. Pillar URLs are taken from here 
   (e.g. «ساب ووفر جی بی ال» → /car-subwoofer/sub-woofer-jbl/, «ساب ووفر اینفینیتی» → /car-subwoofer/sub-woofer-infinity/),
   and to the brand hub. The daily SEO job links the category back to the article (seo/DAILY.md, «Blog sync»).
 
+## «بهترین …» articles (Mohammad, 1405-09-28)
+In an article whose title/keyword is «بهترین …», Carozeria and Zenon are not presented as best picks (they are not among the best). In other articles they stay as before (head-unit-only, never amplifier speakers).
+
 ## Justified text — required in every article (Mohammad, 1405-08-09)
 Every `<p>` and `<li>` of the body gets `style="text-align:justify;text-justify:inter-word"` so lines are flush on both
 sides (headings, figures and table cells keep their own alignment). Check it on the 390 px screenshot.
