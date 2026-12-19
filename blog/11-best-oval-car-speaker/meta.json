@@ -1,0 +1,65 @@
+{
+ "number": 11,
+ "status": "ready, not published (WordPress logged out on 2026-12-19 run)",
+ "type": "cluster",
+ "pillar": "باند",
+ "pillar_post_id": 58360,
+ "title": "بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی و کاروزریا با آمپ و بدون آمپ",
+ "slug": "best-oval-car-speaker",
+ "focus_keyword": "بهترین باند بیضی",
+ "secondary_keywords": [
+  "بهترین باند بیضی ماشین",
+  "قوی ترین باند بیضی",
+  "رینگ باند بیضی"
+ ],
+ "rank_math_title": "بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی، کاروزریا",
+ "rank_math_description": "بهترین باند بیضی ۶×۹ برای ماشین با پخش یا آمپ: مقایسه حساسیت، اهم، توان RMS و عمق نصب جی بی ال، اینفینیتی و کاروزریا با مشخصات رسمی.",
+ "excerpt": "برای پخش ماشین، باند بیضی ۶×۹ با حساسیت ۹۴ دسی بل و ۲٫۳ تا ۳ اهم مثل جی بی ال GX9638 یا اینفینیتی Reference 9633ix؛ برای آمپ ۴ کانال، Kappa 693M با ۱۲۰ وات RMS. جدول مشخصات، عمق نصب و رینگ.",
+ "categories": [
+  1543
+ ],
+ "images": {
+  "best-oval-car-speaker-cover": null,
+  "oval-speaker-sensitivity-impedance": null,
+  "ref-9633ix-a704-rear-deck-system": null,
+  "oval-speaker-mounting-depth-ring": null
+ },
+ "alts": {
+  "best-oval-car-speaker-cover": "بهترین باند بیضی ماشین؛ باند بیضی اینفینیتی Reference 9633ix، جی بی ال GX9638 و کاروزریا CRX-6986",
+  "oval-speaker-sensitivity-impedance": "مقایسه حساسیت، مقاومت و توان RMS باندهای بیضی جی بی ال GX9638، اینفینیتی Reference 9633ix، Kappa 693M و جی بی ال Stage1 9631",
+  "ref-9633ix-a704-rear-deck-system": "چیدمان باند بیضی اینفینیتی Reference 9633ix روی طاقچه عقب با آمپ ۴ کانال جی بی ال Concert A704",
+  "oval-speaker-mounting-depth-ring": "عمق نصب و ابعاد برش باند بیضی جی بی ال Stage1 9631، اینفینیتی Reference 9633ix و Kappa 693M و رینگ باند بیضی ۶×۹"
+ },
+ "dims": {
+  "best-oval-car-speaker-cover": [
+   1200,
+   675
+  ],
+  "oval-speaker-sensitivity-impedance": [
+   1200,
+   720
+  ],
+  "ref-9633ix-a704-rear-deck-system": [
+   1200,
+   720
+  ],
+  "oval-speaker-mounting-depth-ring": [
+   1200,
+   720
+  ]
+ },
+ "products_linked": [
+  56486,
+  57458,
+  57456,
+  56617,
+  58561
+ ],
+ "sources": [
+  "https://vn.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb12a94e1/pdfs/JBL_GX_Series_Speakers_Spec_Sheet_English.pdf",
+  "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe9aac96d/pdfs/JBL_Stage1_Speakers_Spec_Sheet_English.pdf",
+  "https://support.harmanaudio.com/gb/en/car-marine/car-speakers/car-speakers-multi-element/REFERENCE+9633IX.html",
+  "Store API 56486 57457 57456 57458 56555 56732 56733 56734 21346 56739 56742 56743 56744 58561 56617"
+ ],
+ "publish_steps": "see blog/README.md step 5; figures in article.html are {{IMG:name}} placeholders -> replace with <figure class=\"wp-block-image size-full\"><img src alt width height class=wp-image-ID></figure> after upload; featured = cover"
+}
