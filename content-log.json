@@ -1816,6 +1816,19 @@
    "stock_checked": "repo 2026-12-12",
    "music": "suggested: Push (Instrumental) — Tony Dark Eyes",
    "note": "product of today's reel; 250W in the badge overflowed, so 90dB used as the key number"
+  },
+  {
+   "date": "2026-12-19",
+   "product": "Infinity Alpha 121W",
+   "url": "https://lalehstore.com/infinity-alpha-121w/",
+   "folder": "stories/2026-12-19",
+   "style": "spot",
+   "big": "35Hz شروع پاسخ فرکانسی",
+   "cta": "کلمه «ساب» رو دایرکت کن",
+   "interaction_question": "چه آمپی داری؟",
+   "stock_checked": "repo 2026-12-12",
+   "music": "suggested: Push (Instrumental) — Tony Dark Eyes",
+   "note": "Saturday, no reel: product of the most recent published auto reel (Dec 18 20:30); previous Alpha story used 90dB. Site unreachable from cloud (curl 000)."
   }
  ],
  "articles_used": [
@@ -2114,6 +2127,18 @@
    "date": "2026-12-18",
    "finding": "Last complete day Dec 16 (reel 21:50): reach 702 (+4% vs 7-day avg 676, Dec 9-15), engaged 6, +0/-4, followers 11378. Dec 17 (Thu, no reel) incomplete: reach 338. Reel Dec 16 (Kenwood 170C, relatable scene, single product) after ~35h: 1050 views, 61.1% view rate, 4.97s watch, 5 saves, 2 comments, 1 share — view rate ok, saves weaker than Dec 14 amp reel (1247 views, 14 saves, 7.5s). Dec 13 still weakest view rate 47.1%. Comments stay 1-2 per reel. No story data in Metricool for Dec 15-17 (only Dec 16 row with 0 reach).",
    "apply": "Today: single-product buyer-situation reel with a 3-line practical rule frame (saves drive) and an open comment question about car + amp. Tip: pin the first comment and answer every car-model comment in the first hour."
+  },
+  {
+   "date": "2026-12-19",
+   "finding": "Last complete day Dec 17 (Thu, no reel): reach 365 (-45% vs 7-day avg 670, Dec 10-16), views 397, engaged 8, +3/-2, followers 11378. Dec 18 incomplete (reach 261, followers missing). Reel Dec 18 (Alpha 121W, quick solution) published 20:30 OK; after ~12h: 243 views, 61.9% view rate, 6.26s watch, 3 saves, 0 comments — strong early start (Dec 16 had ~125 views at <24h). Dec 14 amp reel still best (1260 views, 14 saves, 7.5s). Dec 13 weakest view rate 47.1%. No story data in Metricool for Dec 16-18 (only Dec 16 row with 0 reach). Price vs no-price: all recent reels price_mode off — no comparison yet.",
+   "apply": "Saturday story: Alpha 121W with a new key number (35Hz) and question «چه آمپی داری؟»; next reel keep single-product buyer-situation + practical rule frame (saves). Tip: re-share the Dec 18 reel to story and answer car/amp comments."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "weekly_summary",
+   "week": "2026-12-12..2026-12-18",
+   "finding": "Reels: 4 (Dec 13, 14, 16, 18); avg views of the 3 matured reels 1162 (target 2000), saves 5/14/5 (target 15), comments 1-2 per reel. Account reach daily 245-1452, reel days 479-1452 vs no-reel days 245-424; followers 11380 -> 11378 (+12/-14 Dec 12-17). Sales/DM signals: no data in Metricool.",
+   "apply": "Keep 5 auto reels/week; single-product buyer-situation hooks + rule frame for saves; add a clearer comment question with easy answers (۱/۲ or car model)."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2642,14 +2667,26 @@
   },
   {
    "date": "2026-12-17",
-   "account_reach": 338,
-   "views": 375,
-   "accounts_engaged": 6,
+   "account_reach": 365,
+   "views": 397,
+   "accounts_engaged": 8,
+   "followers_gained": 3,
+   "followers_lost": 2,
+   "followers": 11378,
+   "likely_incomplete": false,
+   "note": "Thursday, no reel; follower metrics missing at observation",
+   "revised": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "account_reach": 261,
+   "views": 294,
+   "accounts_engaged": 8,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Thursday, no reel; follower metrics missing at observation"
+   "note": "Friday, reel Alpha 121W published 20:30; follower metrics missing at observation"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
