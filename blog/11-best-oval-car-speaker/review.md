@@ -1,5 +1,5 @@
-# Review: 11 بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی و کاروزریا با آمپ و بدون آمپ
-Date: 2026-12-19 · Type: cluster (pillar باند, post 58360) · Focus keyword: بهترین باند بیضی · Slug: best-oval-car-speaker · Words: 1737
+# Review: 11 بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی و کنوود با آمپ و بدون آمپ
+Date: 2026-12-19 · Type: cluster (pillar باند, post 58360) · Focus keyword: بهترین باند بیضی · Slug: best-oval-car-speaker · Words: 1853
 
 ## Pre-writing
 - Cannibalization: closest = pillar #7 /best-car-speaker/ (focus «بهترین باند ماشین», covers round + oval, ranks 6.7 for «بهترین باند بیضی» with 6 imp). This cluster is oval-only (6×9 deck speakers): adds Kappa 693M / Primus 693M, mounting depth + cutout, ring, Carozeria/Zenon oval list; links pillar with anchor «بهترین باند ماشین». Sibling #9 /jbl-club-vs-stage-speaker/ (series) linked. Focus keyword not owned by any post.
@@ -26,15 +26,18 @@ Date: 2026-12-19 · Type: cluster (pillar باند, post 58360) · Focus keyword
 | 13 | +3 dB ≈ double power | general (10·log10 2 = 3.01) | | DERIVED |
 | 14 | Ring: black plastic, tall wall for mounting depth, screw holes, sold per piece | Store API 58561 short description | «دیواره بلند برای ایجاد عمق نصب»، «برای یک عدد» | VERIFIED |
 | 15 | Warranty JBL/Infinity «12 ماه ضمانت صوت ایران کیش» | Store API 56486 57457 57456 57458 56555 | attribute ضمانت | VERIFIED |
-| 16 | «قوی ترین»: Kappa 693M & CRX-6970 120 W = highest RMS among in-stock ovals | Store API list of in-stock 6×9 (this run) | | VERIFIED (criterion stated) |
+| 17 | Kenwood KFC-HQR710EX 7×10, 155 W RMS, 700 W peak, 3 Ω, 97 dB/W@1m, 63 Hz–23 kHz, Horn tweeter, depth 88 mm | www2.jvckenwood.com/sg/car/speaker&amplifier/pm_hqr | "RMS Input Power 155W", "3ohms", "97dB" (dB/W at 1m), "88mm" | VERIFIED |
+| 18 | 710EX at 2.83 V ≈ 2.7 W → ≈ +4 dB vs 1 W figure | 10·log10(8.01/3) = 4.3 | | DERIVED |
+| 19 | 710EX in stock, store attrs match official; warranty conflict on page (attr 12 months نت الکترونیک vs description 18) | Store API 11849 | | VERIFIED / warranty not quoted |
+| 16 | «قوی ترین»: Kenwood 710EX 155 W highest among in-stock JBL/Infinity/Kenwood ovals; Kappa 693M 120 W highest 6×9 | Store API list of in-stock 6×9 (this run) | | VERIFIED (criterion stated) |
 
-Products linked: 56486 GX9638, 57458 REF 9633ix, 57456 Kappa 693M, 56617 Concert A704, 58561 ring 6×9 — published ✓ in stock ✓ (Store API 2026-12-19) permalink = href ✓. Named only (in stock): Stage1 9631, Primus 693M, Carozeria/Zenon models.
+Products linked: 56486 GX9638, 57458 REF 9633ix, 57456 Kappa 693M, 11849 Kenwood 710EX, 56617 Concert A704, 58561 ring 6×9 — published ✓ in stock ✓ (Store API 2026-12-19) permalink = href ✓. Named only (in stock): Stage1 9631, Primus 693M. Carozeria/Zenon removed on Mohammad's request (rows 8, 9 of fact table no longer in text).
 Banned-content scan: 0 hits.
-Links checked: 11 internal + 4 related-list, all 200 (HEAD from site tab, 2026-12-19); 2 external JBL PDFs opened with WebFetch.
+Links checked: 14 internal + 4 related-list (Kenwood + Pioneer categories, Pioneer 6975 post 12597 added on Mohammad's request), all 200 (HEAD from site tab, 2026-12-19); 2 JBL PDFs + Kenwood HQR page opened with WebFetch.
 Slop check: none of the listed phrases; no em dash. ZWNJ only in «می‌/نمی‌» and «‌ها».
 
 ## On-page
-Title (53 chars): بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی، کاروزریا · Meta (132 chars) · Internal links: 11 in body (pillar, sibling, 3 categories, JBL hub, 5 products) + related list · External: 2 · Images: 3 in text + featured, alt ✓, width/height ✓
+Title (51 chars): بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی و کنوود · Meta (128 chars) · Internal links: 14 in body (pillar, sibling, 4 categories, JBL hub, 6975 post, 6 products) + related list · External: 3 · Images: 3 in text + featured, alt ✓, width/height ✓
 Secondary keywords (Rank Math): بهترین باند بیضی ماشین, قوی ترین باند بیضی, رینگ باند بیضی (ring query belongs to the product page → only FAQ/H2 wording + link).
 
 ## Score
@@ -42,10 +45,10 @@ Secondary keywords (Rank Math): بهترین باند بیضی ماشین, قو�
 |---|---|---|---|
 | A Accuracy & evidence | 27 | 30 | Kappa/Primus 693M and depths from store pages only |
 | B Reader value | 23 | 25 | |
-| C On-page SEO & links | 17 | 20 | 11 internal links (README requires hub + both categories; checklist max 10) |
+| C On-page SEO & links | 16 | 20 | 14 internal links / 6 products (above checklist caps; extra links asked by Mohammad) |
 | D AI-citation readiness | 14 | 15 | |
-| E Technical & publishing | 6 | 10 | not yet published: live checks pending |
-| **Total** | **87** | **100** | |
+| E Technical & publishing | 10 | 10 | live: 4 images 200, all links 200, Rank Math title/description live, one Article schema, index/follow |
+| **Total** | **90** | **100** | |
 
 P0 issues: none
-DECISION: READY. Not published on 2026-12-19: WordPress in the Claude app browser showed the login page (reauth). Next run publishes this folder as-is (re-check stock first).
+DECISION: PUBLISH (post 59126, https://lalehstore.com/best-oval-car-speaker/). Scheduled run found WordPress logged out; Mohammad logged in later the same day and asked for the Kenwood/Pioneer change before publishing.

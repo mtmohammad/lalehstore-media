@@ -298,6 +298,34 @@
     "reference-123wsl-a704-bridge-system": 59077
    },
    "note": "calendar date 1405-09-24 (Tue run fired by hand a day late). WordPress was logged out at start, logged in during the run. Container could not reach lalehstore.com; photos fetched via desktop VM into shop-mcp/_blog10_tmp (temp copies left, deletion not allowed); images/content fetched in-page from repo commits 12ea780/6dd165d. 123WSL site photos are 535 px (no larger on site) -> shown at or below native size. Link added to pillar «مقالات مرتبط»."
+  },
+  {
+   "number": 11,
+   "title": "بهترین باند بیضی ماشین؛ جی بی ال، اینفینیتی و کنوود با آمپ و بدون آمپ",
+   "type": "cluster",
+   "pillar": "باند",
+   "pillar_post_id": 58360,
+   "post_id": 59126,
+   "url": "https://lalehstore.com/best-oval-car-speaker/",
+   "date": "2026-12-19",
+   "jalali": "1405-09-28",
+   "focus_keyword": "بهترین باند بیضی",
+   "words": 1853,
+   "products_linked": [
+    56486,
+    57458,
+    57456,
+    11849,
+    56617,
+    58561
+   ],
+   "images": {
+    "best-oval-car-speaker-cover": 59122,
+    "oval-speaker-sensitivity-impedance": 59123,
+    "ref-9633ix-a704-rear-deck-system": 59124,
+    "oval-speaker-mounting-depth-ring": 59125
+   },
+   "note": "scheduled run found WordPress logged out; article saved, Mohammad logged in and asked: Carozeria (and its Zenon section) removed, Kenwood 710EX (7x10, in stock) linked, Kenwood + Pioneer categories and Pioneer 6975 post (12597) linked. Images/content fetched in-page from repo commit 21c7126. Photos via desktop VM in shop-mcp/_blog11_tmp (temp copies left). Link added to pillar «مقالات مرتبط». 710EX warranty differs on its page (attribute 12 months, description 18) -> not quoted."
   }
  ]
 }
