@@ -6,7 +6,7 @@ ac="#ff6a00"
 jobs={}
 jobs["best-oval-car-speaker-cover"]=article_cover(
   "بهترین باند بیضی ماشین",
-  "جی بی ال، اینفینیتی و کاروزریا؛ با آمپ و بدون آمپ",["ref9633","gx9638","crx6986"],ac=ac)
+  "جی بی ال، اینفینیتی و کنوود؛ با آمپ و بدون آمپ",["ref9633","gx9638","kappa693"],ac=ac)
 
 # 1) sensitivity / impedance cards
 cards=[("gx9638","JBL GX9638","94","2.3","100","۲٫۸۳ ولت"),
