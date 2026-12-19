@@ -389,7 +389,7 @@
    "url": "https://lalehstore.com/jbl-stage1-621f/",
    "name": "باند جی بی ال 621F سری Stage1",
    "imp60": 24,
-   "status": "todo"
+   "status": "done 2026-12-19"
   },
   {
    "id": 13783,
@@ -497,6 +497,14 @@
    "imp60": null,
    "note": "added 2026-12-17 from priority products 2026-12-10 (GSC 90 days: 4 imp)",
    "status": "done 2026-12-17"
+  },
+  {
+   "id": 57451,
+   "url": "https://lalehstore.com/jbl-stage1-52f/",
+   "name": "باند گرد جی بی ال Stage1 52F | بلندگو گرد 5 اینچ",
+   "imp60": null,
+   "note": "added 2026-12-19 from priority products 2026-12-11 (GSC 90 days: 4 imp)",
+   "status": "done 2026-12-19"
   }
  ],
  "out_of_stock": [
@@ -2775,7 +2783,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (10 imp/12 mo), no block: no soundbar in stock)"
   },
   {
    "id": 35499,
@@ -2788,7 +2796,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (12 imp/12 mo), unchanged: Elementor page (post_content not rendered); 1–29 = no title change)"
   },
   {
    "id": 34359,
@@ -2800,7 +2808,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (11 imp/12 mo), no block: no blender in stock)"
   },
   {
    "id": 34344,
@@ -2813,7 +2821,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (noindex,follow (0 imp/12 mo))"
   },
   {
    "id": 34298,
@@ -2826,7 +2834,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (noindex,follow (0 imp/12 mo))"
   },
   {
    "id": 34205,
@@ -2839,7 +2847,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (noindex,follow (0 imp/12 mo))"
   },
   {
    "id": 34157,
@@ -2852,7 +2860,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (1 imp/12 mo), no block: no car charger in stock)"
   },
   {
    "id": 34112,
@@ -2865,7 +2873,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (1 imp/12 mo), no block: no car charger in stock)"
   },
   {
    "id": 33963,
@@ -2878,7 +2886,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (noindex,follow (0 imp/12 mo))"
   },
   {
    "id": 33941,
@@ -2891,7 +2899,7 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-19 (kept (10 imp/12 mo), no block: no power bank in stock)"
   },
   {
    "id": 34055,
@@ -8168,7 +8176,8 @@
    ],
    "urls": [
     "https://lalehstore.com/jbl-stage1-52f/"
-   ]
+   ],
+   "progress": "2026-12-19: /jbl-stage1-52f/ (57451) and /jbl-stage1-621f/ (56344) done; /carozeria-crx-6946/ (56733) and /jbl-stage1-62cf/ (56348) pending"
   },
   {
    "date": "2026-12-12",
@@ -8356,15 +8365,15 @@
    "date": "2026-12-06",
    "task": "blog-sync",
    "recurring": true,
-   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-13: #7, #8, #9",
-   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround)."
+   "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-19: #7, #8, #9, #10",
+   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround). | 2026-12-19: article #10 /infinity-primus-1270-vs-reference-123wsl/ (2026-12-16) linked from 3113 («راهنمای انتخاب و صفحات مرتبط» list) and Infinity hub tag 3013 (term form, unquoted, byte-exact). 3118 rewritten today with #8 and /jbl-1000-subwoofer-rms/ links."
   },
   {
    "date": "2026-12-06",
    "task": "clarion-watch",
    "recurring": true,
    "note": "EVERY RUN (Mohammad 2026-12-05): Clarion Android monitors, dash cams and rear-view cameras are DRAFTS; Lalehstore is the Clarion dealer for these three types only. Check (wc/v3 products search «کلاریون» and «clarion», status publish). Until some are published and in stock: do nothing. When they are: apply the in-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», no «خرید» spam), and if ≥3 are published give their category the category template (look it up by slug; if none exists, report it — never create categories). «نمایندگی کلاریون» only for these three types and only once the scheduled task's prompt allows it (it currently lists JBL, Infinity, Kenwood, Carozeria only) — until then write no «نمایندگی» for Clarion. Report the first time Clarion products appear. Never mark done.",
-   "progress": "2026-12-09: 11 Clarion products now published and in stock (57465 done 12-06; 57466-57468, 57503 monitors; 57469-57472 dash cams; 57504 rear camera) → queued as priority item clarion-products (2026-12-10, 4/day, extra) + category template once category ids are looked up. | 2026-12-10: checked, no change (clarion-products item still pending, extra)"
+   "progress": "2026-12-09: 11 Clarion products now published and in stock (57465 done 12-06; 57466-57468, 57503 monitors; 57469-57472 dash cams; 57504 rear camera) → queued as priority item clarion-products (2026-12-10, 4/day, extra) + category template once category ids are looked up. | 2026-12-10: checked, no change (clarion-products item still pending, extra) | 2026-12-19: 12 published + in stock; 2 new since 12-09: 57505, 58528 → added to clarion-products ids"
   },
   {
    "date": "2027-01-03",
@@ -8412,7 +8421,9 @@
     57470,
     57471,
     57472,
-    57504
+    57504,
+    57505,
+    58528
    ],
    "note": "Clarion products published & in stock (found 2026-12-09). In-stock product template (title «{نوع} کلاریون {مدل} | مشخصات و قیمت روز», spec block from attributes only, no «نمایندگی» for Clarion until the scheduled task prompt allows it). 4 per day after the JBL/Infinity work. When done: look up the Clarion category (monitor / dash cam) by slug and give it the category template; never create categories."
   },
@@ -8421,7 +8432,8 @@
    "task": "keyword-pass",
    "id": 3118,
    "note": "Keyword map pass (Mohammad 2026-12-09): JBL sub. Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (634 words, 28 links): meta now; text: review + complete as a «content» day item.",
-   "status_note": "2026-12-10: not done separately — its category text is scheduled within 7 days (content order: 3128, 3072, 3062, 3067, 3118, 3082), so the meta pass is merged into that text day (DAILY.md «Daily quota» step 6)"
+   "status_note": "2026-12-10: not done separately — its category text is scheduled within 7 days (content order: 3128, 3072, 3062, 3067, 3118, 3082), so the meta pass is merged into that text day (DAILY.md «Daily quota» step 6)",
+   "status": "done 2026-12-19 (merged into the 3118 category text day)"
   },
   {
    "date": "2026-12-10",

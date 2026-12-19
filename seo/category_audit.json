@@ -859,8 +859,11 @@
    "links": 28,
    "headings": 3,
    "ls_seo": true,
-   "class": "review",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-19",
+   "words_after": 841,
+   "version": "term form, unquoted attributes: ONE merged text (old stripped text + 2026-12-10 block), H2/H3 + table; byte-exact read-back"
   },
   {
    "id": 3110,

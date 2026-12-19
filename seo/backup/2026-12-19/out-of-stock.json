@@ -1,0 +1,18 @@
+{
+ "taken": "2026-12-19 Tehran, before noindex",
+ "rank_math_robots_before": {
+  "34344": {
+   "index": true
+  },
+  "34298": {
+   "index": true
+  },
+  "34205": {
+   "index": true
+  },
+  "33963": {
+   "index": true
+  }
+ },
+ "restore": "rankmath/v1/updateMeta objectType post, meta rank_math_robots ['index']"
+}
