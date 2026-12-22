@@ -1,0 +1,17 @@
+{
+ "style": "cover",
+ "headline": "بیس نداری؟",
+ "headline2": "این عدد رو چک کن",
+ "products": [{"img": "gx1200.png", "brand": "جی‌بی‌ال", "model": "GX1200"}],
+ "big": {"v": "250W", "k": "توان RMS"},
+ "badge": "۲۲ ثانیه",
+ "brandline": "ساب جی‌بی‌ال GX1200",
+ "hl_px": 120,
+ "img_left": 250,
+ "img_top": 700,
+ "img_w": 580,
+ "img_h": 580,
+ "img_rot": 0,
+ "big_left": 270,
+ "big_top": 1300
+}
