@@ -1,0 +1,52 @@
+{
+ "number": 12,
+ "status": "ready",
+ "type": "cluster",
+ "pillar": "باند",
+ "pillar_post_id": 58360,
+ "title": "جی بی ال یا اینفینیتی؟ مقایسه دو برند هارمن برای سیستم ماشین",
+ "slug": "jbl-vs-infinity",
+ "focus_keyword": "جی بی ال یا اینفینیتی",
+ "secondary_keywords": [
+  "جی بی ال بهتر است یا اینفینیتی"
+ ],
+ "rank_math_title": "جی بی ال یا اینفینیتی؟ مقایسه مدل به مدل برای ماشین",
+ "rank_math_description": "جی بی ال یا اینفینیتی برای ماشین؟ مقایسه باند، کامپوننت، ساب و آمپ دو برند با توان RMS، مقاومت، حساسیت و عمق نصب.",
+ "excerpt": "هیچ کدام در همه مدل ها برتر نیست. مقایسه مدل به مدل باند گرد و بیضی، کامپوننت، ساب و آمپ جی بی ال و اینفینیتی.",
+ "categories": [
+  1543
+ ],
+ "featured": "jbl-vs-infinity-cover.webp",
+ "images": {
+  "jbl-vs-infinity-cover": "جی بی ال یا اینفینیتی؛ باند جی بی ال GX9638، ساب اینفینیتی Reference 123WSL و باند Alpha 6530",
+  "jbl-stage2-634-vs-infinity-alpha-6530": "مقایسه مشخصات باند گرد جی بی ال Stage2 634 و اینفینیتی Alpha 6530",
+  "jbl-gx9638-vs-infinity-reference-9633ix": "مقایسه باند بیضی جی بی ال GX9638 و اینفینیتی Reference 9633ix",
+  "jbl-club-ws1200-vs-infinity-reference-123wsl": "مقایسه ساب کم عمق جی بی ال Club WS1200 و اینفینیتی Reference 123WSL"
+ },
+ "dims": {
+  "jbl-vs-infinity-cover": [
+   1200,
+   675
+  ],
+  "jbl-stage2-634-vs-infinity-alpha-6530": [
+   1200,
+   720
+  ],
+  "jbl-gx9638-vs-infinity-reference-9633ix": [
+   1200,
+   720
+  ],
+  "jbl-club-ws1200-vs-infinity-reference-123wsl": [
+   1200,
+   720
+  ]
+ },
+ "products_linked": [
+  56345,
+  56553,
+  56486,
+  57458
+ ],
+ "pillar_list_item": "<li><a href=\"https://lalehstore.com/jbl-vs-infinity/\">جی بی ال یا اینفینیتی؟ مقایسه مدل به مدل</a></li>",
+ "publish_steps": "blog/README.md step 5; replace {{IMG:name}} in article.html with wp-block-image figures; featured = cover; re-check stock first"
+}
