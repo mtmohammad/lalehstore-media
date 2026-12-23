@@ -1,6 +1,6 @@
 {
  "note": "Blog keyword map, kept in sync with the SEO task (seo/keywords.json + seo/DAILY.md). Read by the blog job before writing (blog/README.md step 2) and by the daily SEO job (blog-sync). Search Console 2026-09-17..2026-12-16 unless noted. Use a keyword only where the article really answers it; never stuff. Not built by build_keywords.py (that script overwrites keywords.json only).",
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "rules": [
   "Focus keyword = the calendar row's main keyword. Up to 4 secondary keywords (Rank Math focus field, comma separated) from this file, only those the article answers.",
   "Use the exact query wording of `secondary` in an H2/H3 or an FAQ question when the article answers it (patterns that work here: «مشخصات …»، «… اصلی / اصلی و تقلبی»، «… چند RMS است»، «قدیمی»، «تفاوت …»، «بدون آمپلی»).",
@@ -290,15 +290,19 @@
     }
    ],
    "note": "GSC 2026-11-20..12-17. «رینگ باند بیضی» belongs to the ring product page (linked with that anchor). «باند بیضی مارشال» 15/7.5 -> old Marshal 6911 page, not targeted."
+  },
+  {
+   "owner": "/jbl-vs-infinity/ (post 59161, row 12)",
+   "main": "جی بی ال یا اینفینیتی",
+   "secondary": [
+    {
+     "q": "جی بی ال بهتر است یا اینفینیتی"
+    }
+   ],
+   "note": "no GSC impressions yet (2026-11-25..12-23)."
   }
  ],
  "upcoming": [
-  {
-   "row": 12,
-   "main": "جی بی ال یا اینفینیتی",
-   "secondary": [],
-   "note": "no query data yet; use «جی بی ال بهتر است یا اینفینیتی» wording in an H2."
-  },
   {
    "row": 13,
    "main": "باند جی بی ال اصل",

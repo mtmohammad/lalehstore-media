@@ -326,6 +326,32 @@
     "oval-speaker-mounting-depth-ring": 59125
    },
    "note": "scheduled run found WordPress logged out; article saved, Mohammad logged in and asked: Carozeria (and its Zenon section) removed, Kenwood 710EX (7x10, in stock) linked, Kenwood + Pioneer categories and Pioneer 6975 post (12597) linked. Images/content fetched in-page from repo commit 21c7126. Photos via desktop VM in shop-mcp/_blog11_tmp (temp copies left). Link added to pillar «مقالات مرتبط». 710EX warranty differs on its page (attribute 12 months, description 18) -> not quoted."
+  },
+  {
+   "number": 12,
+   "title": "جی بی ال یا اینفینیتی؟ مقایسه دو برند هارمن برای سیستم ماشین",
+   "type": "cluster",
+   "pillar": "باند",
+   "pillar_post_id": 58360,
+   "post_id": 59161,
+   "url": "https://lalehstore.com/jbl-vs-infinity/",
+   "date": "2026-12-23",
+   "jalali": "1405-10-02",
+   "focus_keyword": "جی بی ال یا اینفینیتی",
+   "words": 1442,
+   "products_linked": [
+    56345,
+    56553,
+    56486,
+    57458
+   ],
+   "images": {
+    "jbl-vs-infinity-cover": 59157,
+    "jbl-stage2-634-vs-infinity-alpha-6530": 59158,
+    "jbl-gx9638-vs-infinity-reference-9633ix": 59159,
+    "jbl-club-ws1200-vs-infinity-reference-123wsl": 59160
+   },
+   "note": "Tue 12-22 run fired a day late. WordPress was logged out at start, logged in later in the run. Photos via desktop VM in shop-mcp/_blog12_tmp (temp copies left); images/content fetched in-page from repo commit 2efc6e6. Link added to pillar «مقالات مرتبط»."
   }
  ]
 }

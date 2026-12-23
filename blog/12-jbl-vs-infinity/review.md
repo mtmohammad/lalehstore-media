@@ -41,8 +41,8 @@ Internal links: 13 (4 products, pillar, 3 sibling posts, 4 categories, JBL hub) 
 | B Reader value | 23 | 25 | little search data |
 | C On-page SEO & links | 17 | 20 | 13 internal links (README asks category links for both brands) |
 | D AI-citation readiness | 14 | 15 | |
-| E Technical & publishing | 7 | 10 | live checks pending |
-| **Total** | **89** | **100** | |
+| E Technical & publishing | 10 | 10 | 375px no page overflow, 4 images load, Rank Math title/description live, Article schema, index/follow |
+| **Total** | **92** | **100** | |
 
 P0 issues: none
-DECISION: see blog-log (publish needs WordPress login)
+DECISION: PUBLISH (post 59161, https://lalehstore.com/jbl-vs-infinity/)
