@@ -306,8 +306,11 @@
    "links": 31,
    "headings": 3,
    "ls_seo": true,
-   "class": "review",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-23",
+   "words_after": 611,
+   "version": "term form, unquoted attributes, one merged text"
   },
   {
    "id": 3077,

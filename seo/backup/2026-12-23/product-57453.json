@@ -1,0 +1,21 @@
+{
+ "type": "product",
+ "id": 57453,
+ "old_content_sha256": "a5946c12ca6e6fbd2255aa93e67095b2eae4b0108cca733a56e3be29cc6e4568",
+ "old_content_length_js": 8269,
+ "rollback": "Rollback: remove the appended ls-seo block (incl. the 2 CRLF before it), then apply ops in reverse (at index: replace 3rd string with 2nd). Verified old==inverse(new) in the browser. Excerpt not changed. Round 2 (out-of-stock 607C links) was applied after the block: undo ops_round2 first.",
+ "ops": [],
+ "rank_math": {
+  "title": "کامپوننت جی بی ال 607CF | قیمت و مشخصات Stage3",
+  "description": "کامپوننت جی بی ال 607CF با توان ۵۰ وات RMS، تیوتر جدا و کراس‌اور؛ مشخصات Stage3، تفاوت با 607C و نکات نصب را قبل از خرید در لاله‌استور ببینید.",
+  "focus": "کامپوننت جی بی ال 607CF,JBL Stage3 607CF,کامپوننت ۶٫۵ اینچ جی بی ال,خرید کامپوننت 607CF,کامپوننت Stage3 607CF",
+  "robots": "index, follow"
+ },
+ "ops_round2_applied_after_block": [
+  [
+   5913,
+   "<a href=\"https://lalehstore.com/jbl-stage3-607c/\">کامپوننت JBL Stage3 607C</a>",
+   "کامپوننت JBL Stage3 607C"
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "taken": "2026-12-23",
+ "items": [
+  {
+   "id": 33629,
+   "rank_math_robots": null,
+   "note": "before: index (no robots meta); rollback: remove noindex",
+   "title": "شارژر فست type-c پرودو مدل FWCH004 | فروشگاه لاله استور"
+  },
+  {
+   "id": 33747,
+   "title_before_live": "پاور بانک 30000 میلی آمپر پرودو مدل 3094 | فروشگاه لاله استور",
+   "old_content_sha256": "c910941a8991aec2515138bd8edc6749207a8d35426093c65b19d4b29c82f715",
+   "rollback": "remove the ls-seo block at the top of content; remove the custom Rank Math title"
+  }
+ ]
+}
