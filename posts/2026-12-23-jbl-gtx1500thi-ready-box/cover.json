@@ -1,0 +1,16 @@
+{
+ "style": "cover",
+ "headline": "باکس نداری؟",
+ "headline2": "این ساب باکس داره",
+ "products": [{"img": "gtx1500.png", "brand": "جی‌بی‌ال", "model": "GT-X1500THI"}],
+ "big": {"v": "325W", "k": "توان RMS"},
+ "badge": "۲۲ ثانیه",
+ "brandline": "ساب باکس جی‌بی‌ال GT-X1500THI",
+ "hl_px": 120,
+ "img_left": 10,
+ "img_top": 760,
+ "img_w": 1060,
+ "img_h": 520,
+ "img_rot": 0,
+ "big_top": 1300
+}
