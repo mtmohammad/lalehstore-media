@@ -2048,6 +2048,19 @@
    "stock_checked": "repo 2026-12-19",
    "music": "suggested: Run It Up — SugarBeats",
    "note": "product of today's reel"
+  },
+  {
+   "date": "2026-12-24",
+   "product": "JBL GT-X1500THI",
+   "url": "https://lalehstore.com/jbl-gt-x1500t/",
+   "folder": "stories/2026-12-24",
+   "style": "spot",
+   "big": "35Hz پایین‌ترین فرکانس",
+   "cta": "کلمه «ساب» رو دایرکت کن",
+   "interaction_question": "ماشینت چیه؟",
+   "stock_checked": "repo 2026-12-19 (site unreachable from cloud 2026-12-24: curl 000, WebFetch refused)",
+   "music": "suggested: Run It Up — SugarBeats",
+   "note": "Thursday, no reel; product of the most recent published auto reel (Dec23), new key number"
   }
  ],
  "articles_used": [
@@ -2402,6 +2415,11 @@
    "date": "2026-12-23",
    "finding": "Dec22 incomplete (reach285, follower metrics missing). Last complete Dec21 (reel 62CF): reach730/views837/engaged9/+0/-2/11369, ≈ Dec14-20 avg reach 714 (+2%). Reels: Alpha121W (Dec18) still best 1306 views, 65.2% view rate, 7.16s, 17 likes, 8 saves, 3 shares; 1366 (Dec20) 1162 views, 57.2%, 5 saves; 62CF (Dec21) 603 views, 52.9% (weakest); GX1200 (Dec22) after ~12h 189 views, 63.0% view rate, 8.41s avg watch (highest watch time so far), 0 comments. Subwoofer buyer-problem reels keep the best view rate/watch time; component reels weakest. Comments stay 0-1 per reel. Price vs no price: no priced reel yet. Stories: no data from Metricool.",
    "apply": "Today: subwoofer buyer-situation reel (GT-X1500THI ready box), product in frame 0, simple 1/2 comment question. Tip: reply to every comment in the first hour and pin the 1/2 question comment."
+  },
+  {
+   "date": "2026-12-24",
+   "finding": "Dec23 incomplete (reach/engaged identical to Dec22, follower metrics missing). Last complete Dec22 (reel GX1200): reach822/views1232/engaged26/+0/-1/11368, +28% vs Dec16-21 avg reach 642. Reels: GX1200 (Dec22, diagnosis hook) new best: 1830 views, 68.3% view rate, 9.4s avg watch, 22 likes, 24 saves (record), 3 shares, 2 comments. Alpha121W 1310 views/65.2%/8 saves; 1366 1169/56.9%; 62CF 611/52.5% (weakest); GT-X1500THI (Dec23) after ~12h 179 views, 57.8%, 5.8s. Subwoofer diagnosis/buyer-problem reels win on views, saves and watch time; component reels weakest. Price vs no price: no priced reel yet. No story/feed rows.",
+   "apply": "Thursday: no reel; story on GT-X1500THI with a new key number (35Hz). Next post day: another diagnosis-type subwoofer/amp hook (e.g. gain set wrong) with a numbered comment question. Tip: GX1200 got 24 saves — re-share it to story and reply to its comments."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -2990,14 +3008,26 @@
   },
   {
    "date": "2026-12-22",
-   "account_reach": 285,
-   "views": 345,
-   "accounts_engaged": 6,
+   "account_reach": 822,
+   "views": 1232,
+   "accounts_engaged": 26,
+   "followers_gained": 0,
+   "followers_lost": 1,
+   "followers": 11368,
+   "likely_incomplete": false,
+   "note": "Tuesday, reel GX1200 20:30; follower metrics missing at observation",
+   "revised": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "account_reach": 822,
+   "views": 988,
+   "accounts_engaged": 26,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Tuesday, reel GX1200 20:30; follower metrics missing at observation"
+   "note": "Wednesday, reel GT-X1500THI 20:30 (published); reach/engaged identical to Dec22, follower metrics missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
