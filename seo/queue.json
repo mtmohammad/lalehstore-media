@@ -511,6 +511,18 @@
    "url": "https://lalehstore.com/jbl-stage3-607cf/",
    "name": "کامپوننت جی بی ال 607CF",
    "status": "done 2026-12-23"
+  },
+  {
+   "id": 57505,
+   "url": "https://lalehstore.com/jbl-origin-a9/",
+   "name": "مانیتور جی بی ال Origin A9",
+   "status": "done 2026-12-24"
+  },
+  {
+   "id": 57464,
+   "url": "https://lalehstore.com/jbl-fuse-passive-dual-8-subwoofer/",
+   "name": "ساب جی بی ال FUSE",
+   "status": "done 2026-12-24"
   }
  ],
  "out_of_stock": [
@@ -3058,7 +3070,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "41 imp: title + not-in-stock notice; redirecting link unlinked"
   },
   {
    "id": 33131,
@@ -3071,7 +3084,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "182 imp: title + notice; typed prices removed"
   },
   {
    "id": 32773,
@@ -3083,7 +3097,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "3 imp: unchanged (no same type in stock)"
   },
   {
    "id": 32813,
@@ -3095,7 +3110,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "238 imp: title + notice with 2 in-stock speakers"
   },
   {
    "id": 32316,
@@ -3108,7 +3124,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "3 imp: unchanged"
   },
   {
    "id": 32171,
@@ -3121,7 +3138,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "0 imp: noindex,follow"
   },
   {
    "id": 31075,
@@ -3134,7 +3152,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "5 imp: unchanged"
   },
   {
    "id": 31054,
@@ -3147,7 +3166,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "51 imp: title + notice; OOS link unlinked"
   },
   {
    "id": 27717,
@@ -3160,7 +3180,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "9 imp: unchanged"
   },
   {
    "id": 27652,
@@ -3173,7 +3194,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-24",
+   "result": "2 imp: unchanged"
   },
   {
    "id": 26818,
@@ -8207,7 +8229,7 @@
     "https://lalehstore.com/jbl-origin-a9/",
     "https://lalehstore.com/jbl-fuse-passive-dual-8-subwoofer/"
    ],
-   "progress": "2026-12-23: /jbl-stage3-607cf/ (57453) done; others pending"
+   "progress": "2026-12-23: /jbl-stage3-607cf/ (57453) done; others pending | 2026-12-24: /jbl-origin-a9/ (57505) and /jbl-fuse-passive-dual-8-subwoofer/ (57464) done; /carozeria-crx-6926/ pending"
   },
   {
    "date": "2026-12-13",
@@ -8383,7 +8405,7 @@
    "task": "blog-sync",
    "recurring": true,
    "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-19: #7, #8, #9, #10",
-   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround). | 2026-12-19: article #10 /infinity-primus-1270-vs-reference-123wsl/ (2026-12-16) linked from 3113 («راهنمای انتخاب و صفحات مرتبط» list) and Infinity hub tag 3013 (term form, unquoted, byte-exact). 3118 rewritten today with #8 and /jbl-1000-subwoofer-rms/ links. | 2026-12-23: #11 /best-oval-car-speaker/ linked from 3082 (text day); 3080 (next text day) and hubs still to link"
+   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround). | 2026-12-19: article #10 /infinity-primus-1270-vs-reference-123wsl/ (2026-12-16) linked from 3113 («راهنمای انتخاب و صفحات مرتبط» list) and Infinity hub tag 3013 (term form, unquoted, byte-exact). 3118 rewritten today with #8 and /jbl-1000-subwoofer-rms/ links. | 2026-12-23: #11 /best-oval-car-speaker/ linked from 3082 (text day); 3080 (next text day) and hubs still to link | 2026-12-24: #12 /jbl-vs-infinity/ linked from 3080 (text day) and 3082; #11 linked from 3080; hub tags still to link"
   },
   {
    "date": "2026-12-06",
@@ -8465,7 +8487,8 @@
    "task": "keyword-pass",
    "id": 3080,
    "note": "Keyword map pass (Mohammad 2026-12-09): Infinity speaker (sizes in meta description only). Rules: DAILY.md «Keyword map»; keywords: seo/keywords.json. Content audit: review (566 words, 22 links): meta now; text: review + complete as a «content» day item.",
-   "status_note": "2026-12-13: not done separately — its category text comes within 7 days (order after 3128: 3072, 3062, 3067, 3118, 3082, 3080) → merged into that text day"
+   "status_note": "merged into 3080 text day",
+   "status": "done 2026-12-24"
   },
   {
    "date": "2026-12-11",
