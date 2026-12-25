@@ -1,0 +1,17 @@
+{
+ "style": "cover",
+ "headline": "بدون آمپ؟",
+ "headline2": "کار می‌کنه یا نه",
+ "products": [{"img": "alpha603.png", "brand": "اینفینیتی", "model": "Alpha 603"}],
+ "big": {"v": "90dB", "k": "حساسیت"},
+ "badge": "۲۲ ثانیه",
+ "brandline": "باند اینفینیتی Alpha 603",
+ "hl_px": 120,
+ "img_left": 160,
+ "img_top": 760,
+ "img_w": 760,
+ "img_h": 480,
+ "img_rot": 0,
+ "big_left": 270,
+ "big_top": 1300
+}
