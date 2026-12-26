@@ -1,0 +1,86 @@
+{
+ "taken": "2026-12-26",
+ "note": "rollback: remove the ls-seo block (appended at the end) and reverse the listed replacements; sha256 of the old content/excerpt for verification",
+ "items": [
+  {
+   "id": 57463,
+   "url": "https://lalehstore.com/jbl-basspro-nano/",
+   "content_sha_before": "28c1b1e0eefee31183fb3fe17a02775f74368eb475312199bc53976f77259c94",
+   "excerpt_sha_before": "29199acdec7962ae655d06f8601f9eadcb4b5e51677bd30bd15f7526895a51f4",
+   "content_replacements": [
+    [
+     "<li>آمپلی‌ فایر داخلی</li>",
+     "<li>آمپلی‌فایر داخلی</li>"
+    ],
+    [
+     "خیر. آمپ داخلی دارد و فقط به برق، اتصال بدنه نیاز دارد.",
+     "خیر. آمپ داخلی دارد و به برق، اتصال بدنه و سیگنال صدا از پخش نیاز دارد."
+    ]
+   ],
+   "excerpt_replacements": [
+    [
+     "(JBL BassPro Nano) BassPro Nano برای",
+     "(JBL BassPro Nano) برای"
+    ],
+    [
+     "<li>آمپلی‌ فایر داخلی</li>",
+     "<li>آمپلی‌فایر داخلی</li>"
+    ]
+   ],
+   "rank_math_before": {
+    "title": "خرید ساب اکتیو زیر صندلی جی بی ال BassPro Nano",
+    "description": "مشخصات، قیمت و راهنمای خرید ساب اکتیو زیر صندلی جی بی ال BassPro Nano. آمپلی‌ فایر داخلی، ۱۰۰ وات RMS.",
+    "focus": "ساب اکتیو زیر صندلی جی بی ال BassPro Nano,ساب باکس اکتیو JBL BassPro Nano,ساب JBL BassPro Nano,ساب اکتیو JBL BassPro Nano",
+    "robots": "(not set)"
+   }
+  },
+  {
+   "id": 57452,
+   "url": "https://lalehstore.com/jbl-club-64sq/",
+   "content_sha_before": "d971d7162a12eae50edff825f987ce90b90d04cddbf7b8beb2557302d1c19d27",
+   "excerpt_sha_before": "2e0d847c8e7d2532aa6c4e09052479acc7991a477b2206a565393b04dfbcdea9",
+   "content_replacements": [
+    [
+     "در سایز 6 اینچ یا 16 سانتی متری از سری JBL Club است. که برای کسانی طراحی شده که به سیستم صوتی حرفه نیاز دارند.",
+     "در سایز 6.5 اینچ یا 16.5 سانتی متری از سری JBL Club است و برای کسانی طراحی شده که به سیستم صوتی حرفه‌ای نیاز دارند."
+    ],
+    [
+     "<td>6 اینچ / 13 سانتی متر</td>",
+     "<td>6.5 اینچ / 16.5 سانتی متر</td>"
+    ],
+    [
+     "ویژگی‌ های اصلی",
+     "ویژگی‌های اصلی"
+    ],
+    [
+     "ویژگی‌ های باند",
+     "ویژگی‌های باند"
+    ],
+    [
+     "خودرو تان",
+     "خودروتان"
+    ],
+    [
+     "تامیین",
+     "تأمین"
+    ]
+   ],
+   "excerpt_replacements": [
+    [
+     "6 اینچ یا 13 سانتی",
+     "6.5 اینچ یا 16.5 سانتی"
+    ],
+    [
+     "گرد سایز 6 اینچ یا 16 سانتی متر",
+     "گرد سایز 6.5 اینچ یا 16.5 سانتی متر"
+    ]
+   ],
+   "rank_math_before": {
+    "title": "باند گرد جی بی ال Club 64SQ | قیمت و مشخصات ۷۵ وات RMS",
+    "description": "باند گرد جی بی ال Club 64SQ با ووفر فیبر کربن، تیوتر ابریشمی و توان ۷۵ وات RMS؛ مشخصات رسمی، تنظیم تیوتر، ابعاد نصب و تفاوت با کامپوننت 64CSQ.",
+    "focus": "باند گرد جی بی ال Club 64SQ,JBL Club 64SQ,باند گرد جی بی ال کلاب,بلندگو جی بی ال ۶٫۵ اینچ,باند جی بی ال Club 64SQ,خرید باند Club 64SQ",
+    "robots": "(not set)"
+   }
+  }
+ ]
+}

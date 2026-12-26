@@ -1,0 +1,70 @@
+{
+ "taken": "2026-12-26",
+ "items": [
+  {
+   "id": 27197,
+   "imp12m": 0,
+   "action": "rank_math_robots noindex,follow",
+   "robots_before": "(not set = index)",
+   "title_before": "مشخصات، قیمت و خرید هدست SteelSeries Arctis Pro black | لاله استور"
+  },
+  {
+   "id": 27787,
+   "imp12m": 76,
+   "action": "title + notice prepended + wrong JBL link (QUANTUM200) unlinked",
+   "content_sha_before": "6ce0ecc3cfeb2ab758220cb6230019cb968bbf782d529e74eb612ed7381b4040",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> مشخصات زیر برای مراجعه باقی مانده است.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://www.jbl.com/gaming-headsets/QUANTUM200.html\">Quantum</a>",
+     "Quantum"
+    ]
+   ],
+   "title_before": "مشخصات، قیمت و خرید هدست JBL Quantum 400 | فروشگاه لاله استور"
+  },
+  {
+   "id": 26922,
+   "imp12m": 41,
+   "action": "title + notice prepended + link to out-of-stock Arctis 7 White unlinked",
+   "content_sha_before": "1a185dddb653f1d0e091831d2c21ad85eaf39fe64561cac29e64edde80a0f1ea",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> مشخصات زیر برای مراجعه باقی مانده است.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-steelseries-arctis-7-white/\"><strong>استیل سریز</strong></a>",
+     "<strong>استیل سریز</strong>"
+    ]
+   ],
+   "title_before": "هدست SteelSeries Arctis 9 Wireless | نمايندگي | لاله استور"
+  },
+  {
+   "id": 28101,
+   "imp12m": 3,
+   "action": "link to out-of-stock Quantum 600 unlinked (no same-type product in stock, no block)",
+   "content_sha_before": "2bab4cbcc81d8d7a22d0c4723219cf622a5c642208d5f283253ab81024468362",
+   "content_replacements": [
+    [
+     "<span style=\"color: #0000ff;\"><strong><a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-jbl-quantum-600/\">هدست</a></strong></span> های",
+     "هدست های"
+    ]
+   ]
+  },
+  {
+   "id": 24040,
+   "imp12m": 19,
+   "action": "replacement block prepended (rollback: remove the ls-seo block)",
+   "content_sha_before": "94c0aeca524d3e4f257fa83b5b967474a0c31f050adb771bfc72ebc5d65ffd0c"
+  },
+  {
+   "id": 27830,
+   "imp12m": 1,
+   "action": "replacement block prepended (rollback: remove the ls-seo block)",
+   "content_sha_before": "406383c5f6a14ce55ba1e043d841b98f22cbe79f6fa3efdae55ca1d857c487a3"
+  },
+  {
+   "id": 28010,
+   "imp12m": 3,
+   "action": "replacement block prepended (rollback: remove the ls-seo block)",
+   "content_sha_before": "bf8ba831902e0acf23b60f37ae12d7292d98457963194058815ff729ff4c9451"
+  }
+ ]
+}
