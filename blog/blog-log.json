@@ -352,6 +352,31 @@
     "jbl-club-ws1200-vs-infinity-reference-123wsl": 59160
    },
    "note": "Tue 12-22 run fired a day late. WordPress was logged out at start, logged in later in the run. Photos via desktop VM in shop-mcp/_blog12_tmp (temp copies left); images/content fetched in-page from repo commit 2efc6e6. Link added to pillar «مقالات مرتبط»."
+  },
+  {
+   "number": 13,
+   "title": "باند جی بی ال و اینفینیتی اصل را از کجا بخریم؟ نشانه های گارانتی",
+   "type": "مستقل",
+   "pillar": "باند (چند پیلار)",
+   "pillar_post_id": 58360,
+   "post_id": 59196,
+   "url": "https://lalehstore.com/jbl-infinity-original-speaker/",
+   "date": "2026-12-26",
+   "jalali": "1405-10-05",
+   "focus_keyword": "باند جی بی ال اصل",
+   "words": 1727,
+   "products_linked": [
+    56345,
+    56553,
+    56486
+   ],
+   "images": {
+    "jbl-infinity-original-speaker-cover": 59192,
+    "infinity-alpha-6530-magnet-label": 59193,
+    "jbl-stage2-634-official-specs": 59194,
+    "jbl-gx9638-official-specs": 59195
+   },
+   "note": "published on schedule; WordPress logged in. Photos via desktop VM in shop-mcp/_blog13_tmp (temp copies left); images/content fetched in-page from repo commits dfd049e/52396ad. Link added to pillar «مقالات مرتبط» (58360). GX9638 store attribute peak 300W vs official sheet 210W -> peak not written, reported to Mohammad. Admin 404s show Rank Math redirect-debug page with HTTP 200: link check uses page titles."
   }
  ]
 }

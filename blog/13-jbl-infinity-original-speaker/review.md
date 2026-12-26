@@ -45,4 +45,5 @@ Title (50 chars): باند جی بی ال اصل؛ تشخیص اصالت و نش
 | **Total** | **90** | **100** | |
 
 P0 issues: none
+Live checks: 390px overflow ✓ (scrollWidth 390) · images load ✓ (3 in text + featured, 200 image/webp) · Rank Math title in <title> ✓ · schema seen: Article · noindex: no (index, follow) · pillar link ✓
 DECISION: PUBLISH
