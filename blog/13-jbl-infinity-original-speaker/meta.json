@@ -7,11 +7,17 @@
  "title": "باند جی بی ال و اینفینیتی اصل را از کجا بخریم؟ نشانه های گارانتی",
  "slug": "jbl-infinity-original-speaker",
  "focus_keyword": "باند جی بی ال اصل",
- "secondary_keywords": ["تشخیص باند جی بی ال اصل", "باند اینفینیتی اصل", "باند اینفینیتی ساخت کجاست"],
+ "secondary_keywords": [
+  "تشخیص باند جی بی ال اصل",
+  "باند اینفینیتی اصل",
+  "باند اینفینیتی ساخت کجاست"
+ ],
  "rank_math_title": "باند جی بی ال اصل؛ تشخیص اصالت و نشانه های گارانتی",
  "rank_math_description": "باند جی بی ال اصل و اینفینیتی اصل را چطور بشناسیم؟ خرید از فروشنده مجاز، کارت گارانتی، برچسب پشت مگنت و مقایسه مشخصات با برگه رسمی.",
  "excerpt": "باند جی بی ال و اینفینیتی اصل را از فروشنده مجاز بخرید، گارانتی را با صفحه محصول تطبیق دهید و برچسب و جعبه را با برگه رسمی سازنده بسنجید.",
- "categories": [1543],
+ "categories": [
+  1543
+ ],
  "featured": "jbl-infinity-original-speaker-cover.webp",
  "images": {
   "jbl-infinity-original-speaker-cover": "باند جی بی ال و اینفینیتی اصل؛ پشت باند اینفینیتی Alpha 6530، باند جی بی ال Stage2 634 و GX9638",
@@ -19,7 +25,34 @@
   "jbl-stage2-634-official-specs": "مشخصات رسمی باند جی بی ال Stage2 634 برای مقایسه با جعبه",
   "jbl-gx9638-official-specs": "مشخصات رسمی باند بیضی جی بی ال GX9638 با مقاومت ۲٫۳ اهم"
  },
- "dims": {"jbl-infinity-original-speaker-cover":[1200,675],"infinity-alpha-6530-magnet-label":[1200,600],"jbl-stage2-634-official-specs":[1200,600],"jbl-gx9638-official-specs":[1200,600]},
- "products_linked": [56345, 56553, 56486],
- "pillar_list_item": "<li><a href=\"https://lalehstore.com/jbl-infinity-original-speaker/\">باند جی بی ال و اینفینیتی اصل؛ نشانه های گارانتی</a></li>"
+ "dims": {
+  "jbl-infinity-original-speaker-cover": [
+   1200,
+   675
+  ],
+  "infinity-alpha-6530-magnet-label": [
+   1200,
+   600
+  ],
+  "jbl-stage2-634-official-specs": [
+   1200,
+   600
+  ],
+  "jbl-gx9638-official-specs": [
+   1200,
+   600
+  ]
+ },
+ "products_linked": [
+  56345,
+  56553,
+  56486
+ ],
+ "pillar_list_item": "<li><a href=\"https://lalehstore.com/jbl-infinity-original-speaker/\">باند جی بی ال و اینفینیتی اصل؛ نشانه های گارانتی</a></li>",
+ "media_ids": {
+  "jbl-infinity-original-speaker-cover": 59192,
+  "infinity-alpha-6530-magnet-label": 59193,
+  "jbl-stage2-634-official-specs": 59194,
+  "jbl-gx9638-official-specs": 59195
+ }
 }
