@@ -1,0 +1,122 @@
+{
+ "taken": "2026-12-27",
+ "note": "Rollback: remove the ls-seo block, apply replacements new→old, restore title_before / robots_before via rankmath updateMeta.",
+ "items": [
+  {
+   "id": 23785,
+   "imp12m": 164,
+   "action": "title «مشخصات … (مدل قدیمی)» + notice with 3 in-stock 4-channel amps prepended; links to out-of-stock 6185 and competitor bahramshop.ir unlinked",
+   "content_sha_before": "8ba5e0a2ff5f8767f5b3e270dea419e3da9db05b7f9190bf11eac1ef9758a70f",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> آمپلی فایرهای چهار کانال موجود در فروشگاه: <a href=\"https://lalehstore.com/jbl-concert-a704/\">آمپلی فایر جی بی ال Concert A704</a>، <a href=\"https://lalehstore.com/infinity-alpha-2804a/\">آمپلی فایر اینفینیتی Alpha 2804A</a> و <a href=\"https://lalehstore.com/kenwood-kac-ps804ex/\">آمپلی فایر کنوود KAC-PS804EX</a>.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%a2%d9%85%d9%be%d9%84%db%8c-%d9%81%d8%a7%db%8c%d8%b1-%d8%a7%d9%85-%d8%a8%db%8c-%d8%a2%da%a9%d9%88%d8%b3%d8%aa%db%8c%da%a9-6185/\">آمپ های قوی</a>",
+     "آمپ های قوی"
+    ],
+    [
+     "<a href=\"https://bahramshop.ir/product/mbacoustics-mba-48000dx-%D8%A2%D9%85%D9%BE%D9%84%DB%8C-%D9%81%D8%A7%DB%8C%D8%B1-%D8%A7%D9%85-%D8%A8%DB%8C-%D8%A2%DA%A9%D9%88%D8%B3%D8%AA%DB%8C%DA%A9\">آمپ</a>",
+     "آمپ"
+    ]
+   ],
+   "title_before": "آمپلی فایر ام بی آکوستیک 480 | نمايندگي ام بی آکوستیک | فروشگاه لاله استور"
+  },
+  {
+   "id": 23799,
+   "imp12m": 738,
+   "action": "title + notice with 3 amps; link to out-of-stock 4650 unlinked",
+   "content_sha_before": "a9ad3c3a1dcad453c445164d9709414bda12418724b8e3d3063b9e11e2d87bd0",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> آمپلی فایرهای چهار کانال موجود در فروشگاه: <a href=\"https://lalehstore.com/jbl-concert-a704/\">آمپلی فایر جی بی ال Concert A704</a>، <a href=\"https://lalehstore.com/infinity-alpha-2804a/\">آمپلی فایر اینفینیتی Alpha 2804A</a> و <a href=\"https://lalehstore.com/kenwood-kac-ps804ex/\">آمپلی فایر کنوود KAC-PS804EX</a>.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%a2%d9%85%d9%be%d9%84%db%8c-%d9%81%d8%a7%db%8c%d8%b1-%d8%a7%d9%85-%d8%a8%db%8c-%d8%a2%da%a9%d9%88%d8%b3%d8%aa%db%8c%da%a9-4650/\"><strong>آمپلی فایر</strong></a>",
+     "<strong>آمپلی فایر</strong>"
+    ]
+   ],
+   "title_before": "آمپلی فایر ام بی آکوستیک 6185 | نمايندگي ام بی آکوستیک | فروشگاه لاله استور"
+  },
+  {
+   "id": 24504,
+   "imp12m": 151,
+   "action": "title + notice (no midrange in stock); content H1 → H2",
+   "content_sha_before": "dbf586ebbf5dafe436ea33b422a4da0d0ddcf3dea93d044932368f3fb25280be",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> مشخصات زیر برای مراجعه باقی مانده است.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<h1 style=\"text-align: center;\"><span style=\"color: #000000;\"><span style=\"font-size: 14pt;\"><strong>میدرنج 10 جی فورس مدل 105M\r\n</strong></span></span></h1>",
+     "<h2 style=\"text-align: center;\"><span style=\"color: #000000;\"><span style=\"font-size: 14pt;\"><strong>میدرنج 10 جی فورس مدل 105M\r\n</strong></span></span></h2>"
+    ]
+   ],
+   "title_before": "میدرنج 10 جی فورس |نمايندگي جی فورس | فروشگاه لاله استور"
+  },
+  {
+   "id": 24743,
+   "imp12m": 156,
+   "action": "title + notice with JBL Club 194T; competitor link unlinked",
+   "content_sha_before": "56e2dfb0c795458030b375e929639d50aa50a2963ecae45c512829887300b199",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> تیوتر موجود در فروشگاه: <a href=\"https://lalehstore.com/jbl-club-194t/\">تیوتر جی بی ال Club 194T</a>.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "content_replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://bahramshop.ir/product/gforce-horn-gf-40t\">تیوتر</a>",
+     "تیوتر"
+    ]
+   ],
+   "title_before": "هورن جی فورس 100 |نمايندگي جی فورس | فروشگاه لاله استور"
+  },
+  {
+   "id": 26970,
+   "imp12m": 0,
+   "action": "rank_math_robots noindex,follow; dealer word removed from title",
+   "robots_before": "(not set = index)",
+   "content_sha_before": "26ef0c0188a5af953c46375aab0ea65337dd45c6a93ff94c04f96545444ab8a7",
+   "title_before": "هدست steelseries arctis 9x wireless | نمايندگي | لاله استور"
+  },
+  {
+   "id": 26838,
+   "imp12m": 0,
+   "action": "rank_math_robots noindex,follow; dealer word removed from title",
+   "robots_before": "(not set = index)",
+   "content_sha_before": "a2ddea2c6e84816e79486842bd41c4511c77342832bfd4da29d07c4d88559ba2",
+   "title_before": "هدست steelseries arctis 5 White |نمايندگي استیل سریز| لاله استور"
+  },
+  {
+   "id": 26857,
+   "imp12m": 6,
+   "action": "no block (no gaming headset in stock); dealer word removed from title; link to out-of-stock Arctis 7P black unlinked",
+   "content_sha_before": "404d6e1b81ef50fb1a1868f04d8397a8edd010b5d93c5966b06461b3a082f35b",
+   "content_replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-steelseries-arctis-7p-wireless-black/\">Steelseries</a>",
+     "Steelseries"
+    ]
+   ],
+   "title_before": "هدست steelseries arctis 7 White | نمايندگي | لاله استور"
+  },
+  {
+   "id": 26877,
+   "imp12m": 2,
+   "action": "no block; dealer word removed from title; link to out-of-stock Arctis 9x unlinked",
+   "content_sha_before": "3ac34ae9d720ca27573f92767c60f99ccffc34d3d8830feaeabb87f140a40491",
+   "content_replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-steelseries-arctis-9x-wireless/\">استیل سریز</a>",
+     "استیل سریز"
+    ]
+   ],
+   "title_before": "هدست SteelSeries Arctis 7P Wireless | نمايندگي | لاله استور"
+  },
+  {
+   "id": 27275,
+   "imp12m": 7,
+   "action": "no block (no headset in stock); dealer word removed from title",
+   "content_sha_before": "8df351429da0b4741a22074a2be1c406a64e30fe924e2f08e2b9e8288e6afd40",
+   "title_before": "هدست SONY Pulse 3D | نمايندگي سونی | فروشگاه لاله استور"
+  },
+  {
+   "id": 24777,
+   "imp12m": 17,
+   "action": "no block (no midrange in stock); dealer word removed from title",
+   "content_sha_before": "1fe1ec56ec6a71cbfc46db737460793dd24840c108091551c94959c038c007a7",
+   "title_before": "میدرنج 8 جی فورس | نمايندگي جی فورس | فروشگاه لاله استور"
+  }
+ ]
+}

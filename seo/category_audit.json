@@ -378,8 +378,11 @@
    "links": 25,
    "headings": 1,
    "ls_seo": true,
-   "class": "weak",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-27",
+   "words_after": 697,
+   "version": "term form, unquoted attributes, one merged text"
   },
   {
    "id": 3087,
@@ -767,7 +770,8 @@
    "headings": 0,
    "ls_seo": false,
    "class": "short",
-   "phase": 1
+   "phase": 1,
+   "skip_2026-12-27": "0 products in stock (live check) → no text day until models are in stock"
   },
   {
    "id": 5508,
@@ -905,7 +909,8 @@
    "headings": 0,
    "ls_seo": false,
    "class": "short",
-   "phase": 1
+   "phase": 1,
+   "skip_2026-12-27": "0 products in stock (live check) → no text day until models are in stock"
   },
   {
    "id": 7240,
@@ -1142,7 +1147,8 @@
    "headings": 0,
    "ls_seo": false,
    "class": "none",
-   "phase": 1
+   "phase": 1,
+   "skip_2026-12-27": "0 products in stock (live check) → no text day until models are in stock"
   },
   {
    "id": 4211,
