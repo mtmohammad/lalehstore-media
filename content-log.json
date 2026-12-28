@@ -1687,6 +1687,46 @@
    "price_mode": "off",
    "price_pending": true,
    "note": "Sunday; site-down exception: both products used within 30 days, new comparison pair/angle; 18.2s; post 17/20 this month"
+  },
+  {
+   "date": "2026-12-28",
+   "created": "2026-12-28",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio/speakers 6x9 (rear deck)",
+   "topic": "باند بیضی کاروزریا CRX-6986 برای طاقچه عقب: ۳ عدد قبل از خرید — 6x9 (جای استاندارد طاقچه عقب)، 90dB (برای کار مستقیم با رادیو پخش)، 110W RMS (عدد جعبه ملاک نیست)؛ 4Way، 4ohm، از 40Hz، قیمت برای یک جفت؛ قانون: جای طاقچه = بیضی 6x9، بدون آمپ = حساسیت ۹۰ به بالا، مقایسه توان = RMS",
+   "hook": "باند 6x9 عقب می‌خری؟ / این ۳ تا عدد مهمه",
+   "hook_type": "numbered checklist (N numbers before buying)",
+   "products": [
+    {
+     "name": "Carozzeria CRX-6986",
+     "url": "https://lalehstore.com/?s=CRX-6986",
+     "note": "exact product URL not in repo; search URL used"
+    }
+   ],
+   "sources": [
+    "posts/2026-11-15-6x9-693m-6986/spec.json + caption (facts from store page)",
+    "seo/blocks/2026-12-27-3086 (live Carozzeria category: in-stock table CRX-6986 6x9 4Way 110W RMS 4ohm 90dB; «ساخته شده برای کار مستقیم با رادیو پخش»; جای استاندارد طاقچه عقب)"
+   ],
+   "facts_from": "repo copies of the store pages (lalehstore.com unreachable from cloud 2026-12-28: curl 000, WebFetch permission not answered, no browser tools)",
+   "style": "studio-modern",
+   "cover": "creative-cover",
+   "music": "Feels Good (Instrumental) — d.higgs (IG audio 981174716484269, search 'upbeat funk instrumental'); video bed internal pop seed1228",
+   "folder": "posts/2026-12-28-carozzeria-6986-rear-deck",
+   "video": "reel.mp4",
+   "video_name": "reel.mp4",
+   "goal": "views+saves+comments+sales",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "comment_q": "ماشینت چیه؟ کامنت کن تا سایز باند عقبش رو بگیم",
+   "time": "20:30",
+   "status": "scheduled",
+   "metricool_id": 489351168,
+   "metricool_uuid": "-4203146271210517942",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-4203146271210517942",
+   "stock_checked": "repo 2026-12-27 (seo/blocks/2026-12-27-3086 in-stock table from the live Carozzeria category; site unreachable from cloud today)",
+   "price_mode": "off",
+   "price_pending": true,
+   "note": "Monday; product last used 2026-11-15 (>30 days); 21.9s; post 18/20 this month"
   }
  ],
  "stories": [
@@ -2202,6 +2242,19 @@
    "stock_checked": "repo 2026-12-19",
    "music": "suggested: Tell Me How It Goes (Instrumental) — Adam Griffith",
    "note": "product of today's reel (bare sub); previous GX1200 story used 250W"
+  },
+  {
+   "date": "2026-12-28",
+   "product": "Carozzeria CRX-6986",
+   "url": "https://lalehstore.com/?s=CRX-6986",
+   "folder": "stories/2026-12-28",
+   "style": "spot",
+   "big": "90dB حساسیت",
+   "cta": "کلمه «باند» رو دایرکت کن",
+   "interaction_question": "ماشینت چیه؟",
+   "stock_checked": "repo 2026-12-27",
+   "music": "suggested: Feels Good (Instrumental) — d.higgs",
+   "note": "product of today's reel"
   }
  ],
  "articles_used": [
@@ -2318,6 +2371,14 @@
   {
    "idea": "باند بیضی کنوود KFC-HQR710EX (۷×۱۰، 97dB، 3ohm، 155W RMS، عمق 88mm) جایگزین 718 قدیمی — هوک search-intent «دنبال کنوود 718 می‌گردی؟»؛ وقتی تصویر محصول از سایت قابل برداشتن باشد",
    "note": "added 2026-12-27; in stock per live Kenwood 3087 table 2026-12-26"
+  },
+  {
+   "idea": "باند بیضی 6x9 با آمپ یا بدون آمپ؟ بعد از CRX-6986 یک باند بیضی جی‌بی‌ال/اینفینیتی موجود با RMS بالاتر برای کسی که آمپ داره (فقط اعداد صفحه؛ تک‌محصولی) — وقتی تصویر محصول از سایت قابل برداشتن باشد",
+   "note": "added 2026-12-28"
+  },
+  {
+   "idea": "ساب کم‌عمق جی‌بی‌ال Club WS1200 (83mm عمق نصب، 250W RMS، 92dB، 2 یا 4 اهم) برای پشت/زیر صندلی — هوک «صندوقت رو لازم داری؟»؛ فقط بعد از 2026-12-31 و با stock تازه",
+   "note": "added 2026-12-28; facts from seo/build_2026-12-19.py"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2600,6 +2661,11 @@
    "date": "2026-12-27",
    "finding": "Dec26 incomplete (followers missing). Last complete Dec25 (reel Alpha 603): reach707/views969/engaged10/+2/-1/11370; reach -6% vs Dec19-24 avg 755. Reels: GX1200 (Dec22, diagnosis) best: 1907 views, 67.3% view rate, 9.26s, 25 saves, 3 shares, 2 comments; GT-X1500THI 1178/62.5%/7 saves; Alpha 603 (Dec25) 1172 views, 61.6%, 7.05s, 17 likes, 2 comments, 2 saves (few saves); 1366 1178/56.7%; 62CF 625/52.5% weakest. Subwoofer reels lead on saves/watch time; comments still 0-3. Price vs no price: no priced reel published yet.",
    "apply": "Today: subwoofer comparison GX1200 vs GT-X1500THI with 1/2 comment question (subs = best saves; comparisons need rule frame). Tip: pin first comment and reply to every 1/2 comment in first hour."
+  },
+  {
+   "date": "2026-12-28",
+   "finding": "Dec27 incomplete (identical to Dec26). Last complete Dec26 (Saturday, no reel): reach195/views245/engaged6/+0/-1/11370; reach -74% vs Dec19-25 avg 748 (normal no-reel day, not 2 days in a row). Dec24 revised views 579, Dec25 engaged 19. Reels: GX1200 (Dec22, diagnosis) still best 1924 views/67.3%/9.27s/25 saves/3 shares; Alpha 603 (Dec25) 1187/61.4%/2 saves; GT-X1500THI 1186/62.2%/7 saves; 1366 1181/56.6%/5 saves/1 comment; 62CF 626/52.6%. Dec27 bare-vs-box comparison after ~12h: 221 views, 71.9% view rate (highest), 8.04s, 1 comment, 1 save. Comments still 0-2 per reel. Price vs no price: no priced reel published yet. Story metrics: داده نیامد.",
+   "apply": "Today: rotate to 6x9 rear-deck speaker (single product, numbered «3 numbers» hook, save rule frame, «ماشینت چیه؟» comment). Tip: reply to every car-model comment with the rear-deck size in the first hour; re-share the reel to story after 20:30."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -3213,37 +3279,49 @@
   {
    "date": "2026-12-24",
    "account_reach": 493,
-   "views": 299,
+   "views": 579,
    "accounts_engaged": 5,
    "followers_gained": 1,
    "followers_lost": 0,
    "followers": 11368,
    "likely_incomplete": false,
    "note": "Thursday, no reel; reach identical to Dec23, follower metrics missing",
-   "revised": "2026-12-26"
+   "revised": "2026-12-28"
   },
   {
    "date": "2026-12-25",
    "account_reach": 707,
-   "views": 969,
-   "accounts_engaged": 10,
+   "views": 970,
+   "accounts_engaged": 19,
    "followers_gained": 2,
    "followers_lost": 1,
    "followers": 11370,
    "likely_incomplete": false,
    "note": "Friday, reel Alpha 603 20:30",
-   "revised": "2026-12-27"
+   "revised": "2026-12-28"
   },
   {
    "date": "2026-12-26",
-   "account_reach": 380,
-   "views": 466,
-   "accounts_engaged": 10,
+   "account_reach": 195,
+   "views": 245,
+   "accounts_engaged": 6,
+   "followers_gained": 0,
+   "followers_lost": 1,
+   "followers": 11370,
+   "likely_incomplete": false,
+   "note": "Saturday, no reel; follower metrics missing at observation",
+   "revised": "2026-12-28"
+  },
+  {
+   "date": "2026-12-27",
+   "account_reach": 195,
+   "views": 245,
+   "accounts_engaged": 6,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Saturday, no reel; follower metrics missing at observation"
+   "note": "Sunday, reel GX1200 vs GT-X1500THI published 20:30; identical to Dec26, follower metrics missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
@@ -3544,6 +3622,13 @@
    "template": "«[A] یا [B]؟» / «جوابش فقط یه سؤاله» + سؤال در قانون انتخاب",
    "example": "ساب لخت یا ساب باکس‌دار؟ / جوابش فقط یه سؤاله",
    "note": "added 2026-12-27 (blitzcut open loop + narrow specificity)"
+  },
+  {
+   "type": "numbered checklist (N numbers before buying)",
+   "template": "«[محصول/جای نصب] می‌خری؟ / این N تا عدد مهمه» + یک عدد در هر step + قانون انتخاب",
+   "example": "باند 6x9 عقب می‌خری؟ / این ۳ تا عدد مهمه",
+   "added": "2026-12-28",
+   "source": "opus.pro numbered list hook"
   }
  ],
  "hook_bank_sources": [
@@ -3586,7 +3671,8 @@
   "https://www.dealersunited.com/wp-content/uploads/Dealers-United-Instagram-Organic-guide.pdf",
   "https://www.submagic.co/blog/best-instagram-reel-hooks",
   "https://elisedarma.com/blog/instagram-stories-question-sticker",
-  "https://blitzcutai.com/blog/best-instagram-reels-hooks-2026"
+  "https://blitzcutai.com/blog/best-instagram-reels-hooks-2026",
+  "https://www.opus.pro/blog/instagram-reels-hook-formulas"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
  "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories. | 2026-12-09 Mohammad: «باکس استوری برای سوال هم حذف کن»: spot style has NO question-sticker box any more (slot key ignored); give the question text only in the message caption.",
