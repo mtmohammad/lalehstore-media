@@ -1,0 +1,74 @@
+{
+ "taken": "2026-12-29",
+ "note": "Rollback: remove the appended ls-seo block / inserted section, apply replacements new→old, restore Rank Math meta.",
+ "items": [
+  {
+   "id": 56739,
+   "content_sha_before": "c768b539ac8f9112732be8a0b1983b1077e3f6d2034f84613e7edf9b8d82f33a",
+   "excerpt_sha_before": "d714d773cfebd485c17bf827c38381b2bd8623fd6ce7bbf848b5b8005e1c3bcc",
+   "rank_math_title_before": "خرید باند بیضی کاروزریا CRX-6986 | مشخصات و قیمت بلندگو 6 در 9",
+   "rank_math_description_before": "باند بیضی کاروزریا CRX-6986؛ بلندگو 6 در 9 اینچ 4Way با 110 وات RMS و حساسیت 90dB، مناسب رادیو پخش. با 12 ماه گارانتی.",
+   "focus_kept": "باند بیضی کاروزریا CRX-6986,باند کاروزریا 6986,بلندگو کاروزریا 6986",
+   "replacements": [
+    [
+     "با سه راهه (3Way) و 100 وات RMS قیمت کمتری دارد.",
+     "با سه راهه (3Way) و 100 وات RMS یک پله پایین‌تر است."
+    ],
+    [
+     "spacing: ویژگی‌ های/کوچک تر×3/لحظه ای/ساخته شده اند/کنترل شده تری/هم سایز/پرتوان ترین/هم رده/دسی بل×2 (content+excerpt), تفکیک شده ای (excerpt)",
+     "joined forms with ZWNJ"
+    ]
+   ],
+   "appended": "ls-seo block «مناسب برای» + /best-oval-car-speaker/ + /car-speaker/"
+  },
+  {
+   "id": 56733,
+   "content_sha_before": "982f2c846a13715041dc99cf45390e3d364e4bb6a2a317163606889cb109106e",
+   "excerpt_sha_before": "3e74ca109c96cc7e2d7eae333b269ba5682ebe38dc23f432995bccf48d62b7ec",
+   "rank_math_title_before": "خرید باند بیضی کاروزریا CRX-6946 | مشخصات و قیمت بلندگو 6 در 9",
+   "rank_math_description_before": "باند بیضی کاروزریا CRX-6946؛ بلندگو 6 در 9 اینچ 3Way با 100 وات RMS و حساسیت 90dB، مناسب رادیو پخش. با 12 ماه گارانتی.",
+   "focus_kept": "باند بیضی کاروزریا CRX-6946,باند کاروزریا 6946,بلندگو کاروزریا 6946",
+   "replacements": [
+    [
+     "100 وات RMS، یعنی دو برابر <a href=\"https://lalehstore.com/carozeria-crx-6926/\">باند کاروزریا CRX-6926</a> در همان رده قیمت.</p>",
+     "100 وات RMS.</p>"
+    ],
+    [
+     ">هر دو هم قیمت هستند. CRX-6946",
+     ">CRX-6946"
+    ],
+    [
+     "spacing: ویژگی‌ های/کوچک تر/قرار گرفته اند/تفکیک شده تر×2/لحظه ای/ساخته شده اند×2/دسی بل×4",
+     "joined forms"
+    ]
+   ],
+   "appended": "ls-seo block «مناسب برای» + /best-oval-car-speaker/ + /car-speaker/"
+  },
+  {
+   "id": 11563,
+   "content_sha_before": "013249db6faa110da14d3bddf17fad4e570acbaf39f2fec1c80eb6bd89e920b3",
+   "inserted_before_ls_seo_end": "<h3>باند و ساب مناسب برای این پخش</h3><p …>6 category links + JBL GX9638, Club 64SQ</p>"
+  },
+  {
+   "id": 19476,
+   "content_sha_before": "17550b5be84c271aad7598aa9510ef3364c5870690660d616b3b191eb77b2575",
+   "inserted_before_ls_seo_end": "<h3>باند و ساب مناسب برای این پخش</h3><p …>6 category links + Infinity Primus 693M, JBL Stage3 9637</p>",
+   "replacements": [
+    [
+     "<a style=\"color: #3366ff\" href=\"https://lalehstore.com/%d8%b6%d8%a8%d8%b7-%d8%a8%d9%88%d8%b3%d8%aa%d8%b1-4950/\">بوستر</a>",
+     "بوستر"
+    ]
+   ]
+  },
+  {
+   "id": 56610,
+   "content_sha_before": "306f68ca3da53c78b4d5088acea8e5f37aa3fbcc36de383d89b5a0a06bd11541",
+   "inserted_before_ls_seo_end": "<p>مقایسه کامل این ساب با مدل کم‌عمق رفرنس در مقاله <a href=\"https://lalehstore.com/infinity-primus-1270-vs-reference-123wsl/\">ساب اینفینیتی رفرنس</a> آمده است.</p>\r\n"
+  },
+  {
+   "id": 56611,
+   "content_sha_before": "c9a76a8bc0a1ac129d4785f7db46c14c73a656b12472f5cff9fb39ab77df74bf",
+   "inserted_before_ls_seo_end": "<p>مقایسه کامل Reference 123WSL با Primus 1270 در مقاله <a href=\"https://lalehstore.com/infinity-primus-1270-vs-reference-123wsl/\">ساب اینفینیتی رفرنس</a> آمده است.</p>\r\n"
+  }
+ ]
+}

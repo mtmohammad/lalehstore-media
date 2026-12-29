@@ -1,0 +1,13 @@
+{
+ "taken": "2026-12-29",
+ "id": 3077,
+ "taxonomy": "product_cat",
+ "description": "بلندگو\r\n\r\nیکی از مهمترین اجزای سیستم های صوتی اتومبیل\r\n\r\nبلندگو ها هستند که در ایران به اشتباه به انها باند هم\r\n\r\nگفته میشود. بلندگوها در اندازه ها و سایز های مختلف\r\n\r\nوظیفه پخش کردن صدا را دارند و بسته به اندازه انها\r\n\r\nصدا را در حجم ها و کیفیت های مختلف پخش میکنند.\r\n\r\nاگر دنبال یک بلندگو خوب برای ماشین خود هستید باید\r\n\r\nبا توجه به رادیو پخش و همچنین اگر امپلی فایر دارید\r\n\r\nان را انتخاب کنید .",
+ "category_extra_description_text": "",
+ "rank_math_live": {
+  "title": "بلندگو خودرو | انواع بلندگو خودروو | فروشگاه لوازم صوتی وتصویری لاله استور",
+  "description": "| نمایندگی بلندگو | فروشگاه لوازم صوتی وتصویری لاله استور | نمایندگی بلندگو | فروشگاه لوازم صوتی وتصویری لاله استور | انواع باند | فروشگاه لوازم صوت",
+  "robots": "index,follow (default)"
+ },
+ "note": "Rollback: REST wp/v2/product_cat/3077 {description: description}; Rank Math title/description: the live <title>/meta shown above came from the term meta or the taxonomy template (term meta fields were empty in the term form)."
+}
