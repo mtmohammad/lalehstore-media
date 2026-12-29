@@ -1,0 +1,149 @@
+{
+ "taken": "2026-12-29",
+ "note": "Rollback: remove the ls-seo block, apply replacements new→old, restore title_before / robots_before via rankmath updateMeta. Exact old HTML of the full replacements is in the browser log of the run; sha_before identifies the old content.",
+ "items": [
+  {
+   "id": 23943,
+   "sha_before": "16d7269be3b0c57d346b37add2f92b464dc187301ca966b671936bd5c010e0d6",
+   "title_before": "آمپلی فایر ام بی آکوستیک 4650 | نمايندگي ام بی آکوستیک | فروشگاه لاله استور",
+   "robots_before": "",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong> آمپلی فایرهای چهار کانال موجود در فروشگاه: <a href=\"https://lalehstore.com/jbl-concert-a704/\">آمپلی فایر جی بی ال Concert A704</a>، <a href=\"https://lalehstore.com/infinity-alpha-2804a/\">آمپلی فایر اینفینیتی Alpha 2804A</a> و <a href=\"https://lalehstore.com/kenwood-kac-ps804ex/\">آمپلی فایر کنوود KAC-PS804EX</a>.</p>\r\n<!-- ls-seo:end -->\r\n",
+   "replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%a2%d9%85%d9%be%d9%84%db%8c-%d9%81%d8%a7%db%8c%d8%b1-%d8%a7%d9%85-%d8%a8%db%8c-8001/\">آمپلی فایر</a>",
+     "آمپلی فایر"
+    ],
+    [
+     "wp-image-26763 … alt=\"\"",
+     "alt=\"آمپلی فایر ام بی آکوستیک 4650\""
+    ]
+   ]
+  },
+  {
+   "id": 25838,
+   "sha_before": "6bc08faf31dcd3b1adfdfe333192a1a609890904ac10e0c58d4edaf60cb0d206",
+   "title_before": "(unchanged)",
+   "replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%ac%db%8c-%d8%a8%db%8c-%d8%a7%d9%84-%d9%be%d8%a7%d8%b1%d8%aa%db%8c-%d8%a8%d8%a7%da%a9%d8%b3-1000/\">پارتی باکس 1000</a>",
+     "پارتی باکس 1000"
+    ]
+   ]
+  },
+  {
+   "id": 26039,
+   "sha_before": "1a2bd3f70225633d296693e6d1f05bcaf09c4be64ad2024c0c9c4bb11e5ef022",
+   "title_before": "اسپیکر انکر Flare 2 | نمايندگي انکر | فروشگاه لاله استور",
+   "robots_before": "",
+   "robots_after": [
+    "noindex",
+    "follow"
+   ],
+   "replacements": [
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%a7%d8%b3%d9%be%db%8c%da%a9%d8%b1-%d8%a8%d9%84%d9%88%d8%aa%d9%88%d8%ab%db%8c-%d9%82%d8%a7%d8%a8%d9%84-%d8%ad%d9%85%d9%84-%d8%ac%db%8c-%d8%a8%db%8c-%d8%a7%d9%84-%d9%85%d8%af%d9%84-flip-6/\">آمریکایی</a>",
+     "آمریکایی"
+    ],
+    [
+     "<a style=\"color: #0000ff;\" href=\"https://lalehstore.com/%d8%a7%d8%b3%d9%be%db%8c%da%a9%d8%b1-%d8%a7%d9%86%da%a9%d8%b1-select-2/\">اسپیکر</a>",
+     "اسپیکر"
+    ]
+   ]
+  },
+  {
+   "id": 26205,
+   "sha_before": "26de05c060d610339fb65ef9ba8df37f2a59421ef6e2061c300ffe611336acdc",
+   "title_before": "هدست steelseries arctis 1 wireless | نمايندگي | لاله استور",
+   "robots_before": "",
+   "replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-%da%af%db%8c%d9%85%db%8c%d9%86%da%af-%d8%a7%d8%b3%d8%aa%db%8c%d9%84-%d8%b3%d8%b1%db%8c%d8%b2-%d9%85%d8%af%d9%84-arctis-prime/\">هدست</a>",
+     "هدست"
+    ]
+   ]
+  },
+  {
+   "id": 26235,
+   "sha_before": "41341bddf150dc861c4d580829406d7ddee6595585425c08e17d0ed82714b9b7",
+   "title_before": "steelseries arctis 1 wireless playstation | نمايندگي | لاله استور",
+   "robots_before": "",
+   "replacements": [
+    [
+     "wp-image-26278/26275/26276 … alt=\"\"",
+     "alt=\"هدست steelseries arctis 1 wireless playstation\""
+    ]
+   ]
+  },
+  {
+   "id": 26320,
+   "sha_before": "9e3ce1fc0355b40c6e57693ae3367cdb6fea6221e9f988d52965afd438d030d0",
+   "title_before": "هدست steelseries arctis 3 playstation | نمايندگي |  لاله استور",
+   "robots_before": "",
+   "robots_after": [
+    "noindex",
+    "follow"
+   ],
+   "replacements": [
+    [
+     "wp-image-26327 … alt=\"\"",
+     "alt=\"هدست Steelseries Arctis 3 Playstation\""
+    ]
+   ]
+  },
+  {
+   "id": 26342,
+   "sha_before": "d3aa944609f72f713ca35a107a628ff9b52b1cd267d3737711a3131a587c9b19",
+   "title_before": "هدست گیمینگ steelseries arctis 5 | نمايندگي | لاله استور",
+   "robots_before": "",
+   "robots_after": [
+    "noindex",
+    "follow"
+   ],
+   "replacements": [
+    [
+     "<a style=\"color: #000000;\" href=\"https://lalehstore.com/%d9%87%d8%af%d8%b3%d8%aa-steelseries-arctis-1-wireles/\">هدست</a>",
+     "هدست"
+    ],
+    [
+     "wp-image-26386 … alt=\"\"",
+     "alt=\"هدست گیمینگ steelseries arctis 5\""
+    ]
+   ]
+  },
+  {
+   "id": 26395,
+   "sha_before": "0d8ffdda15ba47a02581a945b7c01bd216502543f61ceebcf5c499bb8cb12a78",
+   "title_before": "هدست steelseries arctis 7 wireless | نمايندگي | لاله استور",
+   "robots_before": "",
+   "replacements": []
+  },
+  {
+   "id": 26430,
+   "sha_before": "825dee78348ba019ac5292b1d0d6f9e67be9924e8549c66928faae718b6e9840",
+   "title_before": "هدست گیمینگ استیل سریز مدل Arctis Prime | نمايندگي استیل سریز | لاله استور",
+   "robots_before": "",
+   "prepended": "<!-- ls-seo:start -->\r\n<p><strong>این مدل در حال حاضر موجود نیست.</strong></p>\r\n<!-- ls-seo:end -->\r\n",
+   "replacements": []
+  },
+  {
+   "id": 26524,
+   "sha_before": "27236efa47b7c583a517c44e5cfac78ebd736d2216c6f429fd97e4e14e0c3011",
+   "title_before": "پلی استیشن 5 دیجیتال | نمايندگي سونی | فروشگاه لاله استور",
+   "robots_before": "",
+   "robots_after": [
+    "noindex",
+    "follow"
+   ],
+   "replacements": [
+    [
+     "<a href=\"https://lalehstore.com/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5/\" target=\"_blank\" rel=\"noopener\"><span …>پلی استیشن 5 درایو دار استاندارد</span></a>",
+     "<span …>…</span> (link removed)"
+    ],
+    [
+     "<h1 style=\"text-align: center;\">…پلی استیشن 5 دیجیتال…</h1>",
+     "<h2 …>…</h2>"
+    ]
+   ]
+  }
+ ]
+}
