@@ -1,6 +1,6 @@
 {
  "note": "Blog keyword map, kept in sync with the SEO task (seo/keywords.json + seo/DAILY.md). Read by the blog job before writing (blog/README.md step 2) and by the daily SEO job (blog-sync). Search Console 2026-09-17..2026-12-16 unless noted. Use a keyword only where the article really answers it; never stuff. Not built by build_keywords.py (that script overwrites keywords.json only).",
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "rules": [
   "Focus keyword = the calendar row's main keyword. Up to 4 secondary keywords (Rank Math focus field, comma separated) from this file, only those the article answers.",
   "Use the exact query wording of `secondary` in an H2/H3 or an FAQ question when the article answers it (patterns that work here: «مشخصات …»، «… اصلی / اصلی و تقلبی»، «… چند RMS است»، «قدیمی»، «تفاوت …»، «بدون آمپلی»).",
@@ -316,28 +316,22 @@
     }
    ],
    "note": "Pioneer 6975 «اصلی و تقلبی» queries stay with post 12597 (linked, anchor «تفاوت باند ۶۹۷۵ اصلی و تقلبی»); «ساب جی بی ال ۱۰۰۰ اصلی» (174 imp, pos 5.9) stays with /jbl-1000-subwoofer-rms/ (linked). GSC 2026-11-26..12-24: no JBL/Infinity car-speaker «اصل» query with impressions yet; «قیمت اسپیکر جی بی ال اصل» 26/24.2 goes to /speaker/jbl-speaker/ (not targeted)."
-  }
- ],
- "upcoming": [
+  },
   {
-   "row": 14,
+   "owner": "/speaker-without-amplifier/ (post 59565, row 14)",
    "main": "باند بدون آمپلی",
    "secondary": [
     {
-     "q": "بهترین باند ماشین بدون آمپلی",
-     "imp": 35,
-     "pos": 6.4,
-     "page": "/best-car-speaker/"
+     "q": "حساسیت باند"
     },
     {
-     "q": "بهترین باند پایونیر بدون آمپلی",
-     "imp": 5,
-     "pos": 10.8,
-     "page": "/best-car-speaker/"
+     "q": "باند ۳ اهم"
     }
    ],
-   "note": "pillar already ranks: angle = which speaker works with the factory head unit (sensitivity / impedance), link pillar with «بهترین باند ماشین»."
-  },
+   "note": "«بهترین باند ماشین بدون آمپلی» (53 imp, pos 7.1, Dec 2026) stays with /best-car-speaker/; this post links the pillar with «بهترین باند ماشین». «بهترین باند پایونیر بدون آمپلی» (5, 10.8) also on pillar."
+  }
+ ],
+ "upcoming": [
   {
    "row": 15,
    "main": "کامپوننت با آمپلی",

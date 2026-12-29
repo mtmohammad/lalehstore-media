@@ -377,6 +377,32 @@
     "jbl-gx9638-official-specs": 59195
    },
    "note": "published on schedule; WordPress logged in. Photos via desktop VM in shop-mcp/_blog13_tmp (temp copies left); images/content fetched in-page from repo commits dfd049e/52396ad. Link added to pillar «مقالات مرتبط» (58360). GX9638 store attribute peak 300W vs official sheet 210W -> peak not written, reported to Mohammad. Admin 404s show Rank Math redirect-debug page with HTTP 200: link check uses page titles."
+  },
+  {
+   "number": 14,
+   "title": "باند بدون آمپلی؛ کدام باند با پخش خود ماشین خوب کار می‌کند؟",
+   "type": "cluster",
+   "pillar": "باند",
+   "pillar_post_id": 58360,
+   "post_id": 59565,
+   "url": "https://lalehstore.com/speaker-without-amplifier/",
+   "date": "2026-12-29",
+   "jalali": "1405-10-08",
+   "focus_keyword": "باند بدون آمپلی",
+   "words": 1656,
+   "products_linked": [
+    57452,
+    56553,
+    57449,
+    57458
+   ],
+   "images": {
+    "speaker-without-amplifier-cover": 59561,
+    "head-unit-speaker-no-amp-system": 59562,
+    "speaker-sensitivity-ohm-head-unit": 59563,
+    "jbl-club-64sq-vs-infinity-alpha-6530": 59564
+   },
+   "note": "Title tightened (no «بهترین»): «بهترین باند ماشین بدون آمپلی» is owned by pillar 7. Angle = head-unit continuous power (Pioneer DEH-S410DAB manual 22W x4, 4-8 ohm) + sensitivity/ohm. Stadium 62F out of stock -> not mentioned. Images uploaded from raw.githubusercontent (container cannot reach lalehstore.com; product photos fetched via device shell into shop-mcp/_blog14_tmp). Link added to pillar «مقالات مرتبط»."
   }
  ]
 }
