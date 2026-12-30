@@ -1,10 +1,9 @@
 {
  "style": "cover",
- "headline": "صندوقت پر نشه؟",
+ "headline": "صندوقت پر نشه!",
  "headline2": "ساب پشت صندلی",
  "products": [{"img": "ws1200.png", "brand": "جی‌بی‌ال", "model": "Club WS1200"}],
- "big": {"v": "83mm", "k": "عمق نصب"},
- "badge": "۲۲ ثانیه",
- "brandline": "ساب کم‌عمق جی‌بی‌ال Club WS1200",
- "hl_px": 120
+ "brandline": "ساب جی‌بی‌ال Club WS1200",
+ "hl_px": 120,
+ "img_left": 90, "img_top": 700, "img_w": 900, "img_h": 830, "img_rot": 0
 }
