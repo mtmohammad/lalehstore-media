@@ -1,0 +1,55 @@
+{
+ "note": "old Rank Math title + sha of old content; content changes = ls-seo block at top (remove to restore), unlinks and alt=\"\" fills listed in the log; robots before: index (24980 now noindex,follow)",
+ "items": {
+  "26120": {
+   "old_title": "اسپیکر انکر select pro | نمايندگي انکر | فروشگاه لاله استور",
+   "sha": "f82e558faa1d94e5",
+   "old_robots": "index"
+  },
+  "26144": {
+   "old_title": "اسپیکر انکر select 2 | نمايندگي انکر | فروشگاه لاله استور",
+   "sha": "34f5bb45805cbcc7",
+   "old_robots": "index"
+  },
+  "26183": {
+   "old_title": "هدست گیمینگ Steelseries Arctis 1 | نمايندگي | فروشگاه لاله",
+   "sha": "5e75adf8cac2c877",
+   "old_robots": "index"
+  },
+  "26085": {
+   "old_title": "اسپیکر انکر Rave Neo | نمايندگي انکر | فروشگاه لاله استور",
+   "sha": "c193a98fa5879c3b",
+   "old_robots": "index"
+  },
+  "25946": {
+   "old_title": "باند کنوود 1796 | نمايندگي کنوود | فروشگاه لاله استور",
+   "sha": "1e93fd1c4d1bc0d8",
+   "old_robots": "index"
+  },
+  "26019": {
+   "old_title": "آمپلی فایر پایونیر 7004 | نمايندگي کنوود |فروشگاه لاله استور",
+   "sha": "5a1536f3ba798968",
+   "old_robots": "index"
+  },
+  "24980": {
+   "old_title": "دسته موبایل تسکو 155 | نمايندگي تسکو | فروشگاه لاله استور",
+   "sha": "ad337a9c63757ec8",
+   "old_robots": "index"
+  },
+  "25872": {
+   "old_title": "باند کنوود 1066 | نمايندگي کنوود | فروشگاه لاله استور",
+   "sha": "546bbf0f7765f547",
+   "old_robots": "index"
+  },
+  "25917": {
+   "old_title": "باند کنوود 1356 | نمايندگي کنوود | فروشگاه لاله استور",
+   "sha": "f61786eafd90837d",
+   "old_robots": "index"
+  },
+  "25927": {
+   "old_title": "باند کنوود 1696 | نمايندگي کنوود | فروشگاه لاله استور",
+   "sha": "0098540bca796820",
+   "old_robots": "index"
+  }
+ }
+}
