@@ -4109,7 +4109,8 @@
  },
  "product_scope": {
   "date": "2026-12-30",
-  "rule": "Mohammad: also Clarion monitors, dash cams and rear cameras, and Pioneer and Sony head units, besides car audio (JBL/Infinity first). Supersedes the Clarion restriction in content_focus."
+  "rule": "Mohammad: also Clarion monitors, dash cams and rear cameras, and Pioneer and Sony head units, besides car audio (JBL/Infinity first). Supersedes the Clarion restriction in content_focus.",
+  "site_access_note": "2026-12-30 test: lalehstore.com IS allowed in the cloud network settings (proxy tunnel answers 200); the site's own server/host resets connections from the cloud. So do NOT tell Mohammad to allow the domain. Facts/images of Clarion, Pioneer and Sony come from a browser session on his computer (saved to the repo) or from his photos."
  },
  "price_rule": {
   "date": "2026-12-30",
