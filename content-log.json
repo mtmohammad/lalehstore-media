@@ -1770,8 +1770,8 @@
    "type": "reel",
    "category": "car audio/subwoofer shallow 12in (behind/under seat)",
    "topic": "ساب کم‌عمق جی‌بی‌ال Club WS1200 برای کسی که نمی‌خواد صندوق پر بشه: عمق نصب 83mm (ساب معمولی GX1200 حدود 152mm)، برای پشت/زیر صندلی ماشین‌های کوچک، 92dB، 27–175Hz، 250W RMS (حداکثر 1000W)، 2 یا 4 اهم با SSI، پسیو و آمپ جدا؛ قانون: صندوق خالی = ساب کم‌عمق پشت صندلی، آمپ حدود 250W RMS، ساب کم‌عمق هم باکس باریک می‌خواد",
-   "hook": "ساب می‌خوای ولی صندوقت پر نشه؟ / اینو بذار پشت صندلی",
-   "hook_type": "buyer situation + plain answer",
+   "hook": "ساب می‌خوای ولی صندوقت جا نداره؟ / اینو بذار پشت صندلی",
+   "hook_type": "pattern 1: product + but + buyer problem",
    "products": [
     {
      "name": "JBL Club WS1200",
@@ -1788,20 +1788,21 @@
    "cover": "creative-cover",
    "music": "Drop It — cloud cover (IG audio 1546949504135842, search 'future bass instrumental'); video bed internal pop seed1230",
    "folder": "posts/2026-12-30-jbl-ws1200-trunk-space",
-   "video": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/reel-v2.mp4",
-   "video_name": "reel-v2.mp4",
-   "cover_url": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/cover-v2.jpg",
+   "video": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/reel-v3.mp4",
+   "video_name": "reel-v3.mp4",
+   "cover_url": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/cover-v3.jpg",
    "metricool_id": 493790489,
    "metricool_uuid": "-4971921226781800619",
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-4971921226781800619",
    "stock_checked": "repo 2026-12-26 (seo/log/2026-12-26: WS1200 linked in an in-stock-only «مناسب برای» block; seo 2026-12-19 in-stock sub table); site unreachable from cloud today",
    "price_mode": "off",
-   "price_pending": true,
+   "price_pending": false,
    "status": "scheduled",
    "duration_s": 21.9,
    "note": "20th Metricool post of December (quota now full). WS1200 last used 2026-11-24 (36 days); new angle trunk space.",
    "cta": "کامنت کن: ساب",
-   "revised": "2026-12-30 13:30: simpler hook/CTA/caption after Mohammad's feedback"
+   "revised": "2026-12-30 13:30: simpler hook/CTA/caption after Mohammad's feedback",
+   "pillar": "problem"
   }
  ],
  "stories": [
@@ -4093,6 +4094,25 @@
  },
  "hook_rule_clear": {
   "date": "2026-12-30",
-  "rule": "Mohammad: hooks are sometimes unclear with unrelated words. Hook = the buyer's situation in one plain sentence + the direct answer; understandable with the sound off by someone who knows nothing about car audio; no spec number, jargon or riddle; every word must be about this product. Clarity beats using a new hook type."
+  "rule": "Mohammad's pattern for ALL reels: (1) «<محصول> می‌خوای ولی <مشکل>؟» e.g. «ساب می‌خوای ولی صندوقت جا نداره؟»; (2) «<محصول>ی می‌خوای که <نتیجه ساده>؟» e.g. «سابی می‌خوای که تو صندوقت زیاد جا نگیره؟». Line 2 = plain direct answer. Spoken phrasing («جا نداره», not «پر نشه»). No numbers, jargon, riddles or filler. Overrides hook-type rotation."
+ },
+ "weekly_plan": {
+  "date": "2026-12-30",
+  "approved_by": "Mohammad in chat («بقیه موارد بالا هم موافقم»)",
+  "mix": {
+   "problem": 2,
+   "package": 1,
+   "question": 1,
+   "shop": 1
+  },
+  "review": "2027-01-16"
+ },
+ "product_scope": {
+  "date": "2026-12-30",
+  "rule": "Mohammad: also Clarion monitors, dash cams and rear cameras, and Pioneer and Sony head units, besides car audio (JBL/Infinity first). Supersedes the Clarion restriction in content_focus."
+ },
+ "price_rule": {
+  "date": "2026-12-30",
+  "rule": "Noon price task deleted at Mohammad's request; no prices in reels, he answers price comments."
  }
 }
