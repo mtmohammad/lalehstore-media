@@ -3441,26 +3441,38 @@
   },
   {
    "date": "2026-12-27",
-   "account_reach": 378,
-   "views": 1049,
+   "account_reach": 904,
+   "views": 1051,
    "accounts_engaged": 21,
    "followers_gained": 5,
    "followers_lost": 2,
    "followers": 11370,
    "likely_incomplete": false,
    "note": "Sunday, reel GX1200 vs GT-X1500THI published 20:30; identical to Dec26, follower metrics missing",
-   "revised": "2026-12-29"
+   "revised": "2026-12-30"
   },
   {
    "date": "2026-12-28",
-   "account_reach": 378,
-   "views": 453,
-   "accounts_engaged": 9,
+   "account_reach": 840,
+   "views": 1017,
+   "accounts_engaged": 20,
+   "followers_gained": 3,
+   "followers_lost": 2,
+   "followers": 11376,
+   "likely_incomplete": false,
+   "note": "Monday, reel CRX-6986 20:30; reach identical to Dec27, follower metrics missing",
+   "revised": "2026-12-30"
+  },
+  {
+   "date": "2026-12-29",
+   "account_reach": 522,
+   "views": 673,
+   "accounts_engaged": 15,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Monday, reel CRX-6986 20:30; reach identical to Dec27, follower metrics missing"
+   "note": "Tuesday, reel JBL Concert A704 20:30; follower metrics missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
