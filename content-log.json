@@ -1762,6 +1762,44 @@
    "price_pending": true,
    "status": "scheduled",
    "note": "A704 last used 2026-12-14 in a comparison (15 days) — site-down exception with a new angle (factory head unit / speaker-level input)"
+  },
+  {
+   "date": "2026-12-30",
+   "created": "2026-12-30",
+   "slot": "evening",
+   "type": "reel",
+   "category": "car audio/subwoofer shallow 12in (behind/under seat)",
+   "topic": "ساب کم‌عمق جی‌بی‌ال Club WS1200 برای کسی که نمی‌خواد صندوق پر بشه: عمق نصب 83mm (ساب معمولی GX1200 حدود 152mm)، برای پشت/زیر صندلی ماشین‌های کوچک، 92dB، 27–175Hz، 250W RMS (حداکثر 1000W)، 2 یا 4 اهم با SSI، پسیو و آمپ جدا؛ قانون: صندوق خالی = ساب کم‌عمق پشت صندلی، آمپ حدود 250W RMS، ساب کم‌عمق هم باکس باریک می‌خواد",
+   "hook": "ساب بذاری صندوق پر میشه؟ / این یکی 8.3 سانت عمق داره",
+   "hook_type": "does-this-happen-to-you (worry + fact answer)",
+   "products": [
+    {
+     "name": "JBL Club WS1200",
+     "url": "https://lalehstore.com/jbl-club-ws1200/"
+    }
+   ],
+   "sources": [
+    "posts/2026-11-10-slim-sub/spec.json+caption (facts from store page)",
+    "seo/build_2026-12-19.py in-stock subwoofer table (WS1200: passive shallow 12in, 250/1000W, 2 or 4ohm, 92dB, 27-175Hz, 83mm, behind/under seat, needs amp)",
+    "posts/2026-11-10-slim-sub/jbl.webp (image)"
+   ],
+   "facts_from": "repo copies of the store page (lalehstore.com unreachable from cloud 2026-12-30: curl 000, WebFetch permission not answered)",
+   "style": "studio-modern",
+   "cover": "creative-cover",
+   "music": "Drop It — cloud cover (IG audio 1546949504135842, search 'future bass instrumental'); video bed internal pop seed1230",
+   "folder": "posts/2026-12-30-jbl-ws1200-trunk-space",
+   "video": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/reel.mp4",
+   "video_name": "reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/mtmohammad/lalehstore-media/main/posts/2026-12-30-jbl-ws1200-trunk-space/cover.jpg",
+   "metricool_id": 493511073,
+   "metricool_uuid": "-4971921226781800619",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-4971921226781800619",
+   "stock_checked": "repo 2026-12-26 (seo/log/2026-12-26: WS1200 linked in an in-stock-only «مناسب برای» block; seo 2026-12-19 in-stock sub table); site unreachable from cloud today",
+   "price_mode": "off",
+   "price_pending": true,
+   "status": "scheduled",
+   "duration_s": 21.9,
+   "note": "20th Metricool post of December (quota now full). WS1200 last used 2026-11-24 (36 days); new angle trunk space."
   }
  ],
  "stories": [
@@ -2303,6 +2341,19 @@
    "stock_checked": "repo 2026-12-27",
    "music": "suggested: On Fire (Instrumental) — Giulio Cercato",
    "note": "product of today's reel (previous A704 story big was 180W)"
+  },
+  {
+   "date": "2026-12-30",
+   "product": "JBL Club WS1200",
+   "url": "https://lalehstore.com/jbl-club-ws1200/",
+   "folder": "stories/2026-12-30",
+   "style": "spot",
+   "big": "83mm عمق نصب",
+   "cta": "کلمه «ساب» رو دایرکت کن",
+   "interaction_question": "ساب رو کجا می‌ذاری؟",
+   "stock_checked": "repo 2026-12-26",
+   "music": "suggested: Drop It — cloud cover",
+   "note": "product of today's reel"
   }
  ],
  "articles_used": [
@@ -2437,6 +2488,14 @@
    "idea": "آمپ رو کجای ماشین نصب کنیم؟ زیر صندلی یا صندوق — فقط با ابعاد ثبت‌شده در صفحه یک آمپ موجود",
    "pillar": "install",
    "added": "2026-12-29"
+  },
+  {
+   "idea": "باند داشبورد ۱۰ سانت: جی‌بی‌ال Stage3 427F (90dB، 3ohm) یا اینفینیتی Reference 4032CFX (92dB، 3ohm)؛ قانون حساسیت برای پخش فابریک (عکس از سایت لازمه)",
+   "added": "2026-12-30"
+  },
+  {
+   "idea": "باند ۷×۱۰ کنوود KFC-HQR710EX (97dB، 155W RMS، 3ohm) برای طاقچه عقب‌های بزرگ (عکس از سایت لازمه)",
+   "added": "2026-12-30"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2729,6 +2788,11 @@
    "date": "2026-12-29",
    "finding": "Dec28 incomplete (reach = Dec27, followers missing). Last complete Dec27: reach378/views1049/engaged21/+5/-2/11370; reach -52% vs Dec20-26 avg 785 and Dec26 412 (-47%..-74%) = reach low 2 days in a row while views held (1049). Reels: GX1200 (Dec22, diagnosis) still best 1932 views/67.3%/9.26s/25 saves/3 shares; Dec27 bare-vs-box comparison 1225 views/67.7% view rate/8.42s/4 saves/1 comment after ~36h (strong); Alpha 603 1187/61.4%/2 saves; GT-X1500THI 1188/62.1%/7 saves; CRX-6986 (Dec28) 170 views/59.4%/6.89s after ~12h (slow start); 62CF 626/52.6% weakest. Comments still 0-2 per reel. Price vs no price: no priced reel published yet. Story metrics: داده نیامد.",
    "apply": "Today: rotate to amplifier (not used since Dec14), single product JBL Concert A704 with factory-head-unit angle (speaker-level input), 1/2 comment question. Tip: re-share the reel to story after 20:30 with a poll sticker «پخشت فابریکه؟» to push reach."
+  },
+  {
+   "date": "2026-12-30",
+   "finding": "Dec29 incomplete (followers missing). Last complete Dec28 (reel CRX-6986): reach840/views1017/engaged20/+3/-2/11376; reach +5% vs Dec21-27 avg 797 (revised: Dec27 904, Dec28 840 — the 'reach low 2 days' alarm of Dec29 is gone). Reels: GX1200 (Dec22 diagnosis) still best 1943 views/67.3%/9.27s/25 saves/3 shares; Dec27 bare-vs-box 1263/67.5%/8.4s/3 saves; GT-X1500THI 1194/62.1%/7 saves; Alpha 603 1192/61.4%; CRX-6986 1064/60.3%/4 saves/2 comments (best comments); A704 (Dec29) 188 views/56.4% after ~12h. Subwoofer reels lead on saves/watch time; comments 0-2. Price vs no price: no priced reel published yet. Story metrics: داده نیامد (only tiny values).",
+   "apply": "Today: subwoofer again (best saves) but new sub-category: shallow behind-seat sub WS1200 with trunk-space worry hook, key number 83mm in frame 0, comment 1/2. Tip: reply to every 1/2 comment in the first hour and pin the first comment."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels.",
@@ -3710,6 +3774,18 @@
    "template": "«[جزء ماشینت] [وضعیت]ه؟» / «[محصول]ت باید [ویژگی از صفحه] داشته باشه»",
    "example": "پخش ماشینت فابریکه؟ / آمپت ورودی بلندگو بخواد",
    "added": "2026-12-29 (ssemble 12 hook formulas: Name the viewer)"
+  },
+  {
+   "type": "does-this-happen-to-you (worry + fact answer)",
+   "template": "«[نگرانی رایج خریدار]؟» / «این یکی [عدد واقعی از صفحه] داره»",
+   "example": "ساب بذاری صندوق پر میشه؟ / این یکی 8.3 سانت عمق داره",
+   "added": "2026-12-30"
+  },
+  {
+   "type": "the right way (method upgrade)",
+   "template": "«راه درست [کار رایج] اینه» + یک قانون از صفحه محصول",
+   "example": "راه درست انتخاب آمپ برای ساب اینه",
+   "added": "2026-12-30"
   }
  ],
  "hook_bank_sources": [
@@ -3754,7 +3830,8 @@
   "https://elisedarma.com/blog/instagram-stories-question-sticker",
   "https://blitzcutai.com/blog/best-instagram-reels-hooks-2026",
   "https://www.opus.pro/blog/instagram-reels-hook-formulas",
-  "https://www.ssemble.com/blog/short-video-hook-formulas-2026"
+  "https://www.ssemble.com/blog/short-video-hook-formulas-2026",
+  "https://www.upgrow.com/blog/reels-hook-formulas-stop-scroll"
  ],
  "midday_rule": "2026-11-11 Mohammad: «دیگه پست های اسلایدی نده برای صبح فقط همون ریل و استوری کافیه» — NO midday carousel any more (part E cancelled). Daily output = evening reel (auto or manual) + story only.",
  "story_rule": "2026-11-13 Mohammad: daily story = product INFOGRAPHIC made with tools/infostory.py (1080x1920, Laleh colours, extra graphic elements). Only two styles, alternate day by day: 'callout' (BOYA Magic-05 look: product centre, 6 spec cards with leader lines) and 'hud' (Pioneer GM-E7002 look: title, HUD row [main value]+pulse+gauge, 5-bar hologram chart with last bar highlighted, product on grid floor with rings, 3-4 chips). Do not use story.py any more. Log 'style' on each story entry. | 2026-11-15 Mohammad: «استوری مرتبط با ریل امروز باشه برای هر روز مرتبط بده» — every daily story is about one product FROM TODAY'S EVENING REEL (tag «از ریل امشب»); the 21-day repeat and category-rotation rules no longer apply to stories. | 2026-11-15 Mohammad found the callout/hud infographics not creative enough («طرح خلاقانه تری نداری اصلا خوب نیست»); shown 3 new concepts from tools/creative.py (poster, versus, night) and chose «۲ و ۳ یکی درمیون»: from now on every daily story is rendered with tools/creative.py, alternating 'poster' and 'night' (samples: stories/2026-11-15/creative/poster.json, night.json). infostory.py callout/hud is no longer used. | 2026-11-15 Mohammad objected to the «از ریل امشب» pill on the story: no tag on stories (leave 'tag' empty); the poster now always shows brand + model under the headline. | 2026-12-03 (Mohammad: «در سبک استوری هم با توجه به سلیقه خودت تغییرات بده»): comparison reel → style \"versus\" with question = reel's comment question; single-product reel → poster/night alternating; cta = DM keyword «کلمه «X» رو دایرکت کن». Layout sample: stories/sample-versus.json (test facts only). | 2026-12-03 later: Mohammad approved the \"spot\" story style — it replaces poster/night/versus for daily stories. | 2026-12-09 Mohammad: «باکس استوری برای سوال هم حذف کن»: spot style has NO question-sticker box any more (slot key ignored); give the question text only in the message caption.",
