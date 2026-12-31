@@ -1,0 +1,13 @@
+{"note":"old Rank Math title + sha of old content/excerpt; content changes = ls-seo block at top (remove to restore), unlinks, H1→H2, alt fills and Persian spacing listed in the log; robots before: index (24987 now noindex,follow)",
+"items":{
+"25396":{"old_title":"ایکس باکس سری ایکس | نمايندگي ایکس باکس | فروشگاه لاله استور","sha":"86905c632e9ee24d","sha_excerpt":"1e03d6a86009f4dd","old_robots":"index"},
+"24987":{"old_title":"هدست تسکو 5332 | نمايندگي تسکو | فروشگاه لاله استور","sha":"56a8f51f528856af","sha_excerpt":"429c90efabb980a1","old_robots":"index"},
+"24999":{"old_title":"هدست تسکو 5335 | نمايندگي تسکو | فروشگاه لاله استور","sha":"7fd2727d24d09650","sha_excerpt":"e9522fd0d8b54e60","old_robots":"index"},
+"25468":{"old_title":"هدست گیمینگ جی بی ال مدل کوانتوم 100 | نمايندگي جی بی ال | فروشگاه لاله","sha":"0d1eeaf480f882f4","sha_excerpt":"13822a9ccc42e305","old_robots":"index"},
+"25696":{"old_title":"قیمت اسپیکر سونی xp700 | فروشگاه لاله استور","sha":"a9c5d7ad23ef303a","sha_excerpt":"d934029c144d9356","old_robots":"index"},
+"25405":{"old_title":"دسته ایکس باکس سری ایکس | نمايندگي مایکروسافت | لاله استور","sha":"567791909d227c15","sha_excerpt":"4642d995c5ec4923","old_robots":"index"},
+"25545":{"old_title":"دسته ایکس باکس سری اس | نمايندگي مایکروسافت | لاله استور","sha":"be2c70e0132fe81b","sha_excerpt":"d9a8484764d2339e","old_robots":"index"},
+"24624":{"old_title":"سوپر تیوتر جی فورس 40T | نمايندگي جی فورس | فروشگاه لاله استور","sha":"d42d45a5bc3b16db","sha_excerpt":"00434fc8ff59ac7e","old_robots":"index"},
+"25037":{"old_title":"هدست تسکو 5331 | نمايندگي تسکو | فروشگاه لاله استور","sha":"0a95ad3f27de79eb","sha_excerpt":"d768f8bef86dc1e4","old_robots":"index"},
+"25237":{"old_title":"هدست razer Thresher 7.1 | نمايندگي ریزر | لاله استور","sha":"1cfb774f37371207","sha_excerpt":"223ccec834f27703","old_robots":"index"}
+}}

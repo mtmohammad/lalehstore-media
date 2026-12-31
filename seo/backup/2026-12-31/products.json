@@ -1,0 +1,11 @@
+{"note":"sha256[:16] of old content/excerpt before today's write (POST wp/v2/product, byte-exact read-back). Changes = ls-seo block additions + exact replacements listed in seo/log/2026-12-31.md; restore by reverting them.",
+"items":{
+"11793":{"sha_content":"da4938b9ec5e194f","sha_excerpt":"9f67edf63f9c37d3","rank_math":"unchanged"},
+"14707":{"sha_content":"d24d7a5a78777d96","sha_excerpt":"314c5dd6d1f316af","rank_math":"unchanged","media_14714_alt_before":""},
+"56617":{"sha_content":"6d431c07e3fbc0c1","sha_excerpt":"b8ca1cccf5074c19"},
+"56556":{"sha_content":"2f65da076a588bf7","sha_excerpt":"26f6266585256034"},
+"56553":{"sha_content":"d8ecc5f46c575fc4","sha_excerpt":"9c00be86622baf3c"},
+"56618":{"sha_content":"2648fbe05f2af3d5","sha_excerpt":"e25ea2eba41f36be"},
+"11859":{"sha_content":"968a3cb0870ef9cc","sha_excerpt":"3ac93f1769dcb1d8","old_title":"آمپلی فایر کنوود 8400 | نمایندگی کنوود | فروشگاه لاله استور","old_focus":"آمپلی فایر کنوود 8400,آمپیلی کنوود 8400,آمپ کنوود 8400","old_description":"(empty: auto from content incl. typed price)"},
+"56486":{"sha_content":"e1889b131e9c0a17","sha_excerpt":"1efb927d94dc8518","old_title":"خرید باند جی بی ال GX9638 | باند بیضی 6 در 9 3Way JBL","old_focus":"باند جی بی ال GX9638,بلندگو بیضی جی بی ال GX9638,باند بیضی جی بی ال 3Way","old_description":"باند جی بی ال GX9638؛ بلندگو بیضی 6 در 9 3Way با 100 وات RMS، حساسیت 94dB و پاسخ تا 21 کیلوهرتز. اصل با گارانتی صوت ایران کیش از لاله استور."}
+}}

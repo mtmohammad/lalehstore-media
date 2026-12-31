@@ -1113,8 +1113,11 @@
    "links": 0,
    "headings": 0,
    "ls_seo": false,
-   "class": "short",
-   "phase": 1
+   "class": "done",
+   "phase": 1,
+   "done": "2026-12-31",
+   "words_after": 1018,
+   "version": "term form, unquoted attributes, one merged text; byte-exact read-back"
   },
   {
    "id": 3128,

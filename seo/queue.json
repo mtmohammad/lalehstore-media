@@ -43,7 +43,7 @@
    "name": "کامپوننت جی بی ال (JBL)",
    "brand": "jbl",
    "type": "component",
-   "status": "todo",
+   "status": "done 2026-12-10 (per category_audit; queue status corrected 2026-12-31)",
    "audit": "weak 308w 11l"
   },
   {
@@ -52,7 +52,7 @@
    "name": "کامپوننت اینفینیتی (Infinity)",
    "brand": "infinity",
    "type": "component",
-   "status": "todo",
+   "status": "done 2026-12-13 (per category_audit; queue status corrected 2026-12-31)",
    "audit": "short 239w 6l"
   },
   {
@@ -106,7 +106,7 @@
    "name": "آمپلی فایر خودرو",
    "brand": "generic",
    "type": "amp",
-   "status": "todo",
+   "status": "done 2026-12-17 (text per category_audit; queue status corrected 2026-12-31)",
    "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
    "audit": "short 54w 2l"
   },
@@ -116,7 +116,7 @@
    "name": "ساب ووفر خودرو",
    "brand": "generic",
    "type": "sub",
-   "status": "todo",
+   "status": "done 2026-12-30 (per category_audit; queue status corrected 2026-12-31)",
    "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
    "audit": "short 72w 0l"
   },
@@ -126,7 +126,7 @@
    "name": "بلندگو خودرو",
    "brand": "generic",
    "type": "speaker",
-   "status": "todo",
+   "status": "done 2026-12-29 (per category_audit; queue status corrected 2026-12-31)",
    "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
    "audit": "short 79w 0l"
   },
@@ -136,7 +136,7 @@
    "name": "کامپوننت",
    "brand": "generic",
    "type": "component",
-   "status": "todo",
+   "status": "done 2026-12-31",
    "note": "Added 2026-12-09 with the keyword map (seo/keywords.json). Meta per «Keyword map» + text per «Category content (pillar)». Generic/Clarion: no «نمایندگی».",
    "audit": "short 117w 0l"
   },
@@ -473,14 +473,14 @@
    "url": "https://lalehstore.com/آمپلی-فایر-کنوود-8400/",
    "name": "آمپلی فایر کنوود 8400 | Kenwood KAC-HQR8400",
    "imp60": 10,
-   "status": "todo"
+   "status": "done 2026-12-31"
   },
   {
    "id": 56486,
    "url": "https://lalehstore.com/jbl-gx9638/",
    "name": "باند جی بی ال GX9638 بیضی 6 در 9 3Way",
    "imp60": 9,
-   "status": "todo"
+   "status": "done 2026-12-31"
   },
   {
    "id": 57448,
@@ -3791,7 +3791,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "30 imp (12 m): title «مشخصات … (مدل قدیمی)» + not-in-stock notice (no console in stock); dealer word removed; links to out-of-stock Series S and controller unlinked; empty img alt filled"
   },
   {
    "id": 24987,
@@ -3804,7 +3805,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "0 imp: noindex,follow; dealer word removed; odd search-URL link unlinked; content H1 → H2; 4 empty img alts filled"
   },
   {
    "id": 24999,
@@ -3817,7 +3819,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "10 imp: no block (no headset in stock); dealer word removed; content H1 → H2; empty img alt filled"
   },
   {
    "id": 25468,
@@ -3830,7 +3833,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "9 imp: no block (no headset in stock); title dealer word spelled «نمایندگی جی بی ال» (was Arabic ي), «مدل» dropped"
   },
   {
    "id": 25696,
@@ -3843,7 +3847,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "178 imp: title «مشخصات اسپیکر سونی SRS-XP700 (مدل قدیمی)» + block Nakamichi CONCERT 620 / 820; link to out-of-stock XP500 unlinked"
   },
   {
    "id": 25405,
@@ -3857,7 +3862,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "4 imp: no block (no controller in stock); dealer word removed"
   },
   {
    "id": 25545,
@@ -3871,7 +3877,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "21 imp: no block (no controller in stock); dealer word removed; content H1 → H2"
   },
   {
    "id": 24624,
@@ -3884,7 +3891,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "18 imp: block Avax MX-350 / JBL Club 194T; dealer word removed; links to bahramshop.ir and out-of-stock Powerbass L-3H unlinked"
   },
   {
    "id": 25037,
@@ -3897,7 +3905,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "9 imp: no block (no headset in stock); dealer word removed; content H1 → H2"
   },
   {
    "id": 25237,
@@ -3910,7 +3919,8 @@
    "imp60": 0,
    "clk60": 0,
    "bucket": "noindex-candidate",
-   "status": "todo"
+   "status": "done 2026-12-31",
+   "result": "11 imp: no block (no headset in stock); dealer word removed; link to out-of-stock Arctis 1 unlinked"
   },
   {
    "id": 25297,
@@ -8259,7 +8269,8 @@
    "urls": [
     "https://lalehstore.com/jbl-stage3-427f/"
    ],
-   "progress": "2026-12-17: /jbl-stage3-427f/ (57449) and /jbl-stage2-634/ (56345) done; /jbl-stage3-9637/ (56347) out of stock + published < 6 months → no block; /آمپلی-فایر-کنوود-8400/ (11859) pending"
+   "progress": "2026-12-17: /jbl-stage3-427f/ (57449) and /jbl-stage2-634/ (56345) done; /jbl-stage3-9637/ (56347) out of stock + published < 6 months → no block; /آمپلی-فایر-کنوود-8400/ (11859) pending | 2026-12-31: /آمپلی-فایر-کنوود-8400/ (11859) done",
+   "status": "done 2026-12-31"
   },
   {
    "date": "2026-12-11",
@@ -8468,7 +8479,7 @@
    "task": "blog-sync",
    "recurring": true,
    "note": "EVERY RUN (Mohammad 2026-12-05): read blog/blog-log.json; for every article published since the last run that links to a JBL or Infinity category, add a «مقالات مرتبط» link to that article inside the category's ls-seo block (term form, rest byte-for-byte; anchor = the article's main keyword) and to the matching JBL/Infinity hub block. Log it. Never mark this item done; it stays active. last synced 2026-12-19: #7, #8, #9, #10",
-   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround). | 2026-12-19: article #10 /infinity-primus-1270-vs-reference-123wsl/ (2026-12-16) linked from 3113 («راهنمای انتخاب و صفحات مرتبط» list) and Infinity hub tag 3013 (term form, unquoted, byte-exact). 3118 rewritten today with #8 and /jbl-1000-subwoofer-rms/ links. | 2026-12-23: #11 /best-oval-car-speaker/ linked from 3082 (text day); 3080 (next text day) and hubs still to link | 2026-12-24: #12 /jbl-vs-infinity/ linked from 3080 (text day) and 3082; #11 linked from 3080; hub tags still to link | 2026-12-26: #13 /jbl-infinity-original-speaker/ published during the run → link from 3082/3080/hubs next run; 3087 text links /best-car-speaker/, /best-oval-car-speaker/, /premier-vs-kenwood-jbl-amplifier/ | 2026-12-27: not run (time); 3086 text links /best-car-speaker/, /best-oval-car-speaker/, /jbl-vs-infinity/; #13 /jbl-infinity-original-speaker/ still to be linked from 3082/3080/hubs | 2026-12-29: 3077 text links #13 /jbl-infinity-original-speaker/ and #14 /speaker-without-amplifier/ (plus #7, #11, #12, #9); 3082/3080/hubs for #13/#14 still pending (extra step not reached) | 2026-12-30: 3110 text links /best-car-subwoofer/, /jbl-1000-subwoofer-rms/, /jbl-stage-vs-club-subwoofer/, /infinity-primus-1270-vs-reference-123wsl/, /best-car-amplifier/; extra step not reached (3082/3080/hubs for #13/#14 still pending)"
+   "progress": "2026-12-10: article #8 /jbl-stage-vs-club-subwoofer/ linked from 3113 (written today). 3118 block and JBL/Infinity hub blocks NOT updated: their descriptions hold h2/p/table/ul and every term save path strips them today -> pending until a save path keeps HTML | 2026-12-10 evening: #8 added to Infinity hub tag 3013 (term form, unquoted). 3118 and JBL hub 3023 still pending: their descriptions have attribute values with spaces (inline styles, aria-label), so the unquoted workaround cannot be used. #7 already on 3082, 3080, 3118, 3023, 3013. | 2026-12-13: article #9 /jbl-club-vs-stage-speaker/ (2026-12-12) linked from Infinity hub tag 3013 («راهنماهای خرید» list) and from 3128 (new text); NOT on 3080/3082/JBL hub 3023 (spaced inline styles, not editable with the workaround). | 2026-12-19: article #10 /infinity-primus-1270-vs-reference-123wsl/ (2026-12-16) linked from 3113 («راهنمای انتخاب و صفحات مرتبط» list) and Infinity hub tag 3013 (term form, unquoted, byte-exact). 3118 rewritten today with #8 and /jbl-1000-subwoofer-rms/ links. | 2026-12-23: #11 /best-oval-car-speaker/ linked from 3082 (text day); 3080 (next text day) and hubs still to link | 2026-12-24: #12 /jbl-vs-infinity/ linked from 3080 (text day) and 3082; #11 linked from 3080; hub tags still to link | 2026-12-26: #13 /jbl-infinity-original-speaker/ published during the run → link from 3082/3080/hubs next run; 3087 text links /best-car-speaker/, /best-oval-car-speaker/, /premier-vs-kenwood-jbl-amplifier/ | 2026-12-27: not run (time); 3086 text links /best-car-speaker/, /best-oval-car-speaker/, /jbl-vs-infinity/; #13 /jbl-infinity-original-speaker/ still to be linked from 3082/3080/hubs | 2026-12-29: 3077 text links #13 /jbl-infinity-original-speaker/ and #14 /speaker-without-amplifier/ (plus #7, #11, #12, #9); 3082/3080/hubs for #13/#14 still pending (extra step not reached) | 2026-12-30: 3110 text links /best-car-subwoofer/, /jbl-1000-subwoofer-rms/, /jbl-stage-vs-club-subwoofer/, /infinity-primus-1270-vs-reference-123wsl/, /best-car-amplifier/; extra step not reached (3082/3080/hubs for #13/#14 still pending) | 2026-12-31: 3127 text links #5 /best-car-component/ and #6 /jbl-club-64c-vs-64csq/ (+ #3 /best-car-amplifier/); other blocks not updated (extra step not reached)"
   },
   {
    "date": "2026-12-06",
@@ -8501,14 +8512,14 @@
     "https://lalehstore.com/ضبط-پایونیر-9650bt/"
    ],
    "note": "JBL/Infinity item (Mohammad 2026-12-05): pass the authority of the high-impression Pioneer/Booster pages (GSC 3 months to 2026-12-05: 6975 17,194 imp; 4250 7,695; 1950 5,640; 1053 5,002; 306 3,446; 7750 1,829; 4750 2,250; 6986 1,620; 2050 1,463; 6990 1,266; 2950 1,112; 9650bt 1,102) to the JBL/Infinity categories. 2 pages per day, in this order, until done. Never change their Rank Math title/description and never noindex them. Head-unit pages: add (inside the existing ls-seo block, or a new one at the END of the description) a short section «باند و ساب مناسب برای این پخش» = 1 sentence + links to the JBL and Infinity speaker, component and subwoofer CATEGORIES (anchor = category keyword, e.g. «باند جی بی ال», «ساب ووفر اینفینیتی») + 2 in-stock JBL/Infinity products whose high sensitivity suits a head unit without amp (sensitivity from attributes only). Speaker/sub pages (6975, 6986, 6990, 306): the replacement block already exists → add one line linking the JBL and Infinity CATEGORY of the same type. Elementor pages (check `_elementor_edit_mode`, e.g. 6975 = post 12597): do not write post_content; list them in the report for Mohammad. Facts only from attributes; no claim that a model is «compatible» beyond what the specs show.",
-   "progress": "2026-12-09: 4250-bt (15448) and 1950 (11782) done; 6975 = Elementor (post 12597) skipped → report. Next: 1053, 306 | 2026-12-10: 1053 (11765) and 306 (20419) done. Next: 7750, 4750 | 2026-12-29: 7750 (11563) and 4750 (19476) done. Next: 6986, 2050 | 2026-12-30: 6986 (13158, speaker: one line to JBL/Infinity speaker categories) and 2050 (11670, head unit section + Reference 9633ix / Stage3 9637) done. Next: 6990, 2950"
+   "progress": "2026-12-09: 4250-bt (15448) and 1950 (11782) done; 6975 = Elementor (post 12597) skipped → report. Next: 1053, 306 | 2026-12-10: 1053 (11765) and 306 (20419) done. Next: 7750, 4750 | 2026-12-29: 7750 (11563) and 4750 (19476) done. Next: 6986, 2050 | 2026-12-30: 6986 (13158, speaker: one line to JBL/Infinity speaker categories) and 2050 (11670, head unit section + Reference 9633ix / Stage3 9637) done. Next: 6990, 2950 | 2026-12-31: 6990 (14707, speaker: one line to JBL/Infinity speaker categories) and 2950 (11793, head unit section + JBL Club 64SQ / Infinity Kappa 693M) done. Next: 9650bt (last)"
   },
   {
    "date": "2026-12-14",
    "task": "faq-backfill",
    "per_day": 4,
    "note": "JBL/Infinity item (Mohammad 2026-12-05): add 2–3 FAQ to the ls-seo block of every JBL/Infinity product already done (status done in queue.products, oldest first), 4 per day until done; new products get it from template B. Questions = that page's real GSC queries with ≥ 5 impressions in 90 days phrased as questions («… چند وات RMS است؟», «… چند اهم است؟», «… ساخت کجاست؟», «… بدون آمپ کار می‌کند؟», «… مناسب کدام ماشین است؟»); answers 1–2 sentences only from the product's attributes / the manufacturer page you opened; no question without a verifiable answer. Markup: <h3> per question + <p>, inside the ls-seo block. Example that works: post /jbl-1000-subwoofer-rms/ ranks 5.6 with CTR 5.7% by answering «چند وات RMS».",
-   "progress": " | 2026-12-29: 56420, 56611, 56612, 56610 checked (oldest first): every GSC query ≥5 imp already answered by their 4 FAQ + comparison sections → no new FAQ; 56610/56611 got one line linking /infinity-primus-1270-vs-reference-123wsl/. Next: 56419, 56418, 56421, 56422 | 2026-12-30: 56419, 56418, 56421, 56422 checked: GSC queries ≥5 imp (ساب جی بی ال 1200 چند ارامس 48, قیمت ساب جی بی ال 1500 102, ساب جی بی ال استیج 5 …) already answered by existing FAQ → no new FAQ; links to out-of-stock Stage3 627/607C swapped (56418, 56419). Next: oldest remaining done JBL/Infinity products after these"
+   "progress": " | 2026-12-29: 56420, 56611, 56612, 56610 checked (oldest first): every GSC query ≥5 imp already answered by their 4 FAQ + comparison sections → no new FAQ; 56610/56611 got one line linking /infinity-primus-1270-vs-reference-123wsl/. Next: 56419, 56418, 56421, 56422 | 2026-12-30: 56419, 56418, 56421, 56422 checked: GSC queries ≥5 imp (ساب جی بی ال 1200 چند ارامس 48, قیمت ساب جی بی ال 1500 102, ساب جی بی ال استیج 5 …) already answered by existing FAQ → no new FAQ; links to out-of-stock Stage3 627/607C swapped (56418, 56419). Next: oldest remaining done JBL/Infinity products after these | 2026-12-31: 56617, 56556, 56553, 56618 checked: GSC queries ≥5 imp are model names or «آمپ اینفینیتی» (14), already answered by their FAQ (چند وات / چند کانال) → no new FAQ; 56556 link to out-of-stock 607C → Stage1 62CF; spacing fixes. Next: 56555, 56485, 13783 (now out of stock → skip), 56740…"
   },
   {
    "date": "2026-12-10",
