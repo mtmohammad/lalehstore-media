@@ -2360,6 +2360,27 @@
    "note": "product of today's reel",
    "file": "story-v2.jpg",
    "spec": "posts/2026-12-30-jbl-ws1200-trunk-space/hero.json"
+  },
+  {
+   "date": "2026-12-31",
+   "product": "JBL Club WS1200",
+   "url": "https://lalehstore.com/jbl-club-ws1200/",
+   "folder": "stories/2026-12-31",
+   "style": "hero",
+   "motion": "bass",
+   "hook": "ساب می‌خوای / ولی ماشینت / کوچیکه؟",
+   "big": "27Hz شروع بیس",
+   "specs": [
+    "27Hz",
+    "83mm",
+    "2/4ohm"
+   ],
+   "cta": "برای قیمت دایرکت بده",
+   "stock_checked": "stock.json 2026-12-31T11:21:51+03:30",
+   "music": "suggested: Bass Drop (Instagram, energetic)",
+   "note": "Thursday, no reel; product of the most recent published auto reel (Dec30, published); second WS1200 story, different hook and key number than Dec30 (92dB)",
+   "file": "story.jpg",
+   "spec": "stories/2026-12-31/hero.json"
   }
  ],
  "articles_used": [
@@ -2502,6 +2523,18 @@
   {
    "idea": "باند ۷×۱۰ کنوود KFC-HQR710EX (97dB، 155W RMS، 3ohm) برای طاقچه عقب‌های بزرگ (عکس از سایت لازمه)",
    "added": "2026-12-30"
+  },
+  {
+   "added": "2026-12-31",
+   "pillar": "problem",
+   "motion": "sound",
+   "idea": "Infinity Alpha 603 (in stock): «باند می‌خوای ولی آمپ نداری؟» → «اینو بذار روی پخش خودت» (90dB, 4ohm, FAQ of the page); first 'sound' motion — ask Mohammad's opinion"
+  },
+  {
+   "added": "2026-12-31",
+   "pillar": "package",
+   "motion": "package",
+   "idea": "JBL Club WS1200 + JBL Concert A704 only if the A704 page confirms bridge power fits 250W RMS sub; else WS1200 + a mono JBL amp from stock.json"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2799,6 +2832,11 @@
    "date": "2026-12-30",
    "finding": "Dec29 incomplete (followers missing). Last complete Dec28 (reel CRX-6986): reach840/views1017/engaged20/+3/-2/11376; reach +5% vs Dec21-27 avg 797 (revised: Dec27 904, Dec28 840 — the 'reach low 2 days' alarm of Dec29 is gone). Reels: GX1200 (Dec22 diagnosis) still best 1943 views/67.3%/9.27s/25 saves/3 shares; Dec27 bare-vs-box 1263/67.5%/8.4s/3 saves; GT-X1500THI 1194/62.1%/7 saves; Alpha 603 1192/61.4%; CRX-6986 1064/60.3%/4 saves/2 comments (best comments); A704 (Dec29) 188 views/56.4% after ~12h. Subwoofer reels lead on saves/watch time; comments 0-2. Price vs no price: no priced reel published yet. Story metrics: داده نیامد (only tiny values).",
    "apply": "Today: subwoofer again (best saves) but new sub-category: shallow behind-seat sub WS1200 with trunk-space worry hook, key number 83mm in frame 0, comment 1/2. Tip: reply to every 1/2 comment in the first hour and pin the first comment."
+  },
+  {
+   "date": "2026-12-31",
+   "finding": "Dec30 incomplete (reach = Dec29, followers missing). Last complete Dec29: reach521/views1139/engaged20/+5/-1/11377; reach -36% vs Dec22-28 avg 812, views +16% vs avg 984. First hero reel WS1200 (Dec30, 10.4s, bass) after ~16h: 431 views/reach340/53.7% view rate/4.58s avg watch = 44% of length (old 21.9s reels 29-42%: A704 6.43s, comparison 8.36s, GX1200 9.28s)/8 likes/1 comment/2 saves; early views higher than CRX-6986 (170 at ~12h) and the comparison (221 at ~12h) but lower view rate. Best recent still GX1200 (Dec22, how-to/problem): 1968 views/25 saves/67.2%. Price-comment CTA: 1 comment so far. Stories Dec29-30: 6-12 per story (IGST13), no replies/taps.",
+   "apply": "Thursday, no reel. Story: WS1200 again with a new hook («ساب می‌خوای ولی ماشینت کوچیکه؟») and a new key number (27Hz). Tip: reply to the «ساب» comment on the WS1200 reel and re-share the reel to story today."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels. | 2026-12-30: SUPERSEDED by hero_style.",
@@ -3471,14 +3509,26 @@
   },
   {
    "date": "2026-12-29",
-   "account_reach": 522,
-   "views": 673,
-   "accounts_engaged": 15,
+   "account_reach": 521,
+   "views": 1139,
+   "accounts_engaged": 20,
+   "followers_gained": 5,
+   "followers_lost": 1,
+   "followers": 11377,
+   "likely_incomplete": false,
+   "note": "Tuesday, reel JBL Concert A704 20:30; follower metrics missing",
+   "revised": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "account_reach": 521,
+   "views": 650,
+   "accounts_engaged": 17,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Tuesday, reel JBL Concert A704 20:30; follower metrics missing"
+   "note": "Wednesday, first hero reel JBL Club WS1200 20:30; reach identical to Dec29, follower metrics missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
