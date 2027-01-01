@@ -1804,6 +1804,42 @@
    "revised": "2026-12-30 15:30: new hero style, cover and story at Mohammad's request",
    "pillar": "problem",
    "motion": "bass"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "evening",
+   "type": "reel",
+   "pillar": "question",
+   "category": "car multimedia/Android monitor 9in",
+   "topic": "مانیتور اندروید جی‌بی‌ال Origin A9 با آیفون کار می‌کنه؟ (سؤال رایج خریدار): کارپلی برای آیفون و اندروید اتو، صفحه لمسی ۹ اینچ، بلوتوث 5.4 و وای‌فای دوبانده، رم ۴ حافظه ۶۴",
+   "hook": "مانیتور می‌خوای ولی گوشیت آیفونه؟ / آیفونم بهش وصل میشه",
+   "hook_type": "pattern 1",
+   "cta": "قیمت می‌خوای؟ کامنت کن: مانیتور",
+   "products": [
+    {
+     "name": "JBL Origin A9",
+     "url": "https://lalehstore.com/jbl-origin-a9/"
+    }
+   ],
+   "sources": [
+    "https://lalehstore.com/jbl-origin-a9/ (facts via repo: posts/2026-11-23-jbl-a9, seo/log/2026-12-24; site unreachable from cloud today)"
+   ],
+   "style": "hero",
+   "motion": "screen",
+   "cover": "hero frame 0",
+   "music": "own bed lofi seed 2701",
+   "folder": "posts/2027-01-01-jbl-a9-iphone",
+   "video": "reel.mp4",
+   "video_name": "reel.mp4",
+   "metricool_id": 497291003,
+   "metricool_uuid": "-238410930213598954",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7693953&openWithPostUuid=-238410930213598954",
+   "time": "20:30",
+   "status": "scheduled",
+   "stock_checked": "stock.json 2026-12-31T11:21:51+03:30",
+   "price_mode": "off",
+   "price_pending": false,
+   "note": "product last used 2026-11-23 (>30 days), new angle (iPhone question)"
   }
  ],
  "stories": [
@@ -2381,6 +2417,26 @@
    "note": "Thursday, no reel; product of the most recent published auto reel (Dec30, published); second WS1200 story, different hook and key number than Dec30 (92dB)",
    "file": "story.jpg",
    "spec": "stories/2026-12-31/hero.json"
+  },
+  {
+   "date": "2027-01-01",
+   "product": "JBL Origin A9",
+   "url": "https://lalehstore.com/jbl-origin-a9/",
+   "folder": "stories/2027-01-01",
+   "style": "hero",
+   "motion": "screen",
+   "hook": "مانیتوری می‌خوای / که نقشه / نشون بده؟",
+   "specs": [
+    "9in",
+    "4/64GB",
+    "BT 5.4"
+   ],
+   "cta": "برای قیمت دایرکت بده",
+   "stock_checked": "stock.json 2026-12-31T11:21:51+03:30",
+   "music": "suggested: Lofi chill (Instagram, calm)",
+   "note": "product of today's reel",
+   "file": "story.jpg",
+   "spec": "stories/2027-01-01/hero.json"
   }
  ],
  "articles_used": [
@@ -2535,6 +2591,16 @@
    "pillar": "package",
    "motion": "package",
    "idea": "JBL Club WS1200 + JBL Concert A704 only if the A704 page confirms bridge power fits 250W RMS sub; else WS1200 + a mono JBL amp from stock.json"
+  },
+  {
+   "idea": "دوربین ثبت وقایع می‌خوای ولی شب تصویرش خوب نیست؟ — کلاریون GV-F100 M01 (دید در شب، 2K طبق صفحه) با motion camera؛ نیاز به عکس بزرگ بدون پس‌زمینه از محمد",
+   "pillar": "problem",
+   "note": "added 2027-01-01"
+  },
+  {
+   "idea": "پکیج آماده: مانیتور کلاریون GL-500 + دوربین دنده عقب GL-500 PARTS (فقط اگر سازگاری در صفحات آمده باشد)؛ نیاز به عکس‌ها",
+   "pillar": "package",
+   "note": "added 2027-01-01"
   }
  ],
  "schedule_rule": "2026-12-03 Mohammad: «ریل دستی رو حذف کن فقط ریل انتشار خودکار رو در برنامه بزار … از اولین انتشار خودکار همون محتوای صوتی خودرو رو شروع کن». Reels ONLY via Metricool auto-publish on Sun/Mon/Tue/Wed/Fri 20:30 Tehran, max 20 per month; no manual reels at all (Thu/Sat and after the monthly 20: no reel). Car audio only. Previous: Feed posts via Metricool (auto) on Sunday, Monday, Tuesday, Wednesday, Friday (Tehran) at 20:30, max 20 Metricool posts per calendar month. On Thursday and Saturday (and on post days once the monthly 20 are used) a MANUAL feed video is made and sent to Mohammad to post himself at 20:30; manual entries have \"manual\": true and do not count toward the 20. Stories every day. From 2026-11-02 (Mohammad's request): a SECOND daily feed post, MANUAL (\"slot\": \"midday\"), posted by him at 13:00 Tehran — non-promotional only: tech news (verified, last ~72h, source named), educational reels and educational carousels. Midday entries are manual and never count toward the Metricool 20. UPDATE 2026-11-02 (Mohammad): NO tech-news posts — the midday 13:00 slot is EDUCATION carousels only.",
@@ -2837,6 +2903,11 @@
    "date": "2026-12-31",
    "finding": "Dec30 incomplete (reach = Dec29, followers missing). Last complete Dec29: reach521/views1139/engaged20/+5/-1/11377; reach -36% vs Dec22-28 avg 812, views +16% vs avg 984. First hero reel WS1200 (Dec30, 10.4s, bass) after ~16h: 431 views/reach340/53.7% view rate/4.58s avg watch = 44% of length (old 21.9s reels 29-42%: A704 6.43s, comparison 8.36s, GX1200 9.28s)/8 likes/1 comment/2 saves; early views higher than CRX-6986 (170 at ~12h) and the comparison (221 at ~12h) but lower view rate. Best recent still GX1200 (Dec22, how-to/problem): 1968 views/25 saves/67.2%. Price-comment CTA: 1 comment so far. Stories Dec29-30: 6-12 per story (IGST13), no replies/taps.",
    "apply": "Thursday, no reel. Story: WS1200 again with a new hook («ساب می‌خوای ولی ماشینت کوچیکه؟») and a new key number (27Hz). Tip: reply to the «ساب» comment on the WS1200 reel and re-share the reel to story today."
+  },
+  {
+   "date": "2027-01-01",
+   "finding": "Dec30-31 account data incomplete (reach 64 both days). Last complete Dec29: reach850/views1139/engaged20/+5/-1/11377. Hero reel WS1200 (Dec30, 10.4s, bass) after ~36h: 1244 views/reach1068/50.2% view rate/4.62s avg watch = 44% of length (A704 Dec29 21.9s: 721 views/6.38s=29%)/11 likes/3 comments/5 saves/1 share; comments 3 = best of the week (price CTA «کامنت کن: ساب» works). Week best still comparison Dec27 1287 views/67.1%; Dec25 Alpha 603 1203. Stories Dec29-30: 6-12 per story, no replies.",
+   "apply": "Today: pillar 'question' (missing this week; no shop clip in clips/), monitor rotation with hero 'screen': JBL Origin A9 «مانیتور می‌خوای ولی گوشیت آیفونه؟». Tip: answer every «مانیتور»/«ساب» price comment in the first hour and pin the first comment."
   }
  ],
  "style_rule": "From 2026-10-31 (Mohammad's request): every reel/post is rendered with tools/studio.py — the light story look (logo, gradient pills, white cards, Vazirmatn) + cinematic motion (kinetic type, paper-wipe transitions, camera push, products sliding in and floating). NO 3D products (Mohammad tried it and rejected it). Midday news/education posts (from 2026-11-02): IMAGE CAROUSELS made with tools/slides.py (Zoomit/Digiato-like layout in the lalehstore light theme: gradient kicker pill, bold headline with brand-gradient highlights, big hero = store product photo or 3D icon from tools/icons, numbered inner slides, outro) — not reels. | 2026-12-30: SUPERSEDED by hero_style.",
@@ -3509,7 +3580,7 @@
   },
   {
    "date": "2026-12-29",
-   "account_reach": 521,
+   "account_reach": 850,
    "views": 1139,
    "accounts_engaged": 20,
    "followers_gained": 5,
@@ -3517,18 +3588,30 @@
    "followers": 11377,
    "likely_incomplete": false,
    "note": "Tuesday, reel JBL Concert A704 20:30; follower metrics missing",
-   "revised": "2026-12-31"
+   "revised": "2027-01-01"
   },
   {
    "date": "2026-12-30",
-   "account_reach": 521,
-   "views": 650,
-   "accounts_engaged": 17,
+   "account_reach": 64,
+   "views": 1506,
+   "accounts_engaged": 2,
+   "followers_gained": 0,
+   "followers_lost": 3,
+   "followers": 11374,
+   "likely_incomplete": true,
+   "note": "Wednesday, first hero reel WS1200; reach 64 and engaged 2 look broken (reel alone reached 1068)",
+   "revised": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "account_reach": 64,
+   "views": 90,
+   "accounts_engaged": 2,
    "followers_gained": null,
    "followers_lost": null,
    "followers": null,
    "likely_incomplete": true,
-   "note": "Wednesday, first hero reel JBL Club WS1200 20:30; reach identical to Dec29, follower metrics missing"
+   "note": "Thursday, no reel; identical reach to Dec30, follower metrics missing"
   }
  ],
  "daily_stats_note": "Instagram account-level stats per Tehran day from Metricool (IGEV06 reach, IGEV05 views, IGEV42 accounts engaged, IGEV43/44 followers gained/lost). Followers ~11365. The daily job appends yesterday every run and compares with the 7-day average.",
